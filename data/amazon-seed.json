@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-02T17:07:54.418Z",
+ "updatedAt": "2026-12-02T17:30:45.238Z",
  "source": "Residential Amazon scrape",
  "deals": [
   {
@@ -13,7 +13,7 @@
    "discount": 0,
    "available": true,
    "category": "Electronics",
-   "lastSeen": "2026-12-02T17:07:54.418Z"
+   "lastSeen": "2026-12-02T17:30:45.238Z"
   },
   {
    "id": "amz-B0DCZ3WDTB",
@@ -26,7 +26,7 @@
    "discount": 0,
    "available": true,
    "category": "Mobiles",
-   "lastSeen": "2026-12-02T17:07:54.418Z"
+   "lastSeen": "2026-12-02T17:30:45.238Z"
   },
   {
    "id": "amz-B0FVFN2V57",
@@ -39,7 +39,7 @@
    "discount": 0,
    "available": true,
    "category": "Electronics",
-   "lastSeen": "2026-12-02T17:07:54.418Z"
+   "lastSeen": "2026-12-02T17:30:45.238Z"
   },
   {
    "id": "amz-B0F7Y67F6C",
@@ -52,7 +52,7 @@
    "discount": 0,
    "available": true,
    "category": "Mobiles",
-   "lastSeen": "2026-12-02T17:07:54.418Z"
+   "lastSeen": "2026-12-02T17:30:45.238Z"
   },
   {
    "id": "amz-B0DH3J6LB9",
@@ -65,7 +65,7 @@
    "discount": 0,
    "available": true,
    "category": "Mobiles",
-   "lastSeen": "2026-12-02T17:07:54.418Z"
+   "lastSeen": "2026-12-02T17:30:45.238Z"
   },
   {
    "id": "amz-B0CQRNWJM2",
@@ -78,7 +78,7 @@
    "discount": 0,
    "available": true,
    "category": "Electronics",
-   "lastSeen": "2026-12-02T17:07:54.418Z"
+   "lastSeen": "2026-12-02T17:30:45.238Z"
   },
   {
    "id": "amz-B0DB269JKH",
@@ -91,7 +91,7 @@
    "discount": 0,
    "available": true,
    "category": "Mobiles",
-   "lastSeen": "2026-12-02T17:07:54.418Z"
+   "lastSeen": "2026-12-02T17:30:45.238Z"
   },
   {
    "id": "amz-B0G4MZ85QG",
@@ -104,7 +104,7 @@
    "discount": 0,
    "available": true,
    "category": "Electronics",
-   "lastSeen": "2026-12-02T17:07:54.418Z"
+   "lastSeen": "2026-12-02T17:30:45.238Z"
   },
   {
    "id": "amz-B07N8RQ6W7",
@@ -117,7 +117,7 @@
    "discount": 0,
    "available": true,
    "category": "Mobiles",
-   "lastSeen": "2026-12-02T17:07:54.418Z"
+   "lastSeen": "2026-12-02T17:30:45.238Z"
   },
   {
    "id": "amz-B09794YHBS",
@@ -130,7 +130,7 @@
    "discount": 0,
    "available": true,
    "category": "Mobiles",
-   "lastSeen": "2026-12-02T17:07:54.418Z"
+   "lastSeen": "2026-12-02T17:30:45.238Z"
   },
   {
    "id": "amz-B0CXM7FCHC",
@@ -143,7 +143,7 @@
    "discount": 0,
    "available": true,
    "category": "Electronics",
-   "lastSeen": "2026-12-02T17:07:54.418Z"
+   "lastSeen": "2026-12-02T17:30:45.238Z"
   },
   {
    "id": "amz-B0GZN7C6X8",
@@ -156,7 +156,7 @@
    "discount": 0,
    "available": true,
    "category": "Electronics",
-   "lastSeen": "2026-12-02T17:07:54.418Z"
+   "lastSeen": "2026-12-02T17:30:45.238Z"
   },
   {
    "id": "amz-B0H8TCFL8X",
@@ -169,7 +169,7 @@
    "discount": 0,
    "available": true,
    "category": "Electronics",
-   "lastSeen": "2026-12-02T17:07:54.418Z"
+   "lastSeen": "2026-12-02T17:30:45.238Z"
   },
   {
    "id": "amz-B0GQTSHLLR",
@@ -182,7 +182,7 @@
    "discount": 0,
    "available": true,
    "category": "Electronics",
-   "lastSeen": "2026-12-02T17:07:54.418Z"
+   "lastSeen": "2026-12-02T17:30:45.238Z"
   },
   {
    "id": "amz-B0DBGP48NW",
@@ -195,7 +195,7 @@
    "discount": 0,
    "available": true,
    "category": "Electronics",
-   "lastSeen": "2026-12-02T17:07:54.418Z"
+   "lastSeen": "2026-12-02T17:30:45.238Z"
   },
   {
    "id": "amz-B0CQJZD55X",
@@ -208,7 +208,7 @@
    "discount": 0,
    "available": true,
    "category": "Electronics",
-   "lastSeen": "2026-12-02T17:07:54.418Z"
+   "lastSeen": "2026-12-02T17:30:45.238Z"
   },
   {
    "id": "amz-B0FZ9YD8MN",
@@ -221,7 +221,7 @@
    "discount": 0,
    "available": true,
    "category": "Electronics",
-   "lastSeen": "2026-12-02T17:07:54.418Z"
+   "lastSeen": "2026-12-02T17:30:45.238Z"
   },
   {
    "id": "amz-B0DDHLPQT3",
@@ -234,7 +234,7 @@
    "discount": 0,
    "available": true,
    "category": "Electronics",
-   "lastSeen": "2026-12-02T17:07:54.418Z"
+   "lastSeen": "2026-12-02T17:30:45.238Z"
   },
   {
    "id": "amz-B0HJ9SC113",
@@ -247,7 +247,7 @@
    "discount": 0,
    "available": true,
    "category": "Electronics",
-   "lastSeen": "2026-12-02T17:07:54.418Z"
+   "lastSeen": "2026-12-02T17:30:45.238Z"
   },
   {
    "id": "amz-B0GL8DYJYF",
@@ -260,7 +260,7 @@
    "discount": 0,
    "available": true,
    "category": "Electronics",
-   "lastSeen": "2026-12-02T17:07:54.418Z"
+   "lastSeen": "2026-12-02T17:30:45.238Z"
   },
   {
    "id": "amz-B0GXK5K633",
@@ -273,7 +273,7 @@
    "discount": 0,
    "available": true,
    "category": "Electronics",
-   "lastSeen": "2026-12-02T17:07:54.418Z"
+   "lastSeen": "2026-12-02T17:30:45.238Z"
   },
   {
    "id": "amz-B0GXB76VRW",
@@ -286,7 +286,7 @@
    "discount": 0,
    "available": true,
    "category": "Electronics",
-   "lastSeen": "2026-12-02T17:07:54.418Z"
+   "lastSeen": "2026-12-02T17:30:45.238Z"
   },
   {
    "id": "amz-B0GXV5313B",
@@ -299,7 +299,7 @@
    "discount": 0,
    "available": true,
    "category": "Electronics",
-   "lastSeen": "2026-12-02T17:07:54.418Z"
+   "lastSeen": "2026-12-02T17:30:45.238Z"
   },
   {
    "id": "amz-B0F3JM1YP5",
@@ -312,7 +312,7 @@
    "discount": 0,
    "available": true,
    "category": "Electronics",
-   "lastSeen": "2026-12-02T17:07:54.418Z"
+   "lastSeen": "2026-12-02T17:30:45.238Z"
   },
   {
    "id": "amz-B0DZHNQJQW",
@@ -325,7 +325,7 @@
    "discount": 0,
    "available": true,
    "category": "Electronics",
-   "lastSeen": "2026-12-02T17:07:54.418Z"
+   "lastSeen": "2026-12-02T17:30:45.238Z"
   },
   {
    "id": "amz-B0F6ZLFNVT",
@@ -338,7 +338,7 @@
    "discount": 0,
    "available": true,
    "category": "Electronics",
-   "lastSeen": "2026-12-02T17:07:54.418Z"
+   "lastSeen": "2026-12-02T17:30:45.238Z"
   },
   {
    "id": "amz-B0F84FBWQM",
@@ -351,7 +351,7 @@
    "discount": 0,
    "available": true,
    "category": "Electronics",
-   "lastSeen": "2026-12-02T17:07:54.418Z"
+   "lastSeen": "2026-12-02T17:30:45.238Z"
   },
   {
    "id": "amz-B0GVJSTKS6",
@@ -364,7 +364,7 @@
    "discount": 0,
    "available": true,
    "category": "Electronics",
-   "lastSeen": "2026-12-02T17:07:54.418Z"
+   "lastSeen": "2026-12-02T17:30:45.238Z"
   },
   {
    "id": "amz-B0GTZ8WM5W",
@@ -377,7 +377,7 @@
    "discount": 0,
    "available": true,
    "category": "Electronics",
-   "lastSeen": "2026-12-02T17:07:54.418Z"
+   "lastSeen": "2026-12-02T17:30:45.238Z"
   },
   {
    "id": "amz-B0GGR9DCCB",
@@ -390,7 +390,7 @@
    "discount": 0,
    "available": true,
    "category": "Electronics",
-   "lastSeen": "2026-12-02T17:07:54.418Z"
+   "lastSeen": "2026-12-02T17:30:45.238Z"
   },
   {
    "id": "amz-B0FBWG1Z6Q",
@@ -403,7 +403,7 @@
    "discount": 0,
    "available": true,
    "category": "Electronics",
-   "lastSeen": "2026-12-02T17:07:54.418Z"
+   "lastSeen": "2026-12-02T17:30:45.238Z"
   },
   {
    "id": "amz-B0F84DKX8K",
@@ -416,7 +416,7 @@
    "discount": 0,
    "available": true,
    "category": "Electronics",
-   "lastSeen": "2026-12-02T17:07:54.418Z"
+   "lastSeen": "2026-12-02T17:30:45.238Z"
   },
   {
    "id": "amz-B0H5R6C68N",
@@ -429,7 +429,7 @@
    "discount": 0,
    "available": true,
    "category": "Electronics",
-   "lastSeen": "2026-12-02T17:07:54.418Z"
+   "lastSeen": "2026-12-02T17:30:45.238Z"
   },
   {
    "id": "amz-B0F7X5FC43",
@@ -442,7 +442,7 @@
    "discount": 0,
    "available": true,
    "category": "Electronics",
-   "lastSeen": "2026-12-02T17:07:54.418Z"
+   "lastSeen": "2026-12-02T17:30:45.238Z"
   },
   {
    "id": "amz-B0DV3JFQJD",
@@ -455,7 +455,7 @@
    "discount": 0,
    "available": true,
    "category": "Electronics",
-   "lastSeen": "2026-12-02T17:07:54.418Z"
+   "lastSeen": "2026-12-02T17:30:45.238Z"
   },
   {
    "id": "amz-B0FDQTLSFT",
@@ -468,7 +468,7 @@
    "discount": 0,
    "available": true,
    "category": "Electronics",
-   "lastSeen": "2026-12-02T17:07:54.418Z"
+   "lastSeen": "2026-12-02T17:30:45.238Z"
   },
   {
    "id": "amz-B0HFWFZSHJ",
@@ -481,7 +481,7 @@
    "discount": 0,
    "available": true,
    "category": "Electronics",
-   "lastSeen": "2026-12-02T17:07:54.418Z"
+   "lastSeen": "2026-12-02T17:30:45.238Z"
   },
   {
    "id": "amz-B0FJLR7CHW",
@@ -494,7 +494,7 @@
    "discount": 0,
    "available": true,
    "category": "Electronics",
-   "lastSeen": "2026-12-02T17:07:54.418Z"
+   "lastSeen": "2026-12-02T17:30:45.238Z"
   },
   {
    "id": "amz-B0FDW1R3WG",
@@ -507,7 +507,7 @@
    "discount": 0,
    "available": true,
    "category": "Electronics",
-   "lastSeen": "2026-12-02T17:07:54.418Z"
+   "lastSeen": "2026-12-02T17:30:45.238Z"
   },
   {
    "id": "amz-B0H3KCDPZB",
@@ -520,7 +520,7 @@
    "discount": 0,
    "available": true,
    "category": "Electronics",
-   "lastSeen": "2026-12-02T17:07:54.418Z"
+   "lastSeen": "2026-12-02T17:30:45.238Z"
   },
   {
    "id": "amz-B0F3HWNTR1",
@@ -533,7 +533,7 @@
    "discount": 0,
    "available": true,
    "category": "Electronics",
-   "lastSeen": "2026-12-02T17:07:54.418Z"
+   "lastSeen": "2026-12-02T17:30:45.238Z"
   },
   {
    "id": "amz-B0GLFVTCC7",
@@ -546,7 +546,7 @@
    "discount": 0,
    "available": true,
    "category": "Electronics",
-   "lastSeen": "2026-12-02T17:07:54.418Z"
+   "lastSeen": "2026-12-02T17:30:45.238Z"
   },
   {
    "id": "amz-B0GJGCNL3B",
@@ -559,7 +559,7 @@
    "discount": 0,
    "available": true,
    "category": "Electronics",
-   "lastSeen": "2026-12-02T17:07:54.418Z"
+   "lastSeen": "2026-12-02T17:30:45.238Z"
   },
   {
    "id": "amz-B0HBQMYJL4",
@@ -572,7 +572,7 @@
    "discount": 0,
    "available": true,
    "category": "Electronics",
-   "lastSeen": "2026-12-02T17:07:54.418Z"
+   "lastSeen": "2026-12-02T17:30:45.238Z"
   },
   {
    "id": "amz-B0FBS6YXQC",
@@ -585,7 +585,7 @@
    "discount": 0,
    "available": true,
    "category": "Electronics",
-   "lastSeen": "2026-12-02T17:07:54.418Z"
+   "lastSeen": "2026-12-02T17:30:45.238Z"
   },
   {
    "id": "amz-B0HBQBNXQ7",
@@ -598,7 +598,7 @@
    "discount": 0,
    "available": true,
    "category": "Electronics",
-   "lastSeen": "2026-12-02T17:07:54.418Z"
+   "lastSeen": "2026-12-02T17:30:45.238Z"
   },
   {
    "id": "amz-B0GVK2TR19",
@@ -611,7 +611,7 @@
    "discount": 0,
    "available": true,
    "category": "Electronics",
-   "lastSeen": "2026-12-02T17:07:54.418Z"
+   "lastSeen": "2026-12-02T17:30:45.238Z"
   },
   {
    "id": "amz-B0F8BT3TQW",
@@ -624,7 +624,7 @@
    "discount": 0,
    "available": true,
    "category": "Electronics",
-   "lastSeen": "2026-12-02T17:07:54.418Z"
+   "lastSeen": "2026-12-02T17:30:45.238Z"
   },
   {
    "id": "amz-B0GVNBSXLS",
@@ -637,7 +637,7 @@
    "discount": 0,
    "available": true,
    "category": "Electronics",
-   "lastSeen": "2026-12-02T17:07:54.418Z"
+   "lastSeen": "2026-12-02T17:30:45.238Z"
   },
   {
    "id": "amz-B08MCD9JFY",
@@ -650,7 +650,7 @@
    "discount": 0,
    "available": true,
    "category": "Electronics",
-   "lastSeen": "2026-12-02T17:07:54.418Z"
+   "lastSeen": "2026-12-02T17:30:45.238Z"
   },
   {
    "id": "amz-B00316263Y",
@@ -663,7 +663,7 @@
    "discount": 0,
    "available": true,
    "category": "Electronics",
-   "lastSeen": "2026-12-02T17:07:54.418Z"
+   "lastSeen": "2026-12-02T17:30:45.238Z"
   },
   {
    "id": "amz-B0GWW7V4KG",
@@ -676,7 +676,7 @@
    "discount": 0,
    "available": true,
    "category": "Electronics",
-   "lastSeen": "2026-12-02T17:07:54.418Z"
+   "lastSeen": "2026-12-02T17:30:45.238Z"
   },
   {
    "id": "amz-B0FKT3NYWR",
@@ -689,7 +689,7 @@
    "discount": 0,
    "available": true,
    "category": "Electronics",
-   "lastSeen": "2026-12-02T17:07:54.418Z"
+   "lastSeen": "2026-12-02T17:30:45.238Z"
   },
   {
    "id": "amz-B0DMFQH7DM",
@@ -702,7 +702,7 @@
    "discount": 0,
    "available": true,
    "category": "Electronics",
-   "lastSeen": "2026-12-02T17:07:54.418Z"
+   "lastSeen": "2026-12-02T17:30:45.238Z"
   },
   {
    "id": "amz-B09BN2NPBD",
@@ -715,7 +715,7 @@
    "discount": 0,
    "available": true,
    "category": "Electronics",
-   "lastSeen": "2026-12-02T17:07:54.418Z"
+   "lastSeen": "2026-12-02T17:30:45.238Z"
   },
   {
    "id": "amz-B074CWD7MS",
@@ -728,7 +728,7 @@
    "discount": 0,
    "available": true,
    "category": "Mobiles",
-   "lastSeen": "2026-12-02T17:07:54.418Z"
+   "lastSeen": "2026-12-02T17:30:45.238Z"
   },
   {
    "id": "amz-B0DR2VV5W2",
@@ -741,7 +741,7 @@
    "discount": 0,
    "available": true,
    "category": "Mobiles",
-   "lastSeen": "2026-12-02T17:07:54.418Z"
+   "lastSeen": "2026-12-02T17:30:45.238Z"
   },
   {
    "id": "amz-B014SZOISM",
@@ -754,7 +754,7 @@
    "discount": 0,
    "available": true,
    "category": "Electronics",
-   "lastSeen": "2026-12-02T17:07:54.418Z"
+   "lastSeen": "2026-12-02T17:30:45.238Z"
   },
   {
    "id": "amz-B0FMRJZT33",
@@ -767,7 +767,7 @@
    "discount": 0,
    "available": true,
    "category": "Electronics",
-   "lastSeen": "2026-12-02T17:07:54.418Z"
+   "lastSeen": "2026-12-02T17:30:45.238Z"
   },
   {
    "id": "amz-B0FSCS6592",
@@ -780,7 +780,7 @@
    "discount": 0,
    "available": true,
    "category": "Electronics",
-   "lastSeen": "2026-12-02T17:07:54.418Z"
+   "lastSeen": "2026-12-02T17:30:45.238Z"
   },
   {
    "id": "amz-B09RK2L1GD",
@@ -793,7 +793,7 @@
    "discount": 0,
    "available": true,
    "category": "Electronics",
-   "lastSeen": "2026-12-02T17:07:54.418Z"
+   "lastSeen": "2026-12-02T17:30:45.238Z"
   },
   {
    "id": "amz-B0GR1HPR1W",
@@ -806,7 +806,7 @@
    "discount": 0,
    "available": true,
    "category": "Laptops",
-   "lastSeen": "2026-12-02T17:07:54.418Z"
+   "lastSeen": "2026-12-02T17:30:45.238Z"
   },
   {
    "id": "amz-B0FMS373M7",
@@ -819,7 +819,7 @@
    "discount": 0,
    "available": true,
    "category": "Laptops",
-   "lastSeen": "2026-12-02T17:07:54.418Z"
+   "lastSeen": "2026-12-02T17:30:45.238Z"
   },
   {
    "id": "amz-B0HJ85P481",
@@ -832,7 +832,7 @@
    "discount": 0,
    "available": true,
    "category": "Mobiles",
-   "lastSeen": "2026-12-02T17:07:54.418Z"
+   "lastSeen": "2026-12-02T17:30:45.238Z"
   },
   {
    "id": "amz-B0G2MT8YVV",
@@ -845,7 +845,7 @@
    "discount": 0,
    "available": true,
    "category": "Laptops",
-   "lastSeen": "2026-12-02T17:07:54.418Z"
+   "lastSeen": "2026-12-02T17:30:45.238Z"
   },
   {
    "id": "amz-B0HLS25M5T",
@@ -858,7 +858,7 @@
    "discount": 0,
    "available": true,
    "category": "Laptops",
-   "lastSeen": "2026-12-02T17:07:54.418Z"
+   "lastSeen": "2026-12-02T17:30:45.238Z"
   },
   {
    "id": "amz-B0F29HNJL1",
@@ -866,12 +866,12 @@
    "title": "HP 15 (2026), AMD Ryzen 3 Quad Core 7335U - (8 GB DDR5/512 GB SSD/AMD Radeon 660M Graphics/Windows 11 Pro) Thin and Light Business Laptop/15.6\" FHD/Fingerprint/Silver/Copilot Key/1.5 Kg/MSO 2024",
    "image": "https://images-eu.ssl-images-amazon.com/images/I/81O2FaZ1L2L._AC_UL300_SR300,200_.jpg",
    "url": "https://www.amazon.in/dp/B0F29HNJL1?tag=mdzareef-21",
-   "price": "₹44,890",
+   "price": "₹44,930",
    "originalPrice": "",
    "discount": 0,
    "available": true,
    "category": "Laptops",
-   "lastSeen": "2026-12-02T17:07:54.418Z"
+   "lastSeen": "2026-12-02T17:30:45.238Z"
   },
   {
    "id": "amz-B0GSVP6MWV",
@@ -884,7 +884,7 @@
    "discount": 0,
    "available": true,
    "category": "Laptops",
-   "lastSeen": "2026-12-02T17:07:54.418Z"
+   "lastSeen": "2026-12-02T17:30:45.238Z"
   },
   {
    "id": "amz-B0G123132X",
@@ -897,7 +897,7 @@
    "discount": 0,
    "available": true,
    "category": "Laptops",
-   "lastSeen": "2026-12-02T17:07:54.418Z"
+   "lastSeen": "2026-12-02T17:30:45.238Z"
   },
   {
    "id": "amz-B0H93GYSMW",
@@ -910,7 +910,7 @@
    "discount": 0,
    "available": true,
    "category": "Laptops",
-   "lastSeen": "2026-12-02T17:07:54.418Z"
+   "lastSeen": "2026-12-02T17:30:45.238Z"
   },
   {
    "id": "amz-B0H4MMW5JZ",
@@ -923,7 +923,7 @@
    "discount": 0,
    "available": true,
    "category": "Laptops",
-   "lastSeen": "2026-12-02T17:07:54.418Z"
+   "lastSeen": "2026-12-02T17:30:45.238Z"
   },
   {
    "id": "amz-B09BB8DQKN",
@@ -936,7 +936,7 @@
    "discount": 0,
    "available": true,
    "category": "Laptops",
-   "lastSeen": "2026-12-02T17:07:54.418Z"
+   "lastSeen": "2026-12-02T17:30:45.238Z"
   },
   {
    "id": "amz-B0FFMQB3KL",
@@ -949,7 +949,7 @@
    "discount": 0,
    "available": true,
    "category": "Laptops",
-   "lastSeen": "2026-12-02T17:07:54.418Z"
+   "lastSeen": "2026-12-02T17:30:45.238Z"
   },
   {
    "id": "amz-B0GR1BK4G2",
@@ -962,7 +962,7 @@
    "discount": 0,
    "available": true,
    "category": "Laptops",
-   "lastSeen": "2026-12-02T17:07:54.418Z"
+   "lastSeen": "2026-12-02T17:30:45.238Z"
   },
   {
    "id": "amz-B0FJYJ8LVY",
@@ -975,7 +975,7 @@
    "discount": 0,
    "available": true,
    "category": "Laptops",
-   "lastSeen": "2026-12-02T17:07:54.418Z"
+   "lastSeen": "2026-12-02T17:30:45.238Z"
   },
   {
    "id": "amz-B0H2H5QTJD",
@@ -988,7 +988,7 @@
    "discount": 0,
    "available": true,
    "category": "Laptops",
-   "lastSeen": "2026-12-02T17:07:54.418Z"
+   "lastSeen": "2026-12-02T17:30:45.238Z"
   },
   {
    "id": "amz-B0GT11NJ6T",
@@ -1001,7 +1001,7 @@
    "discount": 0,
    "available": true,
    "category": "Laptops",
-   "lastSeen": "2026-12-02T17:07:54.418Z"
+   "lastSeen": "2026-12-02T17:30:45.238Z"
   },
   {
    "id": "amz-B0DKK15M2P",
@@ -1014,7 +1014,7 @@
    "discount": 0,
    "available": true,
    "category": "Laptops",
-   "lastSeen": "2026-12-02T17:07:54.418Z"
+   "lastSeen": "2026-12-02T17:30:45.238Z"
   },
   {
    "id": "amz-B0FFM8M9B5",
@@ -1027,7 +1027,7 @@
    "discount": 0,
    "available": true,
    "category": "Laptops",
-   "lastSeen": "2026-12-02T17:07:54.418Z"
+   "lastSeen": "2026-12-02T17:30:45.238Z"
   },
   {
    "id": "amz-B0DSFQZTVW",
@@ -1040,7 +1040,7 @@
    "discount": 0,
    "available": true,
    "category": "Laptops",
-   "lastSeen": "2026-12-02T17:07:54.418Z"
+   "lastSeen": "2026-12-02T17:30:45.238Z"
   },
   {
    "id": "amz-B0HMLJNH96",
@@ -1053,7 +1053,7 @@
    "discount": 0,
    "available": true,
    "category": "Laptops",
-   "lastSeen": "2026-12-02T17:07:54.418Z"
+   "lastSeen": "2026-12-02T17:30:45.238Z"
   },
   {
    "id": "amz-B0H268Z1CC",
@@ -1066,7 +1066,7 @@
    "discount": 0,
    "available": true,
    "category": "Laptops",
-   "lastSeen": "2026-12-02T17:07:54.418Z"
+   "lastSeen": "2026-12-02T17:30:45.238Z"
   },
   {
    "id": "amz-B0GV1L119H",
@@ -1079,7 +1079,7 @@
    "discount": 0,
    "available": true,
    "category": "Laptops",
-   "lastSeen": "2026-12-02T17:07:54.418Z"
+   "lastSeen": "2026-12-02T17:30:45.238Z"
   },
   {
    "id": "amz-B0GWQHQB4T",
@@ -1092,7 +1092,7 @@
    "discount": 0,
    "available": true,
    "category": "Laptops",
-   "lastSeen": "2026-12-02T17:07:54.418Z"
+   "lastSeen": "2026-12-02T17:30:45.238Z"
   },
   {
    "id": "amz-B0HCYM4FCZ",
@@ -1105,7 +1105,7 @@
    "discount": 0,
    "available": true,
    "category": "Laptops",
-   "lastSeen": "2026-12-02T17:07:54.418Z"
+   "lastSeen": "2026-12-02T17:30:45.238Z"
   },
   {
    "id": "amz-B0HKZC2BSB",
@@ -1118,7 +1118,7 @@
    "discount": 0,
    "available": true,
    "category": "Laptops",
-   "lastSeen": "2026-12-02T17:07:54.418Z"
+   "lastSeen": "2026-12-02T17:30:45.238Z"
   },
   {
    "id": "amz-B0GVYVWWZB",
@@ -1131,7 +1131,7 @@
    "discount": 0,
    "available": true,
    "category": "Laptops",
-   "lastSeen": "2026-12-02T17:07:54.418Z"
+   "lastSeen": "2026-12-02T17:30:45.238Z"
   },
   {
    "id": "amz-B0DCSYTVDD",
@@ -1144,7 +1144,7 @@
    "discount": 0,
    "available": true,
    "category": "Laptops",
-   "lastSeen": "2026-12-02T17:07:54.418Z"
+   "lastSeen": "2026-12-02T17:30:45.238Z"
   },
   {
    "id": "amz-B0GWHGS8P5",
@@ -1157,7 +1157,7 @@
    "discount": 0,
    "available": true,
    "category": "Laptops",
-   "lastSeen": "2026-12-02T17:07:54.418Z"
+   "lastSeen": "2026-12-02T17:30:45.238Z"
   },
   {
    "id": "amz-B0FLF44GTQ",
@@ -1170,7 +1170,7 @@
    "discount": 0,
    "available": true,
    "category": "Electronics",
-   "lastSeen": "2026-12-02T17:07:54.418Z"
+   "lastSeen": "2026-12-02T17:30:45.238Z"
   },
   {
    "id": "amz-B0BF57RN3K",
@@ -1183,7 +1183,7 @@
    "discount": 0,
    "available": true,
    "category": "Electronics",
-   "lastSeen": "2026-12-02T17:07:54.418Z"
+   "lastSeen": "2026-12-02T17:30:45.238Z"
   },
   {
    "id": "amz-B0DT9ZPRRB",
@@ -1196,7 +1196,7 @@
    "discount": 0,
    "available": true,
    "category": "Electronics",
-   "lastSeen": "2026-12-02T17:07:54.418Z"
+   "lastSeen": "2026-12-02T17:30:45.238Z"
   },
   {
    "id": "amz-B0DB5XSKLJ",
@@ -1209,7 +1209,7 @@
    "discount": 0,
    "available": true,
    "category": "Electronics",
-   "lastSeen": "2026-12-02T17:07:54.418Z"
+   "lastSeen": "2026-12-02T17:30:45.238Z"
   },
   {
    "id": "amz-B0DSF14WQZ",
@@ -1222,7 +1222,7 @@
    "discount": 0,
    "available": true,
    "category": "Electronics",
-   "lastSeen": "2026-12-02T17:07:54.418Z"
+   "lastSeen": "2026-12-02T17:30:45.238Z"
   },
   {
    "id": "amz-B0BY2PWDFQ",
@@ -1235,7 +1235,7 @@
    "discount": 0,
    "available": true,
    "category": "Electronics",
-   "lastSeen": "2026-12-02T17:07:54.418Z"
+   "lastSeen": "2026-12-02T17:30:45.238Z"
   },
   {
    "id": "amz-B0H3BXLJ3T",
@@ -1248,7 +1248,7 @@
    "discount": 0,
    "available": true,
    "category": "Electronics",
-   "lastSeen": "2026-12-02T17:07:54.418Z"
+   "lastSeen": "2026-12-02T17:30:45.238Z"
   },
   {
    "id": "amz-B0DY2SWV16",
@@ -1261,7 +1261,7 @@
    "discount": 0,
    "available": true,
    "category": "Mobiles",
-   "lastSeen": "2026-12-02T17:07:54.418Z"
+   "lastSeen": "2026-12-02T17:30:45.238Z"
   },
   {
    "id": "amz-B0GSRN8KLC",
@@ -1274,7 +1274,7 @@
    "discount": 0,
    "available": true,
    "category": "Electronics",
-   "lastSeen": "2026-12-02T17:07:54.418Z"
+   "lastSeen": "2026-12-02T17:30:45.238Z"
   },
   {
    "id": "amz-B0CLJ5JH3T",
@@ -1287,7 +1287,7 @@
    "discount": 0,
    "available": true,
    "category": "Electronics",
-   "lastSeen": "2026-12-02T17:07:54.418Z"
+   "lastSeen": "2026-12-02T17:30:45.238Z"
   },
   {
    "id": "amz-B09MKJN2NB",
@@ -1300,7 +1300,7 @@
    "discount": 0,
    "available": true,
    "category": "Electronics",
-   "lastSeen": "2026-12-02T17:07:54.418Z"
+   "lastSeen": "2026-12-02T17:30:45.238Z"
   },
   {
    "id": "amz-B09WJCRHKV",
@@ -1313,7 +1313,7 @@
    "discount": 0,
    "available": true,
    "category": "Electronics",
-   "lastSeen": "2026-12-02T17:07:54.418Z"
+   "lastSeen": "2026-12-02T17:30:45.238Z"
   },
   {
    "id": "amz-B0HGG9H3CH",
@@ -1326,7 +1326,7 @@
    "discount": 0,
    "available": true,
    "category": "Electronics",
-   "lastSeen": "2026-12-02T17:07:54.418Z"
+   "lastSeen": "2026-12-02T17:30:45.238Z"
   },
   {
    "id": "amz-B0GX9JK9SN",
@@ -1339,7 +1339,7 @@
    "discount": 0,
    "available": true,
    "category": "Electronics",
-   "lastSeen": "2026-12-02T17:07:54.418Z"
+   "lastSeen": "2026-12-02T17:30:45.238Z"
   },
   {
    "id": "amz-B0GPDRBRBX",
@@ -1352,7 +1352,7 @@
    "discount": 0,
    "available": true,
    "category": "Electronics",
-   "lastSeen": "2026-12-02T17:07:54.418Z"
+   "lastSeen": "2026-12-02T17:30:45.238Z"
   },
   {
    "id": "amz-B0FQG8MSVT",
@@ -1365,7 +1365,7 @@
    "discount": 0,
    "available": true,
    "category": "Electronics",
-   "lastSeen": "2026-12-02T17:07:54.418Z"
+   "lastSeen": "2026-12-02T17:30:45.238Z"
   },
   {
    "id": "amz-B0GYP3RP99",
@@ -1378,7 +1378,7 @@
    "discount": 0,
    "available": true,
    "category": "Electronics",
-   "lastSeen": "2026-12-02T17:07:54.418Z"
+   "lastSeen": "2026-12-02T17:30:45.238Z"
   },
   {
    "id": "amz-B09PRH4H93",
@@ -1391,20 +1391,7 @@
    "discount": 0,
    "available": true,
    "category": "Electronics",
-   "lastSeen": "2026-12-02T17:07:54.418Z"
-  },
-  {
-   "id": "amz-B0H8RYMXX6",
-   "store": "Amazon",
-   "title": "Fire-Boltt Ninja X Ring Smart Watch with 1.96” Large Display, Bluetooth Calling, Wireless Charging, AI Voice Assistant, 500+ Watch Faces, Health Suite, Smart Watch for Man & Woman",
-   "image": "https://images-eu.ssl-images-amazon.com/images/I/81biUZaAxiL._AC_UL300_SR300,200_.jpg",
-   "url": "https://www.amazon.in/dp/B0H8RYMXX6?tag=mdzareef-21",
-   "price": "₹99,900",
-   "originalPrice": "",
-   "discount": 0,
-   "available": true,
-   "category": "Electronics",
-   "lastSeen": "2026-12-02T17:07:54.418Z"
+   "lastSeen": "2026-12-02T17:30:45.238Z"
   },
   {
    "id": "amz-B0C5X2MGX3",
@@ -1417,7 +1404,7 @@
    "discount": 0,
    "available": true,
    "category": "Electronics",
-   "lastSeen": "2026-12-02T17:07:54.418Z"
+   "lastSeen": "2026-12-02T17:30:45.238Z"
   },
   {
    "id": "amz-B0CG1Y3336",
@@ -1430,7 +1417,7 @@
    "discount": 0,
    "available": true,
    "category": "Electronics",
-   "lastSeen": "2026-12-02T17:07:54.418Z"
+   "lastSeen": "2026-12-02T17:30:45.238Z"
   },
   {
    "id": "amz-B0HK3NTK7L",
@@ -1443,7 +1430,7 @@
    "discount": 0,
    "available": true,
    "category": "Electronics",
-   "lastSeen": "2026-12-02T17:07:54.418Z"
+   "lastSeen": "2026-12-02T17:30:45.238Z"
   },
   {
    "id": "amz-B0DT44561J",
@@ -1456,7 +1443,7 @@
    "discount": 0,
    "available": true,
    "category": "Electronics",
-   "lastSeen": "2026-12-02T17:07:54.418Z"
+   "lastSeen": "2026-12-02T17:30:45.238Z"
   },
   {
    "id": "amz-B0GYFLFDXG",
@@ -1469,7 +1456,7 @@
    "discount": 0,
    "available": true,
    "category": "Electronics",
-   "lastSeen": "2026-12-02T17:07:54.418Z"
+   "lastSeen": "2026-12-02T17:30:45.238Z"
   },
   {
    "id": "amz-B0HPKTJ99Y",
@@ -1482,7 +1469,7 @@
    "discount": 0,
    "available": true,
    "category": "Mobiles",
-   "lastSeen": "2026-12-02T17:07:54.418Z"
+   "lastSeen": "2026-12-02T17:30:45.238Z"
   },
   {
    "id": "amz-B0HJNN3MZZ",
@@ -1495,7 +1482,7 @@
    "discount": 0,
    "available": true,
    "category": "Electronics",
-   "lastSeen": "2026-12-02T17:07:54.418Z"
+   "lastSeen": "2026-12-02T17:30:45.238Z"
   },
   {
    "id": "amz-B01NBX5RSB",
@@ -1508,7 +1495,7 @@
    "discount": 0,
    "available": true,
    "category": "Laptops",
-   "lastSeen": "2026-12-02T17:07:54.418Z"
+   "lastSeen": "2026-12-02T17:30:45.238Z"
   },
   {
    "id": "amz-B0HN4W9TPX",
@@ -1521,7 +1508,21 @@
    "discount": 0,
    "available": true,
    "category": "Laptops",
-   "lastSeen": "2026-12-02T17:07:54.418Z"
+   "lastSeen": "2026-12-02T17:30:45.238Z"
+  },
+  {
+   "id": "amz-B0H8RYMXX6",
+   "store": "Amazon",
+   "title": "Fire-Boltt Ninja X Ring Smart Watch with 1.96” Large Display, Bluetooth Calling, Wireless Charging, AI Voice Assistant, 500+ Watch Faces, Health Suite, Smart Watch for Man & Woman",
+   "image": "https://images-eu.ssl-images-amazon.com/images/I/81biUZaAxiL._AC_UL300_SR300,200_.jpg",
+   "url": "https://www.amazon.in/dp/B0H8RYMXX6?tag=mdzareef-21",
+   "price": "₹99,900",
+   "originalPrice": "",
+   "discount": 0,
+   "available": true,
+   "category": "Electronics",
+   "lastSeen": "2026-12-02T17:07:54.418Z",
+   "stale": false
   },
   {
    "id": "amz-B0GZN9ZPRG",
