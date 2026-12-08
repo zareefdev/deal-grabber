@@ -1,7 +1,20 @@
 {
- "updatedAt": "2026-12-08T22:57:45.054Z",
+ "updatedAt": "2026-12-08T23:20:27.422Z",
  "source": "Residential Amazon scrape",
  "deals": [
+  {
+   "id": "amz-B0D2R2MXXJ",
+   "store": "Amazon",
+   "title": "OnePlus Nord Buds 3r TWS Earbuds up to 54 Hours Playback, 2-mic Clear Calls, 3D Spatial Audio, AI Translation, 12.4mm Drivers, Dual-Device Connectivity, 47ms Low Latency - Ash Black",
+   "image": "https://images-eu.ssl-images-amazon.com/images/I/51nBTTG3hNL._AC_UL300_SR300,200_.jpg",
+   "url": "https://www.amazon.in/dp/B0D2R2MXXJ?tag=mdzareef-21",
+   "price": "₹1,849",
+   "originalPrice": "",
+   "discount": 0,
+   "available": true,
+   "category": "Electronics",
+   "lastSeen": "2026-12-08T23:20:27.422Z"
+  },
   {
    "id": "amz-B0DCZ3WDTB",
    "store": "Amazon",
@@ -13,7 +26,7 @@
    "discount": 0,
    "available": true,
    "category": "Mobiles",
-   "lastSeen": "2026-12-08T22:57:45.054Z"
+   "lastSeen": "2026-12-08T23:20:27.422Z"
   },
   {
    "id": "amz-B0G2B1S4YL",
@@ -26,7 +39,7 @@
    "discount": 0,
    "available": true,
    "category": "Electronics",
-   "lastSeen": "2026-12-08T22:57:45.054Z"
+   "lastSeen": "2026-12-08T23:20:27.422Z"
   },
   {
    "id": "amz-B008FWZ5MS",
@@ -39,7 +52,7 @@
    "discount": 0,
    "available": true,
    "category": "Mobiles",
-   "lastSeen": "2026-12-08T22:57:45.054Z"
+   "lastSeen": "2026-12-08T23:20:27.422Z"
   },
   {
    "id": "amz-B0DBGP48NW",
@@ -52,7 +65,7 @@
    "discount": 0,
    "available": true,
    "category": "Electronics",
-   "lastSeen": "2026-12-08T22:57:45.054Z"
+   "lastSeen": "2026-12-08T23:20:27.422Z"
   },
   {
    "id": "amz-B0GF7KP4R9",
@@ -65,7 +78,7 @@
    "discount": 0,
    "available": true,
    "category": "Electronics",
-   "lastSeen": "2026-12-08T22:57:45.054Z"
+   "lastSeen": "2026-12-08T23:20:27.422Z"
   },
   {
    "id": "amz-B0GRGY8GTV",
@@ -78,7 +91,7 @@
    "discount": 0,
    "available": true,
    "category": "Mobiles",
-   "lastSeen": "2026-12-08T22:57:45.054Z"
+   "lastSeen": "2026-12-08T23:20:27.422Z"
   },
   {
    "id": "amz-B0DH3J6LB9",
@@ -91,7 +104,7 @@
    "discount": 0,
    "available": true,
    "category": "Mobiles",
-   "lastSeen": "2026-12-08T22:57:45.054Z"
+   "lastSeen": "2026-12-08T23:20:27.422Z"
   },
   {
    "id": "amz-B0DM243H42",
@@ -104,7 +117,7 @@
    "discount": 0,
    "available": true,
    "category": "Electronics",
-   "lastSeen": "2026-12-08T22:57:45.054Z"
+   "lastSeen": "2026-12-08T23:20:27.422Z"
   },
   {
    "id": "amz-B0HNHFLSM9",
@@ -117,7 +130,7 @@
    "discount": 0,
    "available": true,
    "category": "Mobiles",
-   "lastSeen": "2026-12-08T22:57:45.054Z"
+   "lastSeen": "2026-12-08T23:20:27.422Z"
   },
   {
    "id": "amz-B0CXM7FCHC",
@@ -130,7 +143,7 @@
    "discount": 0,
    "available": true,
    "category": "Mobiles",
-   "lastSeen": "2026-12-08T22:57:45.054Z"
+   "lastSeen": "2026-12-08T23:20:27.422Z"
   },
   {
    "id": "amz-B07T5DKR5D",
@@ -143,7 +156,7 @@
    "discount": 0,
    "available": true,
    "category": "Electronics",
-   "lastSeen": "2026-12-08T22:57:45.054Z"
+   "lastSeen": "2026-12-08T23:20:27.422Z"
   },
   {
    "id": "amz-B0DDHLPQT3",
@@ -156,7 +169,7 @@
    "discount": 0,
    "available": true,
    "category": "Electronics",
-   "lastSeen": "2026-12-08T22:57:45.054Z"
+   "lastSeen": "2026-12-08T23:20:27.422Z"
   },
   {
    "id": "amz-B01DEWVZ2C",
@@ -169,7 +182,7 @@
    "discount": 0,
    "available": true,
    "category": "Electronics",
-   "lastSeen": "2026-12-08T22:57:45.054Z"
+   "lastSeen": "2026-12-08T23:20:27.422Z"
   },
   {
    "id": "amz-B0GZN7C6X8",
@@ -182,7 +195,7 @@
    "discount": 0,
    "available": true,
    "category": "Electronics",
-   "lastSeen": "2026-12-08T22:57:45.054Z"
+   "lastSeen": "2026-12-08T23:20:27.422Z"
   },
   {
    "id": "amz-B0GZN9ZPRG",
@@ -195,7 +208,7 @@
    "discount": 0,
    "available": true,
    "category": "Electronics",
-   "lastSeen": "2026-12-08T22:57:45.054Z"
+   "lastSeen": "2026-12-08T23:20:27.422Z"
   },
   {
    "id": "amz-B0H8TCFL8X",
@@ -208,7 +221,7 @@
    "discount": 0,
    "available": true,
    "category": "Electronics",
-   "lastSeen": "2026-12-08T22:57:45.054Z"
+   "lastSeen": "2026-12-08T23:20:27.422Z"
   },
   {
    "id": "amz-B0GZMYP6Y6",
@@ -221,7 +234,7 @@
    "discount": 0,
    "available": true,
    "category": "Electronics",
-   "lastSeen": "2026-12-08T22:57:45.054Z"
+   "lastSeen": "2026-12-08T23:20:27.422Z"
   },
   {
    "id": "amz-B0GVJSTKS6",
@@ -234,7 +247,7 @@
    "discount": 0,
    "available": true,
    "category": "Electronics",
-   "lastSeen": "2026-12-08T22:57:45.054Z"
+   "lastSeen": "2026-12-08T23:20:27.422Z"
   },
   {
    "id": "amz-B0GXK5K633",
@@ -247,7 +260,7 @@
    "discount": 0,
    "available": true,
    "category": "Electronics",
-   "lastSeen": "2026-12-08T22:57:45.054Z"
+   "lastSeen": "2026-12-08T23:20:27.422Z"
   },
   {
    "id": "amz-B0GXB76VRW",
@@ -260,7 +273,7 @@
    "discount": 0,
    "available": true,
    "category": "Electronics",
-   "lastSeen": "2026-12-08T22:57:45.054Z"
+   "lastSeen": "2026-12-08T23:20:27.422Z"
   },
   {
    "id": "amz-B0GXV5313B",
@@ -273,7 +286,7 @@
    "discount": 0,
    "available": true,
    "category": "Electronics",
-   "lastSeen": "2026-12-08T22:57:45.054Z"
+   "lastSeen": "2026-12-08T23:20:27.422Z"
   },
   {
    "id": "amz-B0F3JM1YP5",
@@ -286,7 +299,7 @@
    "discount": 0,
    "available": true,
    "category": "Electronics",
-   "lastSeen": "2026-12-08T22:57:45.054Z"
+   "lastSeen": "2026-12-08T23:20:27.422Z"
   },
   {
    "id": "amz-B0HBC8Q28H",
@@ -299,7 +312,7 @@
    "discount": 0,
    "available": true,
    "category": "Electronics",
-   "lastSeen": "2026-12-08T22:57:45.054Z"
+   "lastSeen": "2026-12-08T23:20:27.422Z"
   },
   {
    "id": "amz-B0DZHNQJQW",
@@ -312,7 +325,7 @@
    "discount": 0,
    "available": true,
    "category": "Electronics",
-   "lastSeen": "2026-12-08T22:57:45.054Z"
+   "lastSeen": "2026-12-08T23:20:27.422Z"
   },
   {
    "id": "amz-B0F6ZLFNVT",
@@ -325,7 +338,7 @@
    "discount": 0,
    "available": true,
    "category": "Electronics",
-   "lastSeen": "2026-12-08T22:57:45.054Z"
+   "lastSeen": "2026-12-08T23:20:27.422Z"
   },
   {
    "id": "amz-B0GGRDG6GG",
@@ -338,7 +351,7 @@
    "discount": 0,
    "available": true,
    "category": "Electronics",
-   "lastSeen": "2026-12-08T22:57:45.054Z"
+   "lastSeen": "2026-12-08T23:20:27.422Z"
   },
   {
    "id": "amz-B0GTZ9TSDJ",
@@ -351,7 +364,7 @@
    "discount": 0,
    "available": true,
    "category": "Electronics",
-   "lastSeen": "2026-12-08T22:57:45.054Z"
+   "lastSeen": "2026-12-08T23:20:27.422Z"
   },
   {
    "id": "amz-B0FBWG1Z6Q",
@@ -364,7 +377,7 @@
    "discount": 0,
    "available": true,
    "category": "Electronics",
-   "lastSeen": "2026-12-08T22:57:45.054Z"
+   "lastSeen": "2026-12-08T23:20:27.422Z"
   },
   {
    "id": "amz-B0F84DKX8K",
@@ -377,7 +390,7 @@
    "discount": 0,
    "available": true,
    "category": "Electronics",
-   "lastSeen": "2026-12-08T22:57:45.054Z"
+   "lastSeen": "2026-12-08T23:20:27.422Z"
   },
   {
    "id": "amz-B0F7X5FC43",
@@ -390,7 +403,7 @@
    "discount": 0,
    "available": true,
    "category": "Electronics",
-   "lastSeen": "2026-12-08T22:57:45.054Z"
+   "lastSeen": "2026-12-08T23:20:27.422Z"
   },
   {
    "id": "amz-B0H5R6C68N",
@@ -403,7 +416,7 @@
    "discount": 0,
    "available": true,
    "category": "Electronics",
-   "lastSeen": "2026-12-08T22:57:45.054Z"
+   "lastSeen": "2026-12-08T23:20:27.422Z"
   },
   {
    "id": "amz-B0FDQTLSFT",
@@ -416,7 +429,7 @@
    "discount": 0,
    "available": true,
    "category": "Electronics",
-   "lastSeen": "2026-12-08T22:57:45.054Z"
+   "lastSeen": "2026-12-08T23:20:27.422Z"
   },
   {
    "id": "amz-B0F3HWNTR1",
@@ -429,7 +442,7 @@
    "discount": 0,
    "available": true,
    "category": "Electronics",
-   "lastSeen": "2026-12-08T22:57:45.054Z"
+   "lastSeen": "2026-12-08T23:20:27.422Z"
   },
   {
    "id": "amz-B0DV3JFQJD",
@@ -442,7 +455,7 @@
    "discount": 0,
    "available": true,
    "category": "Electronics",
-   "lastSeen": "2026-12-08T22:57:45.054Z"
+   "lastSeen": "2026-12-08T23:20:27.422Z"
   },
   {
    "id": "amz-B0H36VBKR9",
@@ -455,7 +468,7 @@
    "discount": 0,
    "available": true,
    "category": "Electronics",
-   "lastSeen": "2026-12-08T22:57:45.054Z"
+   "lastSeen": "2026-12-08T23:20:27.422Z"
   },
   {
    "id": "amz-B0HFWFZSHJ",
@@ -468,7 +481,7 @@
    "discount": 0,
    "available": true,
    "category": "Electronics",
-   "lastSeen": "2026-12-08T22:57:45.054Z"
+   "lastSeen": "2026-12-08T23:20:27.422Z"
   },
   {
    "id": "amz-B0FDW1R3WG",
@@ -481,7 +494,7 @@
    "discount": 0,
    "available": true,
    "category": "Electronics",
-   "lastSeen": "2026-12-08T22:57:45.054Z"
+   "lastSeen": "2026-12-08T23:20:27.422Z"
   },
   {
    "id": "amz-B0FJLSJ81W",
@@ -494,7 +507,7 @@
    "discount": 0,
    "available": true,
    "category": "Electronics",
-   "lastSeen": "2026-12-08T22:57:45.054Z"
+   "lastSeen": "2026-12-08T23:20:27.422Z"
   },
   {
    "id": "amz-B0GS8X7H59",
@@ -507,7 +520,7 @@
    "discount": 0,
    "available": true,
    "category": "Electronics",
-   "lastSeen": "2026-12-08T22:57:45.054Z"
+   "lastSeen": "2026-12-08T23:20:27.422Z"
   },
   {
    "id": "amz-B0GVK2TR19",
@@ -520,7 +533,7 @@
    "discount": 0,
    "available": true,
    "category": "Electronics",
-   "lastSeen": "2026-12-08T22:57:45.054Z"
+   "lastSeen": "2026-12-08T23:20:27.422Z"
   },
   {
    "id": "amz-B0F8BT3TQW",
@@ -533,7 +546,7 @@
    "discount": 0,
    "available": true,
    "category": "Electronics",
-   "lastSeen": "2026-12-08T22:57:45.054Z"
+   "lastSeen": "2026-12-08T23:20:27.422Z"
   },
   {
    "id": "amz-B0GVNBSXLS",
@@ -546,7 +559,7 @@
    "discount": 0,
    "available": true,
    "category": "Electronics",
-   "lastSeen": "2026-12-08T22:57:45.054Z"
+   "lastSeen": "2026-12-08T23:20:27.422Z"
   },
   {
    "id": "amz-B0HBQMYJL4",
@@ -559,7 +572,7 @@
    "discount": 0,
    "available": true,
    "category": "Electronics",
-   "lastSeen": "2026-12-08T22:57:45.054Z"
+   "lastSeen": "2026-12-08T23:20:27.422Z"
   },
   {
    "id": "amz-B0GJGCNL3B",
@@ -572,7 +585,7 @@
    "discount": 0,
    "available": true,
    "category": "Electronics",
-   "lastSeen": "2026-12-08T22:57:45.054Z"
+   "lastSeen": "2026-12-08T23:20:27.422Z"
   },
   {
    "id": "amz-B0FBS93Y6J",
@@ -585,7 +598,7 @@
    "discount": 0,
    "available": true,
    "category": "Electronics",
-   "lastSeen": "2026-12-08T22:57:45.054Z"
+   "lastSeen": "2026-12-08T23:20:27.422Z"
   },
   {
    "id": "amz-B0GYDH8JG3",
@@ -598,7 +611,7 @@
    "discount": 0,
    "available": true,
    "category": "Electronics",
-   "lastSeen": "2026-12-08T22:57:45.054Z"
+   "lastSeen": "2026-12-08T23:20:27.422Z"
   },
   {
    "id": "amz-B0FPRFBXQM",
@@ -611,7 +624,7 @@
    "discount": 0,
    "available": true,
    "category": "Electronics",
-   "lastSeen": "2026-12-08T22:57:45.054Z"
+   "lastSeen": "2026-12-08T23:20:27.422Z"
   },
   {
    "id": "amz-B08MCD9JFY",
@@ -624,7 +637,7 @@
    "discount": 0,
    "available": true,
    "category": "Electronics",
-   "lastSeen": "2026-12-08T22:57:45.054Z"
+   "lastSeen": "2026-12-08T23:20:27.422Z"
   },
   {
    "id": "amz-B00R1P3B4O",
@@ -637,7 +650,7 @@
    "discount": 0,
    "available": true,
    "category": "Electronics",
-   "lastSeen": "2026-12-08T22:57:45.054Z"
+   "lastSeen": "2026-12-08T23:20:27.422Z"
   },
   {
    "id": "amz-B0FNMHBRMX",
@@ -650,7 +663,7 @@
    "discount": 0,
    "available": true,
    "category": "Electronics",
-   "lastSeen": "2026-12-08T22:57:45.054Z"
+   "lastSeen": "2026-12-08T23:20:27.422Z"
   },
   {
    "id": "amz-B09BN2NPBD",
@@ -663,7 +676,7 @@
    "discount": 0,
    "available": true,
    "category": "Electronics",
-   "lastSeen": "2026-12-08T22:57:45.054Z"
+   "lastSeen": "2026-12-08T23:20:27.422Z"
   },
   {
    "id": "amz-B0FKT3NYWR",
@@ -676,7 +689,7 @@
    "discount": 0,
    "available": true,
    "category": "Mobiles",
-   "lastSeen": "2026-12-08T22:57:45.054Z"
+   "lastSeen": "2026-12-08T23:20:27.422Z"
   },
   {
    "id": "amz-B014SZOISM",
@@ -689,7 +702,7 @@
    "discount": 0,
    "available": true,
    "category": "Mobiles",
-   "lastSeen": "2026-12-08T22:57:45.054Z"
+   "lastSeen": "2026-12-08T23:20:27.422Z"
   },
   {
    "id": "amz-B0CPY4SLVR",
@@ -702,7 +715,7 @@
    "discount": 0,
    "available": true,
    "category": "Electronics",
-   "lastSeen": "2026-12-08T22:57:45.054Z"
+   "lastSeen": "2026-12-08T23:20:27.422Z"
   },
   {
    "id": "amz-B0GR64G4H6",
@@ -715,7 +728,7 @@
    "discount": 0,
    "available": true,
    "category": "Laptops",
-   "lastSeen": "2026-12-08T22:57:45.054Z"
+   "lastSeen": "2026-12-08T23:20:27.422Z"
   },
   {
    "id": "amz-B0H93GYSMW",
@@ -728,7 +741,7 @@
    "discount": 0,
    "available": true,
    "category": "Laptops",
-   "lastSeen": "2026-12-08T22:57:45.054Z"
+   "lastSeen": "2026-12-08T23:20:27.422Z"
   },
   {
    "id": "amz-B0GR1HPR1W",
@@ -741,7 +754,7 @@
    "discount": 0,
    "available": true,
    "category": "Laptops",
-   "lastSeen": "2026-12-08T22:57:45.054Z"
+   "lastSeen": "2026-12-08T23:20:27.422Z"
   },
   {
    "id": "amz-B0G3VCGXH6",
@@ -754,7 +767,7 @@
    "discount": 0,
    "available": true,
    "category": "Laptops",
-   "lastSeen": "2026-12-08T22:57:45.054Z"
+   "lastSeen": "2026-12-08T23:20:27.422Z"
   },
   {
    "id": "amz-B0FMS373M7",
@@ -767,7 +780,7 @@
    "discount": 0,
    "available": true,
    "category": "Laptops",
-   "lastSeen": "2026-12-08T22:57:45.054Z"
+   "lastSeen": "2026-12-08T23:20:27.422Z"
   },
   {
    "id": "amz-B0H8P1NCMN",
@@ -780,7 +793,7 @@
    "discount": 0,
    "available": true,
    "category": "Mobiles",
-   "lastSeen": "2026-12-08T22:57:45.054Z"
+   "lastSeen": "2026-12-08T23:20:27.422Z"
   },
   {
    "id": "amz-B0HJ85P481",
@@ -793,7 +806,7 @@
    "discount": 0,
    "available": true,
    "category": "Laptops",
-   "lastSeen": "2026-12-08T22:57:45.054Z"
+   "lastSeen": "2026-12-08T23:20:27.422Z"
   },
   {
    "id": "amz-B0G46HR61G",
@@ -806,7 +819,7 @@
    "discount": 0,
    "available": true,
    "category": "Laptops",
-   "lastSeen": "2026-12-08T22:57:45.054Z"
+   "lastSeen": "2026-12-08T23:20:27.422Z"
   },
   {
    "id": "amz-B0HLGM3VND",
@@ -819,7 +832,7 @@
    "discount": 0,
    "available": true,
    "category": "Laptops",
-   "lastSeen": "2026-12-08T22:57:45.054Z"
+   "lastSeen": "2026-12-08T23:20:27.422Z"
   },
   {
    "id": "amz-B0GP6LS92F",
@@ -832,7 +845,7 @@
    "discount": 0,
    "available": true,
    "category": "Laptops",
-   "lastSeen": "2026-12-08T22:57:45.054Z"
+   "lastSeen": "2026-12-08T23:20:27.422Z"
   },
   {
    "id": "amz-B0H4MMW5JZ",
@@ -845,7 +858,7 @@
    "discount": 0,
    "available": true,
    "category": "Laptops",
-   "lastSeen": "2026-12-08T22:57:45.054Z"
+   "lastSeen": "2026-12-08T23:20:27.422Z"
   },
   {
    "id": "amz-B0F29HNJL1",
@@ -858,7 +871,7 @@
    "discount": 0,
    "available": true,
    "category": "Laptops",
-   "lastSeen": "2026-12-08T22:57:45.054Z"
+   "lastSeen": "2026-12-08T23:20:27.422Z"
   },
   {
    "id": "amz-B0HLS25M5T",
@@ -871,7 +884,7 @@
    "discount": 0,
    "available": true,
    "category": "Laptops",
-   "lastSeen": "2026-12-08T22:57:45.054Z"
+   "lastSeen": "2026-12-08T23:20:27.422Z"
   },
   {
    "id": "amz-B0DB1SDB87",
@@ -884,7 +897,7 @@
    "discount": 0,
    "available": true,
    "category": "Laptops",
-   "lastSeen": "2026-12-08T22:57:45.054Z"
+   "lastSeen": "2026-12-08T23:20:27.422Z"
   },
   {
    "id": "amz-B0FFM8M9B5",
@@ -897,7 +910,7 @@
    "discount": 0,
    "available": true,
    "category": "Laptops",
-   "lastSeen": "2026-12-08T22:57:45.054Z"
+   "lastSeen": "2026-12-08T23:20:27.422Z"
   },
   {
    "id": "amz-B0GT11NJ6T",
@@ -910,7 +923,7 @@
    "discount": 0,
    "available": true,
    "category": "Laptops",
-   "lastSeen": "2026-12-08T22:57:45.054Z"
+   "lastSeen": "2026-12-08T23:20:27.422Z"
   },
   {
    "id": "amz-B0H8S8QYXF",
@@ -923,7 +936,7 @@
    "discount": 0,
    "available": true,
    "category": "Laptops",
-   "lastSeen": "2026-12-08T22:57:45.054Z"
+   "lastSeen": "2026-12-08T23:20:27.422Z"
   },
   {
    "id": "amz-B0GSZW682H",
@@ -936,7 +949,7 @@
    "discount": 0,
    "available": true,
    "category": "Laptops",
-   "lastSeen": "2026-12-08T22:57:45.054Z"
+   "lastSeen": "2026-12-08T23:20:27.422Z"
   },
   {
    "id": "amz-B0HLRL2N6J",
@@ -949,7 +962,7 @@
    "discount": 0,
    "available": true,
    "category": "Laptops",
-   "lastSeen": "2026-12-08T22:57:45.054Z"
+   "lastSeen": "2026-12-08T23:20:27.422Z"
   },
   {
    "id": "amz-B09B2DNZFG",
@@ -962,7 +975,7 @@
    "discount": 0,
    "available": true,
    "category": "Laptops",
-   "lastSeen": "2026-12-08T22:57:45.054Z"
+   "lastSeen": "2026-12-08T23:20:27.422Z"
   },
   {
    "id": "amz-B0HGXVSQ9R",
@@ -975,7 +988,7 @@
    "discount": 0,
    "available": true,
    "category": "Laptops",
-   "lastSeen": "2026-12-08T22:57:45.054Z"
+   "lastSeen": "2026-12-08T23:20:27.422Z"
   },
   {
    "id": "amz-B0DSFQZTVW",
@@ -988,7 +1001,7 @@
    "discount": 0,
    "available": true,
    "category": "Laptops",
-   "lastSeen": "2026-12-08T22:57:45.054Z"
+   "lastSeen": "2026-12-08T23:20:27.422Z"
   },
   {
    "id": "amz-B0FFMQB3KL",
@@ -1001,7 +1014,7 @@
    "discount": 0,
    "available": true,
    "category": "Laptops",
-   "lastSeen": "2026-12-08T22:57:45.054Z"
+   "lastSeen": "2026-12-08T23:20:27.422Z"
   },
   {
    "id": "amz-B0GR1528P7",
@@ -1014,7 +1027,7 @@
    "discount": 0,
    "available": true,
    "category": "Laptops",
-   "lastSeen": "2026-12-08T22:57:45.054Z"
+   "lastSeen": "2026-12-08T23:20:27.422Z"
   },
   {
    "id": "amz-B0HJ2GCZDT",
@@ -1027,7 +1040,7 @@
    "discount": 0,
    "available": true,
    "category": "Laptops",
-   "lastSeen": "2026-12-08T22:57:45.054Z"
+   "lastSeen": "2026-12-08T23:20:27.422Z"
   },
   {
    "id": "amz-B0H2J8DDKH",
@@ -1040,7 +1053,7 @@
    "discount": 0,
    "available": true,
    "category": "Laptops",
-   "lastSeen": "2026-12-08T22:57:45.054Z"
+   "lastSeen": "2026-12-08T23:20:27.422Z"
   },
   {
    "id": "amz-B0DCSYTVDD",
@@ -1053,7 +1066,7 @@
    "discount": 0,
    "available": true,
    "category": "Laptops",
-   "lastSeen": "2026-12-08T22:57:45.054Z"
+   "lastSeen": "2026-12-08T23:20:27.422Z"
   },
   {
    "id": "amz-B0HKJ7Y4V6",
@@ -1066,7 +1079,7 @@
    "discount": 0,
    "available": true,
    "category": "Laptops",
-   "lastSeen": "2026-12-08T22:57:45.054Z"
+   "lastSeen": "2026-12-08T23:20:27.422Z"
   },
   {
    "id": "amz-B0HL4T3QXJ",
@@ -1079,7 +1092,7 @@
    "discount": 0,
    "available": true,
    "category": "Laptops",
-   "lastSeen": "2026-12-08T22:57:45.054Z"
+   "lastSeen": "2026-12-08T23:20:27.422Z"
   },
   {
    "id": "amz-B0FLF44GTQ",
@@ -1092,7 +1105,7 @@
    "discount": 0,
    "available": true,
    "category": "Electronics",
-   "lastSeen": "2026-12-08T22:57:45.054Z"
+   "lastSeen": "2026-12-08T23:20:27.422Z"
   },
   {
    "id": "amz-B0G1T2GZP9",
@@ -1105,7 +1118,7 @@
    "discount": 0,
    "available": true,
    "category": "Electronics",
-   "lastSeen": "2026-12-08T22:57:45.054Z"
+   "lastSeen": "2026-12-08T23:20:27.422Z"
   },
   {
    "id": "amz-B0C497MSQN",
@@ -1118,7 +1131,7 @@
    "discount": 0,
    "available": true,
    "category": "Electronics",
-   "lastSeen": "2026-12-08T22:57:45.054Z"
+   "lastSeen": "2026-12-08T23:20:27.422Z"
   },
   {
    "id": "amz-B0H3BXLJ3T",
@@ -1131,7 +1144,7 @@
    "discount": 0,
    "available": true,
    "category": "Electronics",
-   "lastSeen": "2026-12-08T22:57:45.054Z"
+   "lastSeen": "2026-12-08T23:20:27.422Z"
   },
   {
    "id": "amz-B0DB5XSKLJ",
@@ -1144,7 +1157,7 @@
    "discount": 0,
    "available": true,
    "category": "Mobiles",
-   "lastSeen": "2026-12-08T22:57:45.054Z"
+   "lastSeen": "2026-12-08T23:20:27.422Z"
   },
   {
    "id": "amz-B0CLJ5JH3T",
@@ -1157,7 +1170,7 @@
    "discount": 0,
    "available": true,
    "category": "Electronics",
-   "lastSeen": "2026-12-08T22:57:45.054Z"
+   "lastSeen": "2026-12-08T23:20:27.422Z"
   },
   {
    "id": "amz-B0DY825T4W",
@@ -1170,7 +1183,7 @@
    "discount": 0,
    "available": true,
    "category": "Electronics",
-   "lastSeen": "2026-12-08T22:57:45.054Z"
+   "lastSeen": "2026-12-08T23:20:27.422Z"
   },
   {
    "id": "amz-B0B6BLTGTT",
@@ -1183,7 +1196,7 @@
    "discount": 0,
    "available": true,
    "category": "Electronics",
-   "lastSeen": "2026-12-08T22:57:45.054Z"
+   "lastSeen": "2026-12-08T23:20:27.422Z"
   },
   {
    "id": "amz-B0FC6CGZTP",
@@ -1196,7 +1209,7 @@
    "discount": 0,
    "available": true,
    "category": "Electronics",
-   "lastSeen": "2026-12-08T22:57:45.054Z"
+   "lastSeen": "2026-12-08T23:20:27.422Z"
   },
   {
    "id": "amz-B0HRK6638R",
@@ -1209,7 +1222,7 @@
    "discount": 0,
    "available": true,
    "category": "Electronics",
-   "lastSeen": "2026-12-08T22:57:45.054Z"
+   "lastSeen": "2026-12-08T23:20:27.422Z"
   },
   {
    "id": "amz-B0DSF14WQZ",
@@ -1222,7 +1235,7 @@
    "discount": 0,
    "available": true,
    "category": "Electronics",
-   "lastSeen": "2026-12-08T22:57:45.054Z"
+   "lastSeen": "2026-12-08T23:20:27.422Z"
   },
   {
    "id": "amz-B09MKJN2NB",
@@ -1235,7 +1248,7 @@
    "discount": 0,
    "available": true,
    "category": "Electronics",
-   "lastSeen": "2026-12-08T22:57:45.054Z"
+   "lastSeen": "2026-12-08T23:20:27.422Z"
   },
   {
    "id": "amz-B0HGG9H3CH",
@@ -1248,7 +1261,7 @@
    "discount": 0,
    "available": true,
    "category": "Electronics",
-   "lastSeen": "2026-12-08T22:57:45.054Z"
+   "lastSeen": "2026-12-08T23:20:27.422Z"
   },
   {
    "id": "amz-B0DY2SWV16",
@@ -1261,7 +1274,7 @@
    "discount": 0,
    "available": true,
    "category": "Electronics",
-   "lastSeen": "2026-12-08T22:57:45.054Z"
+   "lastSeen": "2026-12-08T23:20:27.422Z"
   },
   {
    "id": "amz-B09WJCRHKV",
@@ -1274,7 +1287,7 @@
    "discount": 0,
    "available": true,
    "category": "Electronics",
-   "lastSeen": "2026-12-08T22:57:45.054Z"
+   "lastSeen": "2026-12-08T23:20:27.422Z"
   },
   {
    "id": "amz-B0CQCL7G4K",
@@ -1287,7 +1300,7 @@
    "discount": 0,
    "available": true,
    "category": "Electronics",
-   "lastSeen": "2026-12-08T22:57:45.054Z"
+   "lastSeen": "2026-12-08T23:20:27.422Z"
   },
   {
    "id": "amz-B0DFYL4635",
@@ -1300,7 +1313,7 @@
    "discount": 0,
    "available": true,
    "category": "Electronics",
-   "lastSeen": "2026-12-08T22:57:45.054Z"
+   "lastSeen": "2026-12-08T23:20:27.422Z"
   },
   {
    "id": "amz-B0CG1Y3336",
@@ -1313,7 +1326,7 @@
    "discount": 0,
    "available": true,
    "category": "Electronics",
-   "lastSeen": "2026-12-08T22:57:45.054Z"
+   "lastSeen": "2026-12-08T23:20:27.422Z"
   },
   {
    "id": "amz-B0HK2GHWF7",
@@ -1326,7 +1339,7 @@
    "discount": 0,
    "available": true,
    "category": "Electronics",
-   "lastSeen": "2026-12-08T22:57:45.054Z"
+   "lastSeen": "2026-12-08T23:20:27.422Z"
   },
   {
    "id": "amz-B0FQG8MSVT",
@@ -1339,7 +1352,7 @@
    "discount": 0,
    "available": true,
    "category": "Electronics",
-   "lastSeen": "2026-12-08T22:57:45.054Z"
+   "lastSeen": "2026-12-08T23:20:27.422Z"
   },
   {
    "id": "amz-B0GF4N4DW7",
@@ -1352,7 +1365,7 @@
    "discount": 0,
    "available": true,
    "category": "Electronics",
-   "lastSeen": "2026-12-08T22:57:45.054Z"
+   "lastSeen": "2026-12-08T23:20:27.422Z"
   },
   {
    "id": "amz-B0HLPDXC9L",
@@ -1365,7 +1378,7 @@
    "discount": 0,
    "available": true,
    "category": "Electronics",
-   "lastSeen": "2026-12-08T22:57:45.054Z"
+   "lastSeen": "2026-12-08T23:20:27.422Z"
   },
   {
    "id": "amz-B0HG9NPGZS",
@@ -1378,7 +1391,7 @@
    "discount": 0,
    "available": true,
    "category": "Mobiles",
-   "lastSeen": "2026-12-08T22:57:45.054Z"
+   "lastSeen": "2026-12-08T23:20:27.422Z"
   },
   {
    "id": "amz-B0HK3NTK7L",
@@ -1391,7 +1404,7 @@
    "discount": 0,
    "available": true,
    "category": "Electronics",
-   "lastSeen": "2026-12-08T22:57:45.054Z"
+   "lastSeen": "2026-12-08T23:20:27.422Z"
   },
   {
    "id": "amz-B0HK7XKRZ9",
@@ -1404,7 +1417,7 @@
    "discount": 0,
    "available": true,
    "category": "Electronics",
-   "lastSeen": "2026-12-08T22:57:45.054Z"
+   "lastSeen": "2026-12-08T23:20:27.422Z"
   },
   {
    "id": "amz-B0HK4MDSZ6",
@@ -1417,7 +1430,7 @@
    "discount": 0,
    "available": true,
    "category": "Mobiles",
-   "lastSeen": "2026-12-08T22:57:45.054Z"
+   "lastSeen": "2026-12-08T23:20:27.422Z"
   },
   {
    "id": "amz-B0H7MKDG6H",
@@ -1430,7 +1443,7 @@
    "discount": 0,
    "available": true,
    "category": "Mobiles",
-   "lastSeen": "2026-12-08T22:57:45.054Z"
+   "lastSeen": "2026-12-08T23:20:27.422Z"
   },
   {
    "id": "amz-B0HJBCJK3W",
@@ -1443,7 +1456,7 @@
    "discount": 0,
    "available": true,
    "category": "Electronics",
-   "lastSeen": "2026-12-08T22:57:45.054Z"
+   "lastSeen": "2026-12-08T23:20:27.422Z"
   },
   {
    "id": "amz-B0HJBHPD3R",
@@ -1456,7 +1469,7 @@
    "discount": 0,
    "available": true,
    "category": "Electronics",
-   "lastSeen": "2026-12-08T22:57:45.054Z"
+   "lastSeen": "2026-12-08T23:20:27.422Z"
   },
   {
    "id": "amz-B0HF1MVDHR",
@@ -1469,7 +1482,7 @@
    "discount": 0,
    "available": true,
    "category": "Electronics",
-   "lastSeen": "2026-12-08T22:57:45.054Z"
+   "lastSeen": "2026-12-08T23:20:27.422Z"
   },
   {
    "id": "amz-B0HCNHGQDD",
@@ -1482,7 +1495,7 @@
    "discount": 0,
    "available": true,
    "category": "Electronics",
-   "lastSeen": "2026-12-08T22:57:45.054Z"
+   "lastSeen": "2026-12-08T23:20:27.422Z"
   },
   {
    "id": "amz-B0HCB99FYF",
@@ -1495,7 +1508,7 @@
    "discount": 0,
    "available": true,
    "category": "Mobiles",
-   "lastSeen": "2026-12-08T22:57:45.054Z"
+   "lastSeen": "2026-12-08T23:20:27.422Z"
   },
   {
    "id": "amz-B0HN2185L8",
@@ -1508,7 +1521,7 @@
    "discount": 0,
    "available": true,
    "category": "Mobiles",
-   "lastSeen": "2026-12-08T22:57:45.054Z"
+   "lastSeen": "2026-12-08T23:20:27.422Z"
   },
   {
    "id": "amz-B0HNNMWMC4",
@@ -1521,7 +1534,7 @@
    "discount": 0,
    "available": true,
    "category": "Mobiles",
-   "lastSeen": "2026-12-08T22:57:45.054Z"
+   "lastSeen": "2026-12-08T23:20:27.422Z"
   },
   {
    "id": "amz-B0HFR6KZTC",
@@ -1534,7 +1547,7 @@
    "discount": 0,
    "available": true,
    "category": "Electronics",
-   "lastSeen": "2026-12-08T22:57:45.054Z"
+   "lastSeen": "2026-12-08T23:20:27.422Z"
   },
   {
    "id": "amz-B0HNDJSB4Z",
@@ -1547,7 +1560,7 @@
    "discount": 0,
    "available": true,
    "category": "Laptops",
-   "lastSeen": "2026-12-08T22:57:45.054Z"
+   "lastSeen": "2026-12-08T23:20:27.422Z"
   },
   {
    "id": "amz-B0HKJ9YVH1",
@@ -1560,293 +1573,7 @@
    "discount": 0,
    "available": true,
    "category": "Laptops",
-   "lastSeen": "2026-12-08T22:57:45.054Z"
-  },
-  {
-   "id": "amz-B0HSRTYN5T",
-   "store": "Amazon",
-   "title": "𝗗𝗲𝗹𝗹Laptop Model 3410 Business Laptop | Core i5 10th Gen | 8GB DDR4 RAM | 256GB SSD | 14\" Full HD Display | Win 10 | A+Condition (Pre-Owned & Tested)",
-   "image": "https://m.media-amazon.com/images/I/51LHNjAjH9L._AC_UY218_.jpg",
-   "url": "https://www.amazon.in/dp/B0HSRTYN5T?tag=mdzareef-21",
-   "price": "₹25,499",
-   "originalPrice": "₹64,999",
-   "discount": 61,
-   "available": true,
-   "category": "Laptops",
-   "lastSeen": "2026-12-08T22:57:45.054Z"
-  },
-  {
-   "id": "amz-B0G2MT8YVV",
-   "store": "Amazon",
-   "title": "Neopticon EBook 11.6\" HD Laptop | Best Student & Office Work Laptop | Celeron N4020 | 4GB DDR4 | 128GB eMMC + M.2 SSD Expandable Slot | Win 11 Home |31Wh Battery | UHD Graphics 600 | Black",
-   "image": "https://m.media-amazon.com/images/I/71F8TUSryhL._AC_UY218_.jpg",
-   "url": "https://www.amazon.in/dp/B0G2MT8YVV?tag=mdzareef-21",
-   "price": "₹13,468",
-   "originalPrice": "₹25,000",
-   "discount": 46,
-   "available": true,
-   "category": "Laptops",
-   "lastSeen": "2026-12-08T22:57:45.054Z"
-  },
-  {
-   "id": "amz-B0GZ3FBR3W",
-   "store": "Amazon",
-   "title": "HP 15, Intel Core 5 120U (14th Gen) 8GB DDR4, 512GB SSD, FHD, Anti-Glare, Micro-Edge, 15.6''/39.6cm, Win11, M365(1yr)* Offic24, Silver,1.65kg, fd1444TU/fd1654tu, FHD Camera w/Shutter, Backlit Laptop",
-   "image": "https://m.media-amazon.com/images/I/719lk7wOueL._AC_UY218_.jpg",
-   "url": "https://www.amazon.in/dp/B0GZ3FBR3W?tag=mdzareef-21",
-   "price": "₹74,990",
-   "originalPrice": "₹1,08,576",
-   "discount": 31,
-   "available": true,
-   "category": "Laptops",
-   "lastSeen": "2026-12-08T22:57:45.054Z"
-  },
-  {
-   "id": "amz-B09BB8DQKN",
-   "store": "Amazon",
-   "title": "ASUS Vivobook 15 (2026),Intel Core 3 100U (i3-14th Gen), Intel iGPU, 8GB/512GB,FHD,15.6\"(39.6 cm),Windows 11,M365 Basic(1 Year)* Office 2024,Cool Silver,1.7 Kg, X1504VAP-BQ1321WS,Thin & Light Laptop",
-   "image": "https://m.media-amazon.com/images/I/7107vv60uqL._AC_UY218_.jpg",
-   "url": "https://www.amazon.in/dp/B09BB8DQKN?tag=mdzareef-21",
-   "price": "₹51,650",
-   "originalPrice": "₹84,990",
-   "discount": 39,
-   "available": true,
-   "category": "Laptops",
-   "lastSeen": "2026-12-08T22:57:45.054Z"
-  },
-  {
-   "id": "amz-B0GHSYD43X",
-   "store": "Amazon",
-   "title": "HP Professional 15 (2026), Intel (i3 14th Gen) Core 3 100U - (8 GB DDR5/512 GB SSD/Intel UHD Graphics) - Thin & Light Business Laptop/15.6\" FHD/Silver/1.5kg",
-   "image": "https://m.media-amazon.com/images/I/81O2FaZ1L2L._AC_UY218_.jpg",
-   "url": "https://www.amazon.in/dp/B0GHSYD43X?tag=mdzareef-21",
-   "price": "₹48,580",
-   "originalPrice": "₹1,45,899",
-   "discount": 67,
-   "available": true,
-   "category": "Laptops",
-   "lastSeen": "2026-12-08T22:57:45.054Z"
-  },
-  {
-   "id": "amz-B0C5JPYF86",
-   "store": "Amazon",
-   "title": "Fujifilm Instax Square SQ40 Black",
-   "image": "https://m.media-amazon.com/images/I/617DF3wgMyL._AC_UY218_.jpg",
-   "url": "https://www.amazon.in/dp/B0C5JPYF86?tag=mdzareef-21",
-   "price": "₹13,999",
-   "originalPrice": "₹16,999",
-   "discount": 18,
-   "available": true,
-   "category": "Electronics",
-   "lastSeen": "2026-12-08T22:57:45.054Z"
-  },
-  {
-   "id": "amz-B08H89FP2P",
-   "store": "Amazon",
-   "title": "Fujifilm Instax Square SQ1 Camera - Glacier Blue",
-   "image": "https://m.media-amazon.com/images/I/51eEzK9t01L._AC_UY218_.jpg",
-   "url": "https://www.amazon.in/dp/B08H89FP2P?tag=mdzareef-21",
-   "price": "₹10,171",
-   "originalPrice": "₹13,999",
-   "discount": 27,
-   "available": true,
-   "category": "Electronics",
-   "lastSeen": "2026-12-08T22:57:45.054Z"
-  },
-  {
-   "id": "amz-B0D647ST7B",
-   "store": "Amazon",
-   "title": "Fujifilm Instax Mini LiPlay Hybrid Instant Camera (White)",
-   "image": "https://m.media-amazon.com/images/I/51fKUWUMnfL._AC_UY218_.jpg",
-   "url": "https://www.amazon.in/dp/B0D647ST7B?tag=mdzareef-21",
-   "price": "₹15,979",
-   "originalPrice": "₹18,999",
-   "discount": 16,
-   "available": true,
-   "category": "Electronics",
-   "lastSeen": "2026-12-08T22:57:45.054Z"
-  },
-  {
-   "id": "amz-B0CJKYKT2P",
-   "store": "Amazon",
-   "title": "Fujifilm Instax Pal Pistachio Green",
-   "image": "https://m.media-amazon.com/images/I/51JcyXgEgtL._AC_UY218_.jpg",
-   "url": "https://www.amazon.in/dp/B0CJKYKT2P?tag=mdzareef-21",
-   "price": "₹10,999",
-   "originalPrice": "₹13,999",
-   "discount": 21,
-   "available": true,
-   "category": "Electronics",
-   "lastSeen": "2026-12-08T22:57:45.054Z"
-  },
-  {
-   "id": "amz-B0HJWHBFKL",
-   "store": "Amazon",
-   "title": "PLAYZZ 48MP Digital Camera with 180° Flip Screen, Fill Light & 8GB SD Card, Compact Point & Shoot Selfie Vlogging Camera for Beginners, Teens & Travel - White",
-   "image": "https://m.media-amazon.com/images/I/61vAdnzn-1L._AC_UY218_.jpg",
-   "url": "https://www.amazon.in/dp/B0HJWHBFKL?tag=mdzareef-21",
-   "price": "₹2,499",
-   "originalPrice": "₹3,999",
-   "discount": 38,
-   "available": true,
-   "category": "Electronics",
-   "lastSeen": "2026-12-08T22:57:45.054Z"
-  },
-  {
-   "id": "amz-B0HJZS8HNP",
-   "store": "Amazon",
-   "title": "Blush Sliding Retro Digital Camera, 64MP 4K Point & Shoot Camera with Auto Focus, 16X Digital Zoom & 2.8\" IPS Screen, Compact Vlogging Camera for Travel & Everyday Photography - Pink",
-   "image": "https://m.media-amazon.com/images/I/71L7l+C6+vL._AC_UY218_.jpg",
-   "url": "https://www.amazon.in/dp/B0HJZS8HNP?tag=mdzareef-21",
-   "price": "₹6,199",
-   "originalPrice": "₹8,999",
-   "discount": 31,
-   "available": true,
-   "category": "Electronics",
-   "lastSeen": "2026-12-08T22:57:45.054Z"
-  },
-  {
-   "id": "amz-B0D5J4749K",
-   "store": "Amazon",
-   "title": "instax Fujifilm Wide 400 Instant Camera- Green",
-   "image": "https://m.media-amazon.com/images/I/71pBOAvS5wL._AC_UY218_.jpg",
-   "url": "https://www.amazon.in/dp/B0D5J4749K?tag=mdzareef-21",
-   "price": "₹14,999",
-   "originalPrice": "₹18,999",
-   "discount": 21,
-   "available": true,
-   "category": "Electronics",
-   "lastSeen": "2026-12-08T22:57:45.054Z"
-  },
-  {
-   "id": "amz-B0DYVSGMT5",
-   "store": "Amazon",
-   "title": "Fujifilm Instax Mini 41",
-   "image": "https://m.media-amazon.com/images/I/71lgMpNipIL._AC_UY218_.jpg",
-   "url": "https://www.amazon.in/dp/B0DYVSGMT5?tag=mdzareef-21",
-   "price": "₹10,499",
-   "originalPrice": "₹13,999",
-   "discount": 25,
-   "available": true,
-   "category": "Electronics",
-   "lastSeen": "2026-12-08T22:57:45.054Z"
-  },
-  {
-   "id": "amz-B0F2GBXRYQ",
-   "store": "Amazon",
-   "title": "Cason 48MP Digital Camera for Kids & Adults -Real Photo & Video Mini Camera for Photography 2.4” Rotating Screen, Built in Games Kids Cameras for 5-15 Years Girls & Boys with 8 GB Sd Card (Pink)",
-   "image": "https://m.media-amazon.com/images/I/71b82+sYMHL._AC_UY218_.jpg",
-   "url": "https://www.amazon.in/dp/B0F2GBXRYQ?tag=mdzareef-21",
-   "price": "₹2,695",
-   "originalPrice": "₹4,995",
-   "discount": 46,
-   "available": true,
-   "category": "Electronics",
-   "lastSeen": "2026-12-08T22:57:45.054Z"
-  },
-  {
-   "id": "amz-B0GQZBFLDK",
-   "store": "Amazon",
-   "title": "4K Vlogging Camera with 330° Rotating Lens & Face Tracking, Portable Pocket Digital Camera for YouTube TikTok with WiFi, Includes 16GB Card, Tripod & Carrying Bag,Black",
-   "image": "https://m.media-amazon.com/images/I/51yk54xeKGL._AC_UY218_.jpg",
-   "url": "https://www.amazon.in/dp/B0GQZBFLDK?tag=mdzareef-21",
-   "price": "₹7,990",
-   "originalPrice": "₹19,999",
-   "discount": 60,
-   "available": true,
-   "category": "Electronics",
-   "lastSeen": "2026-12-08T22:57:45.054Z"
-  },
-  {
-   "id": "amz-B0FKMLFTY8",
-   "store": "Amazon",
-   "title": "Sony Alpha ZV-E10K (Previously ZV-E10L)| APS-C Interchangeable-Lens Mirrorless vlog Camera|Upgraded SELP1650 (Ver 2) Power Zoom Lens | 24.2 MP|4K Recording |Made for Creators (DSLR)|-Black",
-   "image": "https://m.media-amazon.com/images/I/712ywHZbdNL._AC_UY218_.jpg",
-   "url": "https://www.amazon.in/dp/B0FKMLFTY8?tag=mdzareef-21",
-   "price": "₹61,400",
-   "originalPrice": "₹72,990",
-   "discount": 16,
-   "available": true,
-   "category": "Electronics",
-   "lastSeen": "2026-12-08T22:57:45.054Z"
-  },
-  {
-   "id": "amz-B0BYZHDRN6",
-   "store": "Amazon",
-   "title": "Canon EOS R50 RF-S18-45mm f/4.5-6.3 is STM Mirrorless Camera (Black)- 4K Video Vlogging with 24.2 MP",
-   "image": "https://m.media-amazon.com/images/I/81LskAU5h1L._AC_UY218_.jpg",
-   "url": "https://www.amazon.in/dp/B0BYZHDRN6?tag=mdzareef-21",
-   "price": "₹64,989",
-   "originalPrice": "₹75,995",
-   "discount": 14,
-   "available": true,
-   "category": "Electronics",
-   "lastSeen": "2026-12-08T22:57:45.054Z"
-  },
-  {
-   "id": "amz-B0HRZNW5S4",
-   "store": "Amazon",
-   "title": "Video Calling Camera Indoor 1080P Full HD WiFi Security Camera",
-   "image": "https://m.media-amazon.com/images/I/61A7csTSgrL._AC_UY218_.jpg",
-   "url": "https://www.amazon.in/dp/B0HRZNW5S4?tag=mdzareef-21",
-   "price": "₹2,499",
-   "originalPrice": "₹5,999",
-   "discount": 58,
-   "available": true,
-   "category": "Electronics",
-   "lastSeen": "2026-12-08T22:57:45.054Z"
-  },
-  {
-   "id": "amz-B0HKR7SR72",
-   "store": "Amazon",
-   "title": "Vintage Digicam for Kids and Adults, Retro Aesthetic 48MP 1080P Photo Video Camera with 2.4 Inch Rotating Flip Screen, 8X Zoom, Games, Filters, Selfie, Rechargeable 8GB Card, Ages 5-15",
-   "image": "https://m.media-amazon.com/images/I/61D5D5bZWXL._AC_UY218_.jpg",
-   "url": "https://www.amazon.in/dp/B0HKR7SR72?tag=mdzareef-21",
-   "price": "₹2,470",
-   "originalPrice": "₹5,600",
-   "discount": 56,
-   "available": true,
-   "category": "Electronics",
-   "lastSeen": "2026-12-08T22:57:45.054Z"
-  },
-  {
-   "id": "amz-B0CFZRPQMZ",
-   "store": "Amazon",
-   "title": "Saneen Digital Camera, 4K Cameras for Photography and Video, 64MP WiFi Touchscreen, Vlogging Camera for YouTube with Flash, 32GB Card, Sunshade, 3000mAh Battery, Front Cameras",
-   "image": "https://m.media-amazon.com/images/I/711X0g9zd5L._AC_UY218_.jpg",
-   "url": "https://www.amazon.in/dp/B0CFZRPQMZ?tag=mdzareef-21",
-   "price": "₹14,875",
-   "originalPrice": "₹29,999",
-   "discount": 50,
-   "available": true,
-   "category": "Electronics",
-   "lastSeen": "2026-12-08T22:57:45.054Z"
-  },
-  {
-   "id": "amz-B0H45JCZV5",
-   "store": "Amazon",
-   "title": "SNAPPSY 1080P HD Recording Retro Sensor Camera Anti-Stabilization Compact Digital Camera Built-in Flash Photography Equipment 50 Megapixels for Students, Teens, Beginners, Travel, Pink, No Card",
-   "image": "https://m.media-amazon.com/images/I/61fCWaK6fsL._AC_UY218_.jpg",
-   "url": "https://www.amazon.in/dp/B0H45JCZV5?tag=mdzareef-21",
-   "price": "₹2,899",
-   "originalPrice": "₹4,999",
-   "discount": 42,
-   "available": true,
-   "category": "Electronics",
-   "lastSeen": "2026-12-08T22:57:45.054Z"
-  },
-  {
-   "id": "amz-B0HH9K634M",
-   "store": "Amazon",
-   "title": "48MP Digital Camera for Kids & Adults -Real Photo & Video Mini Camera for Photography 2.4” Rotating Screen, Built in Games Kids Cameras for 5-15 Years with 8 GB Sd Card(White)",
-   "image": "https://m.media-amazon.com/images/I/61zZUTCsSKL._AC_UY218_.jpg",
-   "url": "https://www.amazon.in/dp/B0HH9K634M?tag=mdzareef-21",
-   "price": "₹2,478",
-   "originalPrice": "₹4,999",
-   "discount": 50,
-   "available": true,
-   "category": "Electronics",
-   "lastSeen": "2026-12-08T22:57:45.054Z"
+   "lastSeen": "2026-12-08T23:20:27.422Z"
   },
   {
    "id": "amz-B0HMRVGQLQ",
@@ -1859,7 +1586,7 @@
    "discount": 20,
    "available": true,
    "category": "Mobiles",
-   "lastSeen": "2026-12-08T22:57:45.054Z"
+   "lastSeen": "2026-12-08T23:20:27.422Z"
   },
   {
    "id": "amz-B0HMRW4MT9",
@@ -1872,7 +1599,7 @@
    "discount": 17,
    "available": true,
    "category": "Mobiles",
-   "lastSeen": "2026-12-08T22:57:45.054Z"
+   "lastSeen": "2026-12-08T23:20:27.422Z"
   },
   {
    "id": "amz-B0H1BMBX9R",
@@ -1885,7 +1612,7 @@
    "discount": 18,
    "available": true,
    "category": "Mobiles",
-   "lastSeen": "2026-12-08T22:57:45.054Z"
+   "lastSeen": "2026-12-08T23:20:27.422Z"
   },
   {
    "id": "amz-B0FN7QTRPY",
@@ -1898,7 +1625,7 @@
    "discount": 29,
    "available": true,
    "category": "Mobiles",
-   "lastSeen": "2026-12-08T22:57:45.054Z"
+   "lastSeen": "2026-12-08T23:20:27.422Z"
   },
   {
    "id": "amz-B0F4DJSLJL",
@@ -1911,7 +1638,7 @@
    "discount": 41,
    "available": true,
    "category": "Mobiles",
-   "lastSeen": "2026-12-08T22:57:45.054Z"
+   "lastSeen": "2026-12-08T23:20:27.422Z"
   },
   {
    "id": "amz-B0GFVKCNP1",
@@ -1924,7 +1651,7 @@
    "discount": 4,
    "available": true,
    "category": "Mobiles",
-   "lastSeen": "2026-12-08T22:57:45.054Z"
+   "lastSeen": "2026-12-08T23:20:27.422Z"
   },
   {
    "id": "amz-B0GW8DSXW8",
@@ -1937,7 +1664,7 @@
    "discount": 32,
    "available": true,
    "category": "Mobiles",
-   "lastSeen": "2026-12-08T22:57:45.054Z"
+   "lastSeen": "2026-12-08T23:20:27.422Z"
   },
   {
    "id": "amz-B0H2X787VM",
@@ -1950,20 +1677,20 @@
    "discount": 42,
    "available": true,
    "category": "Mobiles",
-   "lastSeen": "2026-12-08T22:57:45.054Z"
+   "lastSeen": "2026-12-08T23:20:27.422Z"
   },
   {
-   "id": "amz-B0H83XVS8S",
+   "id": "amz-B0H3KBZ4J9",
    "store": "Amazon",
-   "title": "realme C100x 4G Smartphone 4+64GB Blue",
-   "image": "https://m.media-amazon.com/images/I/71nigHWkvNL._AC_UY218_.jpg",
-   "url": "https://www.amazon.in/dp/B0H83XVS8S?tag=mdzareef-21",
-   "price": "₹17,999",
-   "originalPrice": "₹29,999",
-   "discount": 40,
+   "title": "OnePlus 15R | 16GB+512GB | Charcoal Black | World's First Snapdragon® 8 Gen 5 | 7400mAh Battery | Personalised AI | Game-Changing 165Hz Display | IP68 IP69 IP66 & IP69K | 4K 120fps Video",
+   "image": "https://m.media-amazon.com/images/I/61AsNTuJ6mL._AC_UY218_.jpg",
+   "url": "https://www.amazon.in/dp/B0H3KBZ4J9?tag=mdzareef-21",
+   "price": "₹66,999",
+   "originalPrice": "₹68,999",
+   "discount": 3,
    "available": true,
    "category": "Mobiles",
-   "lastSeen": "2026-12-08T22:57:45.054Z"
+   "lastSeen": "2026-12-08T23:20:27.422Z"
   },
   {
    "id": "amz-B0H293SFTR",
@@ -1976,7 +1703,7 @@
    "discount": 20,
    "available": true,
    "category": "Mobiles",
-   "lastSeen": "2026-12-08T22:57:45.054Z"
+   "lastSeen": "2026-12-08T23:20:27.422Z"
   },
   {
    "id": "amz-B0FT7T3GZF",
@@ -1989,7 +1716,7 @@
    "discount": 29,
    "available": true,
    "category": "Mobiles",
-   "lastSeen": "2026-12-08T22:57:45.054Z"
+   "lastSeen": "2026-12-08T23:20:27.422Z"
   },
   {
    "id": "amz-B0H2X2RJWP",
@@ -2002,7 +1729,7 @@
    "discount": 42,
    "available": true,
    "category": "Mobiles",
-   "lastSeen": "2026-12-08T22:57:45.054Z"
+   "lastSeen": "2026-12-08T23:20:27.422Z"
   },
   {
    "id": "amz-B0FVW9B8GQ",
@@ -2015,7 +1742,7 @@
    "discount": 37,
    "available": true,
    "category": "Mobiles",
-   "lastSeen": "2026-12-08T22:57:45.054Z"
+   "lastSeen": "2026-12-08T23:20:27.422Z"
   },
   {
    "id": "amz-B0H6HY2C29",
@@ -2028,7 +1755,7 @@
    "discount": 18,
    "available": true,
    "category": "Mobiles",
-   "lastSeen": "2026-12-08T22:57:45.054Z"
+   "lastSeen": "2026-12-08T23:20:27.422Z"
   },
   {
    "id": "amz-B0HHFH1VV4",
@@ -2041,7 +1768,7 @@
    "discount": 32,
    "available": true,
    "category": "Mobiles",
-   "lastSeen": "2026-12-08T22:57:45.054Z"
+   "lastSeen": "2026-12-08T23:20:27.422Z"
   },
   {
    "id": "amz-B0GVZKMS6D",
@@ -2054,20 +1781,7 @@
    "discount": 34,
    "available": true,
    "category": "Mobiles",
-   "lastSeen": "2026-12-08T22:57:45.054Z"
-  },
-  {
-   "id": "amz-B0GRBH8916",
-   "store": "Amazon",
-   "title": "realme P4 Lite (Beach Gold, 4GB, 64GB) | 13MP Camera | 6.74\" 90Hz Display | T7250 Processor | 6300mAh Battery | 15W Charging",
-   "image": "https://m.media-amazon.com/images/I/51IAL94b+zL._AC_UY218_.jpg",
-   "url": "https://www.amazon.in/dp/B0GRBH8916?tag=mdzareef-21",
-   "price": "₹11,999",
-   "originalPrice": "₹24,999",
-   "discount": 52,
-   "available": true,
-   "category": "Mobiles",
-   "lastSeen": "2026-12-08T22:57:45.054Z"
+   "lastSeen": "2026-12-08T23:20:27.422Z"
   },
   {
    "id": "amz-B0GRBQYQY3",
@@ -2080,7 +1794,20 @@
    "discount": 31,
    "available": true,
    "category": "Mobiles",
-   "lastSeen": "2026-12-08T22:57:45.054Z"
+   "lastSeen": "2026-12-08T23:20:27.422Z"
+  },
+  {
+   "id": "amz-B0GRBH8916",
+   "store": "Amazon",
+   "title": "realme P4 Lite (Beach Gold, 4GB, 64GB) | 13MP Camera | 6.74\" 90Hz Display | T7250 Processor | 6300mAh Battery | 15W Charging",
+   "image": "https://m.media-amazon.com/images/I/51IAL94b+zL._AC_UY218_.jpg",
+   "url": "https://www.amazon.in/dp/B0GRBH8916?tag=mdzareef-21",
+   "price": "₹11,999",
+   "originalPrice": "₹24,999",
+   "discount": 52,
+   "available": true,
+   "category": "Mobiles",
+   "lastSeen": "2026-12-08T23:20:27.422Z"
   },
   {
    "id": "amz-B0FVWCT477",
@@ -2093,7 +1820,7 @@
    "discount": 12,
    "available": true,
    "category": "Mobiles",
-   "lastSeen": "2026-12-08T22:57:45.054Z"
+   "lastSeen": "2026-12-08T23:20:27.422Z"
   },
   {
    "id": "amz-B0GVG27VS7",
@@ -2106,7 +1833,7 @@
    "discount": 53,
    "available": true,
    "category": "Mobiles",
-   "lastSeen": "2026-12-08T22:57:45.054Z"
+   "lastSeen": "2026-12-08T23:20:27.422Z"
   },
   {
    "id": "amz-B0H947C5MB",
@@ -2119,7 +1846,7 @@
    "discount": 44,
    "available": true,
    "category": "Mobiles",
-   "lastSeen": "2026-12-08T22:57:45.054Z"
+   "lastSeen": "2026-12-08T23:20:27.422Z"
   },
   {
    "id": "amz-B0H2WVGDM4",
@@ -2132,1021 +1859,7 @@
    "discount": 40,
    "available": true,
    "category": "Mobiles",
-   "lastSeen": "2026-12-08T22:57:45.054Z"
-  },
-  {
-   "id": "amz-B0DZHRYFG7",
-   "store": "Amazon",
-   "title": "TCL 101 cms (40 inches) Smartchoice Full HD Smart QLED Google TV | Dolby Audio 24 watts | Ai Clarity | Metallic Bezel-Less | Multiple Viewing Mode | 40V5C",
-   "image": "https://m.media-amazon.com/images/I/71keqeuJ0eL._AC_UY218_.jpg",
-   "url": "https://www.amazon.in/dp/B0DZHRYFG7?tag=mdzareef-21",
-   "price": "₹23,990",
-   "originalPrice": "₹32,390",
-   "discount": 26,
-   "available": true,
-   "category": "Electronics",
-   "lastSeen": "2026-12-08T22:57:45.054Z"
-  },
-  {
-   "id": "amz-B0FJLR7CHW",
-   "store": "Amazon",
-   "title": "Hisense 108 cm (43 Inches) 4K Ultra HD Smart Hi-QLED TV | 48W Speakers | Dolby Atmos & HDR10+ | Cricket Mode | World Fastest TV OS - VIDAA | 43E75Q (Black)",
-   "image": "https://m.media-amazon.com/images/I/71dO5t7+4jL._AC_UY218_.jpg",
-   "url": "https://www.amazon.in/dp/B0FJLR7CHW?tag=mdzareef-21",
-   "price": "₹29,990",
-   "originalPrice": "₹44,999",
-   "discount": 33,
-   "available": true,
-   "category": "Electronics",
-   "lastSeen": "2026-12-08T22:57:45.054Z"
-  },
-  {
-   "id": "amz-B0GX5BF141",
-   "store": "Amazon",
-   "title": "Visio World VW 80 cm (32 Inches) SmartChoice Spectra Series Full HD Smart QLED Android TV VW32AQ3",
-   "image": "https://m.media-amazon.com/images/I/81oOBnd1iiL._AC_UY218_.jpg",
-   "url": "https://www.amazon.in/dp/B0GX5BF141?tag=mdzareef-21",
-   "price": "₹9,799",
-   "originalPrice": "₹13,000",
-   "discount": 25,
-   "available": true,
-   "category": "Electronics",
-   "lastSeen": "2026-12-08T22:57:45.054Z"
-  },
-  {
-   "id": "amz-B0GXNND5DS",
-   "store": "Amazon",
-   "title": "Visio World VW 101 cm (40 Inches) SmartChoice Spectra Series Full HD Smart QLED Android TV VW40AQ3",
-   "image": "https://m.media-amazon.com/images/I/81KvQUwuSkL._AC_UY218_.jpg",
-   "url": "https://www.amazon.in/dp/B0GXNND5DS?tag=mdzareef-21",
-   "price": "₹12,999",
-   "originalPrice": "₹24,999",
-   "discount": 48,
-   "available": true,
-   "category": "Electronics",
-   "lastSeen": "2026-12-08T22:57:45.054Z"
-  },
-  {
-   "id": "amz-B0GX6FMSQ7",
-   "store": "Amazon",
-   "title": "TCL 164 cm (65 inches) 4K UHD RGB-MiniLED Google TV | 144Hz Refresh Rate | 3GB RAM | 46W Onkyo 2.1ch Speakers | Upto HDR 2000nits | 65Q7D",
-   "image": "https://m.media-amazon.com/images/I/81jvwE4AkOL._AC_UY218_.jpg",
-   "url": "https://www.amazon.in/dp/B0GX6FMSQ7?tag=mdzareef-21",
-   "price": "₹1,09,990",
-   "originalPrice": "₹1,99,990",
-   "discount": 45,
-   "available": true,
-   "category": "Electronics",
-   "lastSeen": "2026-12-08T22:57:45.054Z"
-  },
-  {
-   "id": "amz-B0HHNKMGF5",
-   "store": "Amazon",
-   "title": "Panasonic 108 cms (43 Inches) Lumina Neo Series (1920X1080) Pixels Resolution Smart Google IPS Display Vivid QLED+ TV (TN-43S56CGW)",
-   "image": "https://m.media-amazon.com/images/I/91Lq03bKy1L._AC_UY218_.jpg",
-   "url": "https://www.amazon.in/dp/B0HHNKMGF5?tag=mdzareef-21",
-   "price": "₹29,990",
-   "originalPrice": "₹59,990",
-   "discount": 50,
-   "available": true,
-   "category": "Electronics",
-   "lastSeen": "2026-12-08T22:57:45.054Z"
-  },
-  {
-   "id": "amz-B0GXKC3ZXH",
-   "store": "Amazon",
-   "title": "VW 100 cm (40 inches) Frameless Series HD Ready QLED TV VW40S1",
-   "image": "https://m.media-amazon.com/images/I/81oZcQGUwKL._AC_UY218_.jpg",
-   "url": "https://www.amazon.in/dp/B0GXKC3ZXH?tag=mdzareef-21",
-   "price": "₹10,999",
-   "originalPrice": "₹19,999",
-   "discount": 45,
-   "available": true,
-   "category": "Electronics",
-   "lastSeen": "2026-12-08T22:57:45.054Z"
-  },
-  {
-   "id": "amz-B0GX52LD7V",
-   "store": "Amazon",
-   "title": "Visio World VW 109 cm (43 Inches) SmartChoice Spectra Series Full HD Smart QLED Android TV VW43AQ3",
-   "image": "https://m.media-amazon.com/images/I/817R+GUhSXL._AC_UY218_.jpg",
-   "url": "https://www.amazon.in/dp/B0GX52LD7V?tag=mdzareef-21",
-   "price": "₹14,999",
-   "originalPrice": "₹29,999",
-   "discount": 50,
-   "available": true,
-   "category": "Electronics",
-   "lastSeen": "2026-12-08T22:57:45.054Z"
-  },
-  {
-   "id": "amz-B0HC3BTZDS",
-   "store": "Amazon",
-   "title": "Samsung 43 inch (108cm) FHD Smart LED 2026 TV | HDR10+ | 150+ Channels | Voice Assistance Remote | PurColor | Contrast Enhancer | Knox Security | UA43F5650FUXXL",
-   "image": "https://m.media-amazon.com/images/I/81SFXICN0SL._AC_UY218_.jpg",
-   "url": "https://www.amazon.in/dp/B0HC3BTZDS?tag=mdzareef-21",
-   "price": "₹24,990",
-   "originalPrice": "₹30,900",
-   "discount": 19,
-   "available": true,
-   "category": "Electronics",
-   "lastSeen": "2026-12-08T22:57:45.054Z"
-  },
-  {
-   "id": "amz-B0GTZ27TH9",
-   "store": "Amazon",
-   "title": "LG 80 cms (32 inches) LB650 AI Series HD Smart webOS VA LED TV 32LB650BPLA 2026",
-   "image": "https://m.media-amazon.com/images/I/81M+hXhzjLL._AC_UY218_.jpg",
-   "url": "https://www.amazon.in/dp/B0GTZ27TH9?tag=mdzareef-21",
-   "price": "₹16,999",
-   "originalPrice": "₹24,490",
-   "discount": 31,
-   "available": true,
-   "category": "Electronics",
-   "lastSeen": "2026-12-08T22:57:45.054Z"
-  },
-  {
-   "id": "amz-B0H4ZYY1P3",
-   "store": "Amazon",
-   "title": "VW 60 cm (24 inch) HD Ready QLED Smart Android TV VW24SFL",
-   "image": "https://m.media-amazon.com/images/I/81fi2gHnyYL._AC_UY218_.jpg",
-   "url": "https://www.amazon.in/dp/B0H4ZYY1P3?tag=mdzareef-21",
-   "price": "₹7,499",
-   "originalPrice": "₹14,999",
-   "discount": 50,
-   "available": true,
-   "category": "Electronics",
-   "lastSeen": "2026-12-08T22:57:45.054Z"
-  },
-  {
-   "id": "amz-B0GK9D99SG",
-   "store": "Amazon",
-   "title": "VW 127 cm (50 Inches) SmartChoice Pro Series 4K Ultra HD Smart QLED Google TV VW50GQ2",
-   "image": "https://m.media-amazon.com/images/I/81-1mnN4ExL._AC_UY218_.jpg",
-   "url": "https://www.amazon.in/dp/B0GK9D99SG?tag=mdzareef-21",
-   "price": "₹26,999",
-   "originalPrice": "₹99,999",
-   "discount": 73,
-   "available": true,
-   "category": "Electronics",
-   "lastSeen": "2026-12-08T22:57:45.054Z"
-  },
-  {
-   "id": "amz-B0HP624C2Q",
-   "store": "Amazon",
-   "title": "UNICRON 24 inch smart tv Android Frameless HD LED TV | WiFi Enabled | Built-in Apps Compatible (YouTube, Netflix, Prime Video) | HDMI, USB Connectivity | Screenmirror | Slim & Stylish | UNS24TDZIRE",
-   "image": "https://m.media-amazon.com/images/I/71tdO9lCSCL._AC_UY218_.jpg",
-   "url": "https://www.amazon.in/dp/B0HP624C2Q?tag=mdzareef-21",
-   "price": "₹7,499",
-   "originalPrice": "₹12,999",
-   "discount": 42,
-   "available": true,
-   "category": "Electronics",
-   "lastSeen": "2026-12-08T22:57:45.054Z"
-  },
-  {
-   "id": "amz-B0CQ4KTCH1",
-   "store": "Amazon",
-   "title": "Noise Twist Go Round dial Smartwatch with BT Calling, 1.39\" Display, Metal Build, 100+ Watch Faces, IP68, Sleep Tracking, 100+ Sports Modes, 24/7 Heart Rate Monitoring (Jet Black)",
-   "image": "https://m.media-amazon.com/images/I/61BoaOUf+KL._AC_UY218_.jpg",
-   "url": "https://www.amazon.in/dp/B0CQ4KTCH1?tag=mdzareef-21",
-   "price": "₹1,599",
-   "originalPrice": "₹4,999",
-   "discount": 68,
-   "available": true,
-   "category": "Electronics",
-   "lastSeen": "2026-12-08T22:57:45.054Z"
-  },
-  {
-   "id": "amz-B0GF4CWPK1",
-   "store": "Amazon",
-   "title": "Goboult Tuff Rivet Smart Watch for Men, 1.9” HD Display, Bluetooth Calling, 120+ Sports Modes, Up to 7 Days Battery Life, BT 5.3, Working Crown & Dedicated Flashlight (Jet Black,Free Strap, Free Size)",
-   "image": "https://m.media-amazon.com/images/I/61niby6+-OL._AC_UY218_.jpg",
-   "url": "https://www.amazon.in/dp/B0GF4CWPK1?tag=mdzareef-21",
-   "price": "₹1,699",
-   "originalPrice": "₹5,999",
-   "discount": 72,
-   "available": true,
-   "category": "Electronics",
-   "lastSeen": "2026-12-08T22:57:45.054Z"
-  },
-  {
-   "id": "amz-B0D6GJH129",
-   "store": "Amazon",
-   "title": "Noise Pulse 4 Max Smart Watch with AI Create (India's 1st Ever with Unlimited Watch Faces), AI Search, 1.96\" AMOLED Display, Functional Crown, Premium Metallic Finish, Health Suite (Space Blue)",
-   "image": "https://m.media-amazon.com/images/I/61gvNkugY4L._AC_UY218_.jpg",
-   "url": "https://www.amazon.in/dp/B0D6GJH129?tag=mdzareef-21",
-   "price": "₹2,199",
-   "originalPrice": "₹6,999",
-   "discount": 69,
-   "available": true,
-   "category": "Electronics",
-   "lastSeen": "2026-12-08T22:57:45.054Z"
-  },
-  {
-   "id": "amz-B0HK3FT8T2",
-   "store": "Amazon",
-   "title": "Fastrack Smart Revoltt R1 Smartwatch with 1.38 Inch Display, Bluetooth Calling, AI Voice Assistant and SpO2 Monitor",
-   "image": "https://m.media-amazon.com/images/I/61dZfQ-LrWL._AC_UY218_.jpg",
-   "url": "https://www.amazon.in/dp/B0HK3FT8T2?tag=mdzareef-21",
-   "price": "₹1,499",
-   "originalPrice": "₹2,499",
-   "discount": 40,
-   "available": true,
-   "category": "Electronics",
-   "lastSeen": "2026-12-08T22:57:45.054Z"
-  },
-  {
-   "id": "amz-B0H8NW369M",
-   "store": "Amazon",
-   "title": "Zeno 100 Lite | UNISOC Octa-Core Processor | 2GB + 4GB RAM 64GB Storage | 5000mAh Battery | 6.6\" HD+ 90Hz Display | DTS Sound | Titanium Gold",
-   "image": "https://m.media-amazon.com/images/I/618fBXc1CLL._AC_UY218_.jpg",
-   "url": "https://www.amazon.in/dp/B0H8NW369M?tag=mdzareef-21",
-   "price": "₹7,999",
-   "originalPrice": "₹11,999",
-   "discount": 33,
-   "available": true,
-   "category": "Mobiles",
-   "lastSeen": "2026-12-08T22:57:45.054Z"
-  },
-  {
-   "id": "amz-B0HN7WXL4V",
-   "store": "Amazon",
-   "title": "BlackZone BZ16 PRO MAXX (DESERT GOLD, 64 GB) (8 GB RAM)",
-   "image": "https://m.media-amazon.com/images/I/61RetMxOBPL._AC_UY218_.jpg",
-   "url": "https://www.amazon.in/dp/B0HN7WXL4V?tag=mdzareef-21",
-   "price": "₹11,599",
-   "originalPrice": "₹12,999",
-   "discount": 11,
-   "available": true,
-   "category": "Mobiles",
-   "lastSeen": "2026-12-08T22:57:45.054Z"
-  },
-  {
-   "id": "amz-B0HDPDGKJ4",
-   "store": "Amazon",
-   "title": "Lava Bold N4 Lite (Empire Gold, 3GB RAM, 32GB Storage) | 6.56\" qHD Display | 8MP Rear Camera | 5000 mAh Battery | Free Service @ Home | Fingerprint Reader | Charger & Phone-Cover in Box",
-   "image": "https://m.media-amazon.com/images/I/61WigEFZpKL._AC_UY218_.jpg",
-   "url": "https://www.amazon.in/dp/B0HDPDGKJ4?tag=mdzareef-21",
-   "price": "₹8,299",
-   "originalPrice": "₹9,999",
-   "discount": 17,
-   "available": true,
-   "category": "Mobiles",
-   "lastSeen": "2026-12-08T22:57:45.054Z"
-  },
-  {
-   "id": "amz-B0GPCP7ZSM",
-   "store": "Amazon",
-   "title": "Samsung Galaxy F70e 5G (Limelight Green, 128 GB) (4 GB RAM) | 6000 mAh Battery | Dimensity 6300 | Octa Core Processor | 6.74\" PLS LCD Display",
-   "image": "https://m.media-amazon.com/images/I/61OcW66kbDL._AC_UY218_.jpg",
-   "url": "https://www.amazon.in/dp/B0GPCP7ZSM?tag=mdzareef-21",
-   "price": "₹15,899",
-   "originalPrice": "₹22,999",
-   "discount": 31,
-   "available": true,
-   "category": "Mobiles",
-   "lastSeen": "2026-12-08T22:57:45.054Z"
-  },
-  {
-   "id": "amz-B0F4641FNK",
-   "store": "Amazon",
-   "title": "Motorola Edge 60 Fusion_Parent (Slipstream, 12, GB, 256)",
-   "image": "https://m.media-amazon.com/images/I/61mIHb7PkhL._AC_UY218_.jpg",
-   "url": "https://www.amazon.in/dp/B0F4641FNK?tag=mdzareef-21",
-   "price": "₹29,999",
-   "originalPrice": "₹37,999",
-   "discount": 21,
-   "available": true,
-   "category": "Mobiles",
-   "lastSeen": "2026-12-08T22:57:45.054Z"
-  },
-  {
-   "id": "amz-B0HGMG5YHR",
-   "store": "Amazon",
-   "title": "OPPO A6 Pro 5G Smartphone 8+128GB Brown with No Cost EMI",
-   "image": "https://m.media-amazon.com/images/I/617S5Qqt-IL._AC_UY218_.jpg",
-   "url": "https://www.amazon.in/dp/B0HGMG5YHR?tag=mdzareef-21",
-   "price": "₹32,999",
-   "originalPrice": "₹42,999",
-   "discount": 23,
-   "available": true,
-   "category": "Mobiles",
-   "lastSeen": "2026-12-08T22:57:45.054Z"
-  },
-  {
-   "id": "amz-B0HJ2WM92Y",
-   "store": "Amazon",
-   "title": "Itel Zeno 300 | 6000mAh Mega Battery Smartphone | 18W Type-C Fast Charging | 6.56” HD+ 90Hz Display | Unisoc T7100 Octa-Core | 4GB + 8GB RAM, 64GB Storage | Android 16 Go | Lavender Purple",
-   "image": "https://m.media-amazon.com/images/I/61vIy7DnUZL._AC_UY218_.jpg",
-   "url": "https://www.amazon.in/dp/B0HJ2WM92Y?tag=mdzareef-21",
-   "price": "₹9,499",
-   "originalPrice": "₹14,999",
-   "discount": 37,
-   "available": true,
-   "category": "Mobiles",
-   "lastSeen": "2026-12-08T22:57:45.054Z"
-  },
-  {
-   "id": "amz-B0GVZ3MP99",
-   "store": "Amazon",
-   "title": "POCO C85X 5G Smartphone, Emerald Green, 4GB RAM, 64GB Storage",
-   "image": "https://m.media-amazon.com/images/I/61eSGbmkw9L._AC_UY218_.jpg",
-   "url": "https://www.amazon.in/dp/B0GVZ3MP99?tag=mdzareef-21",
-   "price": "₹14,045",
-   "originalPrice": "₹20,999",
-   "discount": 33,
-   "available": true,
-   "category": "Mobiles",
-   "lastSeen": "2026-12-08T22:57:45.054Z"
-  },
-  {
-   "id": "amz-B0FN7RN9TH",
-   "store": "Amazon",
-   "title": "Samsung Galaxy M17 5G Mobile (Sapphire Black, 4GB RAM, 128GB Storage) | 50MP OIS Triple Camera | Super AMOLED Display | Gorilla Glass Victus | 6 Gen OS Upgrades | Knox Security | AI",
-   "image": "https://m.media-amazon.com/images/I/716DAvqFEKL._AC_UY218_.jpg",
-   "url": "https://www.amazon.in/dp/B0FN7RN9TH?tag=mdzareef-21",
-   "price": "₹17,999",
-   "originalPrice": "",
-   "discount": 0,
-   "available": true,
-   "category": "Mobiles",
-   "lastSeen": "2026-12-08T22:57:45.054Z"
-  },
-  {
-   "id": "amz-B0FNMQW9HW",
-   "store": "Amazon",
-   "title": "Samsung",
-   "image": "https://m.media-amazon.com/images/I/4143cMel2GL._AC_UY218_.jpg",
-   "url": "https://www.amazon.in/dp/B0FNMQW9HW?tag=mdzareef-21",
-   "price": "₹46,290",
-   "originalPrice": "₹89,999",
-   "discount": 49,
-   "available": true,
-   "category": "Mobiles",
-   "lastSeen": "2026-12-08T22:57:45.054Z"
-  },
-  {
-   "id": "amz-B0DSKNLFBG",
-   "store": "Amazon",
-   "title": "Samsung",
-   "image": "https://m.media-amazon.com/images/I/61D3EdXKG5L._AC_UY218_.jpg",
-   "url": "https://www.amazon.in/dp/B0DSKNLFBG?tag=mdzareef-21",
-   "price": "₹62,999",
-   "originalPrice": "₹1,14,999",
-   "discount": 45,
-   "available": true,
-   "category": "Mobiles",
-   "lastSeen": "2026-12-08T22:57:45.054Z"
-  },
-  {
-   "id": "amz-B0FNMR6KTQ",
-   "store": "Amazon",
-   "title": "Samsung",
-   "image": "https://m.media-amazon.com/images/I/416iJKkGBGL._AC_UY218_.jpg",
-   "url": "https://www.amazon.in/dp/B0FNMR6KTQ?tag=mdzareef-21",
-   "price": "₹45,999",
-   "originalPrice": "₹89,999",
-   "discount": 49,
-   "available": true,
-   "category": "Mobiles",
-   "lastSeen": "2026-12-08T22:57:45.054Z"
-  },
-  {
-   "id": "amz-B0FNMP4BC4",
-   "store": "Amazon",
-   "title": "Samsung",
-   "image": "https://m.media-amazon.com/images/I/51nSFFAdzeL._AC_UY218_.jpg",
-   "url": "https://www.amazon.in/dp/B0FNMP4BC4?tag=mdzareef-21",
-   "price": "₹51,899",
-   "originalPrice": "₹99,999",
-   "discount": 48,
-   "available": true,
-   "category": "Mobiles",
-   "lastSeen": "2026-12-08T22:57:45.054Z"
-  },
-  {
-   "id": "amz-B0H5Q6HHWC",
-   "store": "Amazon",
-   "title": "Samsung",
-   "image": "https://m.media-amazon.com/images/I/41Xf+5AFYUL._AC_UY218_.jpg",
-   "url": "https://www.amazon.in/dp/B0H5Q6HHWC?tag=mdzareef-21",
-   "price": "₹61,500",
-   "originalPrice": "₹1,14,999",
-   "discount": 47,
-   "available": true,
-   "category": "Mobiles",
-   "lastSeen": "2026-12-08T22:57:45.054Z"
-  },
-  {
-   "id": "amz-B0CXMD9YX5",
-   "store": "Amazon",
-   "title": "Samsung",
-   "image": "https://m.media-amazon.com/images/I/41mpz+G0STL._AC_UY218_.jpg",
-   "url": "https://www.amazon.in/dp/B0CXMD9YX5?tag=mdzareef-21",
-   "price": "₹33,999",
-   "originalPrice": "",
-   "discount": 0,
-   "available": true,
-   "category": "Mobiles",
-   "lastSeen": "2026-12-08T22:57:45.054Z"
-  },
-  {
-   "id": "amz-B09SH994JW",
-   "store": "Amazon",
-   "title": "Samsung",
-   "image": "https://m.media-amazon.com/images/I/819HePm8FRL._AC_UY218_.jpg",
-   "url": "https://www.amazon.in/dp/B09SH994JW?tag=mdzareef-21",
-   "price": "₹73,999",
-   "originalPrice": "₹1,31,999",
-   "discount": 44,
-   "available": true,
-   "category": "Mobiles",
-   "lastSeen": "2026-12-08T22:57:45.054Z"
-  },
-  {
-   "id": "amz-B0HJ1YVT1V",
-   "store": "Amazon",
-   "title": "Samsung",
-   "image": "https://m.media-amazon.com/images/I/41KsebppJcL._AC_UY218_.jpg",
-   "url": "https://www.amazon.in/dp/B0HJ1YVT1V?tag=mdzareef-21",
-   "price": "₹27,190",
-   "originalPrice": "₹39,499",
-   "discount": 31,
-   "available": true,
-   "category": "Mobiles",
-   "lastSeen": "2026-12-08T22:57:45.054Z"
-  },
-  {
-   "id": "amz-B0H3FHXMFJ",
-   "store": "Amazon",
-   "title": "Samsung",
-   "image": "https://m.media-amazon.com/images/I/31VlRjMsXgL._AC_UY218_.jpg",
-   "url": "https://www.amazon.in/dp/B0H3FHXMFJ?tag=mdzareef-21",
-   "price": "₹61,900",
-   "originalPrice": "₹1,14,999",
-   "discount": 46,
-   "available": true,
-   "category": "Mobiles",
-   "lastSeen": "2026-12-08T22:57:45.054Z"
-  },
-  {
-   "id": "amz-B0H1X5XP25",
-   "store": "Amazon",
-   "title": "Samsung",
-   "image": "https://m.media-amazon.com/images/I/71huGP+5FkL._AC_UY218_.jpg",
-   "url": "https://www.amazon.in/dp/B0H1X5XP25?tag=mdzareef-21",
-   "price": "₹41,999",
-   "originalPrice": "₹49,999",
-   "discount": 16,
-   "available": true,
-   "category": "Mobiles",
-   "lastSeen": "2026-12-08T22:57:45.054Z"
-  },
-  {
-   "id": "amz-B0HFZVG68L",
-   "store": "Amazon",
-   "title": "Samsung",
-   "image": "https://m.media-amazon.com/images/I/71L4tbw-R3L._AC_UY218_.jpg",
-   "url": "https://www.amazon.in/dp/B0HFZVG68L?tag=mdzareef-21",
-   "price": "₹70,495",
-   "originalPrice": "₹1,09,999",
-   "discount": 36,
-   "available": true,
-   "category": "Mobiles",
-   "lastSeen": "2026-12-08T22:57:45.054Z"
-  },
-  {
-   "id": "amz-B0DSKNKCYX",
-   "store": "Amazon",
-   "title": "Samsung",
-   "image": "https://m.media-amazon.com/images/I/71AlmDfE-WL._AC_UY218_.jpg",
-   "url": "https://www.amazon.in/dp/B0DSKNKCYX?tag=mdzareef-21",
-   "price": "₹1,04,999",
-   "originalPrice": "₹1,29,999",
-   "discount": 19,
-   "available": true,
-   "category": "Mobiles",
-   "lastSeen": "2026-12-08T22:57:45.054Z"
-  },
-  {
-   "id": "amz-B0HDYYYY13",
-   "store": "Amazon",
-   "title": "Samsung",
-   "image": "https://m.media-amazon.com/images/I/51050uqKa-L._AC_UY218_.jpg",
-   "url": "https://www.amazon.in/dp/B0HDYYYY13?tag=mdzareef-21",
-   "price": "₹24,999",
-   "originalPrice": "₹46,999",
-   "discount": 47,
-   "available": true,
-   "category": "Mobiles",
-   "lastSeen": "2026-12-08T22:57:45.054Z"
-  },
-  {
-   "id": "amz-B0CS69QQTG",
-   "store": "Amazon",
-   "title": "Samsung",
-   "image": "https://m.media-amazon.com/images/I/714DutH6IBL._AC_UY218_.jpg",
-   "url": "https://www.amazon.in/dp/B0CS69QQTG?tag=mdzareef-21",
-   "price": "₹58,999",
-   "originalPrice": "₹79,999",
-   "discount": 26,
-   "available": true,
-   "category": "Mobiles",
-   "lastSeen": "2026-12-08T22:57:45.054Z"
-  },
-  {
-   "id": "amz-B0H2J3PRKV",
-   "store": "Amazon",
-   "title": "Samsung",
-   "image": "https://m.media-amazon.com/images/I/51rgNIMsRFL._AC_UY218_.jpg",
-   "url": "https://www.amazon.in/dp/B0H2J3PRKV?tag=mdzareef-21",
-   "price": "₹64,000",
-   "originalPrice": "₹1,14,999",
-   "discount": 44,
-   "available": true,
-   "category": "Mobiles",
-   "lastSeen": "2026-12-08T22:57:45.054Z"
-  },
-  {
-   "id": "amz-B0HFZNYNXN",
-   "store": "Amazon",
-   "title": "Samsung",
-   "image": "https://m.media-amazon.com/images/I/71UvHgE2oPL._AC_UY218_.jpg",
-   "url": "https://www.amazon.in/dp/B0HFZNYNXN?tag=mdzareef-21",
-   "price": "₹70,288",
-   "originalPrice": "₹1,09,999",
-   "discount": 36,
-   "available": true,
-   "category": "Mobiles",
-   "lastSeen": "2026-12-08T22:57:45.054Z"
-  },
-  {
-   "id": "amz-B0GYJ7BKXH",
-   "store": "Amazon",
-   "title": "DOMO Slate SL39 10.1-Inch Tablet PC, Dual SIM Slot, Octa Core CPU, GPS, 4G, Bluetooth, 4GB RAM + 32GB Inbuilt Storage, 1TB Expandable, (Green)",
-   "image": "https://m.media-amazon.com/images/I/513rGKFUKLL._AC_UY218_.jpg",
-   "url": "https://www.amazon.in/dp/B0GYJ7BKXH?tag=mdzareef-21",
-   "price": "₹7,549",
-   "originalPrice": "₹24,990",
-   "discount": 70,
-   "available": true,
-   "category": "Electronics",
-   "lastSeen": "2026-12-08T22:57:45.054Z"
-  },
-  {
-   "id": "amz-B0G1BS9S4Q",
-   "store": "Amazon",
-   "title": "Samsung Galaxy Tab A11+ [Smartchoice], 11-inch (27.82 CM), LCD Display, 6GB RAM, 128GB ROM, Wi-Fi, Quad Speakers, Dolby Atmos, Silver, AI Enabled",
-   "image": "https://m.media-amazon.com/images/I/61O8HKhZ4xL._AC_UY218_.jpg",
-   "url": "https://www.amazon.in/dp/B0G1BS9S4Q?tag=mdzareef-21",
-   "price": "₹22,999",
-   "originalPrice": "₹27,999",
-   "discount": 18,
-   "available": true,
-   "category": "Electronics",
-   "lastSeen": "2026-12-08T22:57:45.054Z"
-  },
-  {
-   "id": "amz-B0HH2THNG1",
-   "store": "Amazon",
-   "title": "DOMO Slate SL40 2C Android 10 Inch Tablet, IPS Display, 4G Dual SIM, 4GB RAM, 32GB Storage (Expandable to 1TB), Octa-Core Processor, WiFi, GPS, Bluetooth, for Students Foundation Exams (Grey)",
-   "image": "https://m.media-amazon.com/images/I/61V6T6ELEqL._AC_UY218_.jpg",
-   "url": "https://www.amazon.in/dp/B0HH2THNG1?tag=mdzareef-21",
-   "price": "₹7,990",
-   "originalPrice": "₹24,990",
-   "discount": 68,
-   "available": true,
-   "category": "Electronics",
-   "lastSeen": "2026-12-08T22:57:45.054Z"
-  },
-  {
-   "id": "amz-B0GD5J6HBJ",
-   "store": "Amazon",
-   "title": "Android 16 10 inch Tablets, 20GB RAM 128GB ROM 2TB Expandable, 2.0GHz Quad-core Processor, 2 in 1 Tablet with Stylus Mouse Keyboard Case, 5G WiFi6, BT 5.0, 6000mAh, Widevine L1",
-   "image": "https://m.media-amazon.com/images/I/71SRmx4wUKL._AC_UY218_.jpg",
-   "url": "https://www.amazon.in/dp/B0GD5J6HBJ?tag=mdzareef-21",
-   "price": "₹11,649",
-   "originalPrice": "₹22,999",
-   "discount": 49,
-   "available": true,
-   "category": "Electronics",
-   "lastSeen": "2026-12-08T22:57:45.054Z"
-  },
-  {
-   "id": "amz-B0FBRVY484",
-   "store": "Amazon",
-   "title": "Redmi Pad 2, 11-inch (27.94 CM), LCD Display - 2.5K Sharp & Clear, 4GB RAM, 128GB ROM, Wi-Fi, Quad Speakers, Dolby Atmos, Sky Blue, AI Enabled",
-   "image": "https://m.media-amazon.com/images/I/71DkSicrb3L._AC_UY218_.jpg",
-   "url": "https://www.amazon.in/dp/B0FBRVY484?tag=mdzareef-21",
-   "price": "₹19,999",
-   "originalPrice": "",
-   "discount": 0,
-   "available": true,
-   "category": "Electronics",
-   "lastSeen": "2026-12-08T22:57:45.054Z"
-  },
-  {
-   "id": "amz-B0FHWR3TBX",
-   "store": "Amazon",
-   "title": "OnePlus,Pad Lite, 11-inch (27.94 CM), LCD, 8GB RAM, 128GB ROM, WiFi + LTE, Quad Speakers, 9340mAh Battery, Aero Blue, Not AI Enabled",
-   "image": "https://m.media-amazon.com/images/I/61NmETUvDiL._AC_UY218_.jpg",
-   "url": "https://www.amazon.in/dp/B0FHWR3TBX?tag=mdzareef-21",
-   "price": "₹24,990",
-   "originalPrice": "₹24,999",
-   "discount": 0,
-   "available": true,
-   "category": "Electronics",
-   "lastSeen": "2026-12-08T22:57:45.054Z"
-  },
-  {
-   "id": "amz-B0FDWFRC48",
-   "store": "Amazon",
-   "title": "Lenovo Tab (Smartchoice) | 10.1 Inch Display| Wi-Fi Only| 4 GB RAM + 64 GB ROM (Expandable up to 1 TB)| Metal Body| Dual Speakers with Dolby Atmos| Android 14| Color: Polar Blue",
-   "image": "https://m.media-amazon.com/images/I/71qxj-OeOWL._AC_UY218_.jpg",
-   "url": "https://www.amazon.in/dp/B0FDWFRC48?tag=mdzareef-21",
-   "price": "₹17,927",
-   "originalPrice": "₹18,000",
-   "discount": 0,
-   "available": true,
-   "category": "Electronics",
-   "lastSeen": "2026-12-08T22:57:45.054Z"
-  },
-  {
-   "id": "amz-B0H9KQSHKK",
-   "store": "Amazon",
-   "title": "Acer Iconia Tab11 | 11.45\" | 2.2K IPS Display, 450 Nit | Quad Speakers | 8GB + 128GB (Expandable) | Wi-Fi + (Calling) | Fingerprint Reader| Slim Metal Body| Blue",
-   "image": "https://m.media-amazon.com/images/I/71we89Nf0RL._AC_UY218_.jpg",
-   "url": "https://www.amazon.in/dp/B0H9KQSHKK?tag=mdzareef-21",
-   "price": "₹19,999",
-   "originalPrice": "₹39,990",
-   "discount": 50,
-   "available": true,
-   "category": "Electronics",
-   "lastSeen": "2026-12-08T22:57:45.054Z"
-  },
-  {
-   "id": "amz-B0HBBTV4J4",
-   "store": "Amazon",
-   "title": "Lenovo Idea Tab (Smartchoice) with Tab Pen | WiFi Only |11\" 2.5K IPS Display |6GB RAM + 128GB ROM (Expandable Upto 2TB)| MediaTek Dimensity 6300|7040mAh|4 Speakers| Grey",
-   "image": "https://m.media-amazon.com/images/I/81r-RPv-HxL._AC_UY218_.jpg",
-   "url": "https://www.amazon.in/dp/B0HBBTV4J4?tag=mdzareef-21",
-   "price": "₹24,998",
-   "originalPrice": "₹48,000",
-   "discount": 48,
-   "available": true,
-   "category": "Electronics",
-   "lastSeen": "2026-12-08T22:57:45.054Z"
-  },
-  {
-   "id": "amz-B0HCTHQRVJ",
-   "store": "Amazon",
-   "title": "OnePlus,Pad Lite, 11-inch (27.94 CM), LCD, 6GB RAM, 128GB ROM, WiFi, Quad Speakers, 9340mAh Battery, Blue, Not AI Enabled",
-   "image": "https://m.media-amazon.com/images/I/71b16BnVcUL._AC_UY218_.jpg",
-   "url": "https://www.amazon.in/dp/B0HCTHQRVJ?tag=mdzareef-21",
-   "price": "₹22,999",
-   "originalPrice": "₹29,999",
-   "discount": 23,
-   "available": true,
-   "category": "Electronics",
-   "lastSeen": "2026-12-08T22:57:45.054Z"
-  },
-  {
-   "id": "amz-B0G4QQNK1K",
-   "store": "Amazon",
-   "title": "OnePlus, Pad Go 2, 12.1 inch (30.73 CM), LCD, 8GB RAM, 128GB ROM, Wi-Fi, Quad Speakers, Eye Care,Shadow Black, AI Enabled",
-   "image": "https://m.media-amazon.com/images/I/61HTBi5HNQL._AC_UY218_.jpg",
-   "url": "https://www.amazon.in/dp/B0G4QQNK1K?tag=mdzareef-21",
-   "price": "₹29,999",
-   "originalPrice": "",
-   "discount": 0,
-   "available": true,
-   "category": "Electronics",
-   "lastSeen": "2026-12-08T22:57:45.054Z"
-  },
-  {
-   "id": "amz-B0D6B9S22P",
-   "store": "Amazon",
-   "title": "14 10\" Android Tablet, 4G Octa-Core, 128GB Storage+14(8+6) GB RAM/1TB Expandable WiFi, 8000mAh Battery, Bluetooth 5.0, 13MP Camera + 8MP",
-   "image": "https://m.media-amazon.com/images/I/71ugT4k3XdL._AC_UY218_.jpg",
-   "url": "https://www.amazon.in/dp/B0D6B9S22P?tag=mdzareef-21",
-   "price": "₹14,800",
-   "originalPrice": "₹24,999",
-   "discount": 41,
-   "available": true,
-   "category": "Electronics",
-   "lastSeen": "2026-12-08T22:57:45.054Z"
-  },
-  {
-   "id": "amz-B0HCC649HZ",
-   "store": "Amazon",
-   "title": "DOMO Slate SL39 10.1-Inch 4G Tablet PC, 4GB RAM + 32GB inbuilt Storage,1TB Expandable, Dual SIM Slot, Bluetooth, Octa Core CPU, GPS Blue",
-   "image": "https://m.media-amazon.com/images/I/71yFmi556pL._AC_UY218_.jpg",
-   "url": "https://www.amazon.in/dp/B0HCC649HZ?tag=mdzareef-21",
-   "price": "₹7,549",
-   "originalPrice": "₹24,990",
-   "discount": 70,
-   "available": true,
-   "category": "Electronics",
-   "lastSeen": "2026-12-08T22:57:45.054Z"
-  },
-  {
-   "id": "amz-B0FNWNZZ1B",
-   "store": "Amazon",
-   "title": "Samsung Galaxy Tab S10 Lite [Smartchoice], 10.9-inch (27.7 CM), LCD Display, 6GB RAM, 128GB ROM, Wi-Fi, Dual Speakers, S Pen, Gray, AI Enabled",
-   "image": "https://m.media-amazon.com/images/I/61CEEuPRM9L._AC_UY218_.jpg",
-   "url": "https://www.amazon.in/dp/B0FNWNZZ1B?tag=mdzareef-21",
-   "price": "₹33,999",
-   "originalPrice": "₹57,999",
-   "discount": 41,
-   "available": true,
-   "category": "Electronics",
-   "lastSeen": "2026-12-08T22:57:45.054Z"
-  },
-  {
-   "id": "amz-B0H1RCSFSK",
-   "store": "Amazon",
-   "title": "IKALL N7 Pro 7-Inch Android Wi-Fi Tablet, Black 2GB RAM, 16GB Storage, 3000mAh Battery, Dual Camera, Compact & Lightweight",
-   "image": "https://m.media-amazon.com/images/I/613NCPO4miL._AC_UY218_.jpg",
-   "url": "https://www.amazon.in/dp/B0H1RCSFSK?tag=mdzareef-21",
-   "price": "₹4,449",
-   "originalPrice": "₹5,999",
-   "discount": 26,
-   "available": true,
-   "category": "Electronics",
-   "lastSeen": "2026-12-08T22:57:45.054Z"
-  },
-  {
-   "id": "amz-B0HBBGL6C2",
-   "store": "Amazon",
-   "title": "Lenovo Idea Tab ( Smartchoice) with Tab Pen | WiFi+5G |11\" 2.5K IPS Display |6GB RAM + 128GB ROM (Expandable Upto 2TB)| MediaTek Dimensity 6300|7040mAh|4 Speakers| Grey",
-   "image": "https://m.media-amazon.com/images/I/81r-RPv-HxL._AC_UY218_.jpg",
-   "url": "https://www.amazon.in/dp/B0HBBGL6C2?tag=mdzareef-21",
-   "price": "₹27,999",
-   "originalPrice": "₹53,000",
-   "discount": 47,
-   "available": true,
-   "category": "Electronics",
-   "lastSeen": "2026-12-08T22:57:45.054Z"
-  },
-  {
-   "id": "amz-B0HMK24JL6",
-   "store": "Amazon",
-   "title": "Original Airpodss Pro (2nd Generation) — Wireless Earbuds with Active Noise Cancellation and Wireless Charging Case",
-   "image": "https://m.media-amazon.com/images/I/41tHXsKPQEL._AC_UY218_.jpg",
-   "url": "https://www.amazon.in/dp/B0HMK24JL6?tag=mdzareef-21",
-   "price": "₹2,299",
-   "originalPrice": "₹4,999",
-   "discount": 54,
-   "available": true,
-   "category": "Electronics",
-   "lastSeen": "2026-12-08T22:57:45.054Z"
-  },
-  {
-   "id": "amz-B0D2J4FT99",
-   "store": "Amazon",
-   "title": "HAMMER Screen TWS Earbuds Wireless with 13mm Drivers, ANC Ear Buds 32dB, up to 50H Playtime TWS Ear Buds, Type-C Fast Charging, BT v5.4, True Wireless Earbuds Bluetooth,Transparency & EQ Mode (White)",
-   "image": "https://m.media-amazon.com/images/I/61ijqQmmZ3L._AC_UY218_.jpg",
-   "url": "https://www.amazon.in/dp/B0D2J4FT99?tag=mdzareef-21",
-   "price": "₹1,299",
-   "originalPrice": "₹8,999",
-   "discount": 86,
-   "available": true,
-   "category": "Electronics",
-   "lastSeen": "2026-12-08T22:57:45.054Z"
-  },
-  {
-   "id": "amz-B0FMDLD86P",
-   "store": "Amazon",
-   "title": "OnePlus Nord Buds 3r TWS Earbuds up to 54 Hours Playback, 2-mic Clear Calls, 3D Spatial Audio, AI Translation, 12.4mm Drivers, Dual-Device Connectivity, 47ms Low Latency - Aura Blue",
-   "image": "https://m.media-amazon.com/images/I/61nFKgi0qPL._AC_UY218_.jpg",
-   "url": "https://www.amazon.in/dp/B0FMDLD86P?tag=mdzareef-21",
-   "price": "₹1,849",
-   "originalPrice": "₹1,999",
-   "discount": 8,
-   "available": true,
-   "category": "Electronics",
-   "lastSeen": "2026-12-08T22:57:45.054Z"
-  },
-  {
-   "id": "amz-B0GTFQG1BQ",
-   "store": "Amazon",
-   "title": "OnePlus Nord Buds 3r TWS Earbuds up to 54 Hours Playback, 2-mic Clear Calls, 3D Spatial Audio, 12.4mm Drivers, Dual-Device Connectivity, 47ms Low Latency - Jade Mist",
-   "image": "https://m.media-amazon.com/images/I/61LR5gjh3eL._AC_UY218_.jpg",
-   "url": "https://www.amazon.in/dp/B0GTFQG1BQ?tag=mdzareef-21",
-   "price": "₹1,849",
-   "originalPrice": "₹1,999",
-   "discount": 8,
-   "available": true,
-   "category": "Electronics",
-   "lastSeen": "2026-12-08T22:57:45.054Z"
-  },
-  {
-   "id": "amz-B0FQF9ZY2X",
-   "store": "Amazon",
-   "title": "Apple",
-   "image": "https://m.media-amazon.com/images/I/61UCtwkgV7L._AC_UY218_.jpg",
-   "url": "https://www.amazon.in/dp/B0FQF9ZY2X?tag=mdzareef-21",
-   "price": "₹94,900",
-   "originalPrice": "₹99,900",
-   "discount": 5,
-   "available": true,
-   "category": "Mobiles",
-   "lastSeen": "2026-12-08T22:57:45.054Z"
-  },
-  {
-   "id": "amz-B0FQFW4MVJ",
-   "store": "Amazon",
-   "title": "Apple",
-   "image": "https://m.media-amazon.com/images/I/616-Eh2FbPL._AC_UY218_.jpg",
-   "url": "https://www.amazon.in/dp/B0FQFW4MVJ?tag=mdzareef-21",
-   "price": "₹1,40,900",
-   "originalPrice": "₹1,49,900",
-   "discount": 6,
-   "available": true,
-   "category": "Mobiles",
-   "lastSeen": "2026-12-08T22:57:45.054Z"
-  },
-  {
-   "id": "amz-B0FQF5DG3P",
-   "store": "Amazon",
-   "title": "Apple",
-   "image": "https://m.media-amazon.com/images/I/618vU2qKXQL._AC_UY218_.jpg",
-   "url": "https://www.amazon.in/dp/B0FQF5DG3P?tag=mdzareef-21",
-   "price": "₹1,48,900",
-   "originalPrice": "₹1,54,900",
-   "discount": 4,
-   "available": true,
-   "category": "Mobiles",
-   "lastSeen": "2026-12-08T22:57:45.054Z"
-  },
-  {
-   "id": "amz-B0GQW31KLK",
-   "store": "Amazon",
-   "title": "Apple",
-   "image": "https://m.media-amazon.com/images/I/61FSUAh5yHL._AC_UY218_.jpg",
-   "url": "https://www.amazon.in/dp/B0GQW31KLK?tag=mdzareef-21",
-   "price": "₹74,990",
-   "originalPrice": "₹79,900",
-   "discount": 6,
-   "available": true,
-   "category": "Mobiles",
-   "lastSeen": "2026-12-08T22:57:45.054Z"
-  },
-  {
-   "id": "amz-B0HJB696TW",
-   "store": "Amazon",
-   "title": "iPhone 18 Pro (1 TB) - Burgundy",
-   "image": "https://m.media-amazon.com/images/I/71PvCbPVCEL._AC_UY218_.jpg",
-   "url": "https://www.amazon.in/dp/B0HJB696TW?tag=mdzareef-21",
-   "price": "₹2,32,900",
-   "originalPrice": "₹2,39,900",
-   "discount": 3,
-   "available": true,
-   "category": "Mobiles",
-   "lastSeen": "2026-12-08T22:57:45.054Z"
-  },
-  {
-   "id": "amz-B0HJBCGNFM",
-   "store": "Amazon",
-   "title": "iPhone 18 Pro (256 GB) - Silver",
-   "image": "https://m.media-amazon.com/images/I/71E-J09sb6L._AC_UY218_.jpg",
-   "url": "https://www.amazon.in/dp/B0HJBCGNFM?tag=mdzareef-21",
-   "price": "₹1,58,900",
-   "originalPrice": "₹1,64,900",
-   "discount": 4,
-   "available": true,
-   "category": "Mobiles",
-   "lastSeen": "2026-12-08T22:57:45.054Z"
-  },
-  {
-   "id": "amz-B0DGJ8YZDF",
-   "store": "Amazon",
-   "title": "Apple",
-   "image": "https://m.media-amazon.com/images/I/61zwK7mmLtL._AC_UY218_.jpg",
-   "url": "https://www.amazon.in/dp/B0DGJ8YZDF?tag=mdzareef-21",
-   "price": "₹76,990",
-   "originalPrice": "₹89,900",
-   "discount": 14,
-   "available": true,
-   "category": "Mobiles",
-   "lastSeen": "2026-12-08T22:57:45.054Z"
-  },
-  {
-   "id": "amz-B0FQG1YHYR",
-   "store": "Amazon",
-   "title": "Apple",
-   "image": "https://m.media-amazon.com/images/I/61NBcHAmCpL._AC_UY218_.jpg",
-   "url": "https://www.amazon.in/dp/B0FQG1YHYR?tag=mdzareef-21",
-   "price": "₹1,19,990",
-   "originalPrice": "₹1,24,900",
-   "discount": 4,
-   "available": true,
-   "category": "Mobiles",
-   "lastSeen": "2026-12-08T22:57:45.054Z"
-  },
-  {
-   "id": "amz-B0GQVL6STN",
-   "store": "Amazon",
-   "title": "Apple",
-   "image": "https://m.media-amazon.com/images/I/61ULimPWODL._AC_UY218_.jpg",
-   "url": "https://www.amazon.in/dp/B0GQVL6STN?tag=mdzareef-21",
-   "price": "₹74,990",
-   "originalPrice": "₹79,900",
-   "discount": 6,
-   "available": true,
-   "category": "Mobiles",
-   "lastSeen": "2026-12-08T22:57:45.054Z"
-  },
-  {
-   "id": "amz-B0GP8SY9MB",
-   "store": "Amazon",
-   "title": "Google",
-   "image": "https://m.media-amazon.com/images/I/41rjOIqU5pL._AC_UY218_.jpg",
-   "url": "https://www.amazon.in/dp/B0GP8SY9MB?tag=mdzareef-21",
-   "price": "₹53,999",
-   "originalPrice": "₹75,999",
-   "discount": 29,
-   "available": true,
-   "category": "Mobiles",
-   "lastSeen": "2026-12-08T22:57:45.054Z"
-  },
-  {
-   "id": "amz-B0HFX8WCNF",
-   "store": "Amazon",
-   "title": "Google",
-   "image": "https://m.media-amazon.com/images/I/61mFA6EhqdL._AC_UY218_.jpg",
-   "url": "https://www.amazon.in/dp/B0HFX8WCNF?tag=mdzareef-21",
-   "price": "₹75,299",
-   "originalPrice": "₹89,999",
-   "discount": 16,
-   "available": true,
-   "category": "Mobiles",
-   "lastSeen": "2026-12-08T22:57:45.054Z"
-  },
-  {
-   "id": "amz-B0HJB2N388",
-   "store": "Amazon",
-   "title": "iPhone Duo (256 GB) - Night Sky",
-   "image": "https://m.media-amazon.com/images/I/71X01GGUfOL._AC_UY218_.jpg",
-   "url": "https://www.amazon.in/dp/B0HJB2N388?tag=mdzareef-21",
-   "price": "₹2,99,900",
-   "originalPrice": "",
-   "discount": 0,
-   "available": true,
-   "category": "Mobiles",
-   "lastSeen": "2026-12-08T22:57:45.054Z"
-  },
-  {
-   "id": "amz-B0HJB6KG27",
-   "store": "Amazon",
-   "title": "iPhone 18 Pro Max (256 GB) - Silver",
-   "image": "https://m.media-amazon.com/images/I/71VG1Qmy2eL._AC_UY218_.jpg",
-   "url": "https://www.amazon.in/dp/B0HJB6KG27?tag=mdzareef-21",
-   "price": "₹1,73,900",
-   "originalPrice": "₹1,79,900",
-   "discount": 3,
-   "available": true,
-   "category": "Mobiles",
-   "lastSeen": "2026-12-08T22:57:45.054Z"
-  },
-  {
-   "id": "amz-B0DSKNQ4YR",
-   "store": "Amazon",
-   "title": "Samsung",
-   "image": "https://m.media-amazon.com/images/I/61w7JQ+BFOL._AC_UY218_.jpg",
-   "url": "https://www.amazon.in/dp/B0DSKNQ4YR?tag=mdzareef-21",
-   "price": "₹62,499",
-   "originalPrice": "₹1,14,999",
-   "discount": 46,
-   "available": true,
-   "category": "Mobiles",
-   "lastSeen": "2026-12-08T22:57:45.054Z"
-  },
-  {
-   "id": "amz-B0GQVQY8B7",
-   "store": "Amazon",
-   "title": "Apple",
-   "image": "https://m.media-amazon.com/images/I/61zVFiTawKL._AC_UY218_.jpg",
-   "url": "https://www.amazon.in/dp/B0GQVQY8B7?tag=mdzareef-21",
-   "price": "₹74,990",
-   "originalPrice": "₹79,900",
-   "discount": 6,
-   "available": true,
-   "category": "Mobiles",
-   "lastSeen": "2026-12-08T22:57:45.054Z"
-  },
-  {
-   "id": "amz-B0GR1RQ144",
-   "store": "Amazon",
-   "title": "Apple",
-   "image": "https://m.media-amazon.com/images/I/71kKQjKzW1L._AC_UY218_.jpg",
-   "url": "https://www.amazon.in/dp/B0GR1RQ144?tag=mdzareef-21",
-   "price": "₹1,34,910",
-   "originalPrice": "₹1,49,900",
-   "discount": 10,
-   "available": true,
-   "category": "Laptops",
-   "lastSeen": "2026-12-08T22:57:45.054Z"
+   "lastSeen": "2026-12-08T23:20:27.422Z"
   },
   {
    "id": "amz-B0GR1B1ZS8",
@@ -3159,7 +1872,7 @@
    "discount": 10,
    "available": true,
    "category": "Laptops",
-   "lastSeen": "2026-12-08T22:57:45.054Z"
+   "lastSeen": "2026-12-08T23:20:27.422Z"
   },
   {
    "id": "amz-B0GR1C4G1T",
@@ -3172,33 +1885,7 @@
    "discount": 10,
    "available": true,
    "category": "Laptops",
-   "lastSeen": "2026-12-08T22:57:45.054Z"
-  },
-  {
-   "id": "amz-B0GR1JFTPR",
-   "store": "Amazon",
-   "title": "Apple",
-   "image": "https://m.media-amazon.com/images/I/71upqrupfYL._AC_UY218_.jpg",
-   "url": "https://www.amazon.in/dp/B0GR1JFTPR?tag=mdzareef-21",
-   "price": "₹1,34,910",
-   "originalPrice": "₹1,49,900",
-   "discount": 10,
-   "available": true,
-   "category": "Laptops",
-   "lastSeen": "2026-12-08T22:57:45.054Z"
-  },
-  {
-   "id": "amz-B0GR1LB81D",
-   "store": "Amazon",
-   "title": "Apple",
-   "image": "https://m.media-amazon.com/images/I/61h78UMEXjL._AC_UY218_.jpg",
-   "url": "https://www.amazon.in/dp/B0GR1LB81D?tag=mdzareef-21",
-   "price": "₹5,57,910",
-   "originalPrice": "₹6,19,900",
-   "discount": 10,
-   "available": true,
-   "category": "Laptops",
-   "lastSeen": "2026-12-08T22:57:45.054Z"
+   "lastSeen": "2026-12-08T23:20:27.422Z"
   },
   {
    "id": "amz-B0GR6HXPB9",
@@ -3211,7 +1898,7 @@
    "discount": 14,
    "available": true,
    "category": "Laptops",
-   "lastSeen": "2026-12-08T22:57:45.054Z"
+   "lastSeen": "2026-12-08T23:20:27.422Z"
   },
   {
    "id": "amz-B0GR1JWX1G",
@@ -3224,7 +1911,7 @@
    "discount": 10,
    "available": true,
    "category": "Laptops",
-   "lastSeen": "2026-12-08T22:57:45.054Z"
+   "lastSeen": "2026-12-08T23:20:27.422Z"
   },
   {
    "id": "amz-B0HPGL1Z9H",
@@ -3237,7 +1924,7 @@
    "discount": 7,
    "available": true,
    "category": "Laptops",
-   "lastSeen": "2026-12-08T22:57:45.054Z"
+   "lastSeen": "2026-12-08T23:20:27.422Z"
   },
   {
    "id": "amz-B0HPGM4H5D",
@@ -3250,7 +1937,7 @@
    "discount": 7,
    "available": true,
    "category": "Laptops",
-   "lastSeen": "2026-12-08T22:57:45.054Z"
+   "lastSeen": "2026-12-08T23:20:27.422Z"
   },
   {
    "id": "amz-B0HPGT4XRT",
@@ -3263,7 +1950,7 @@
    "discount": 7,
    "available": true,
    "category": "Laptops",
-   "lastSeen": "2026-12-08T22:57:45.054Z"
+   "lastSeen": "2026-12-08T23:20:27.422Z"
   },
   {
    "id": "amz-B0HPGVXLP8",
@@ -3276,7 +1963,7 @@
    "discount": 7,
    "available": true,
    "category": "Laptops",
-   "lastSeen": "2026-12-08T22:57:45.054Z"
+   "lastSeen": "2026-12-08T23:20:27.422Z"
   },
   {
    "id": "amz-B0FDKS93JV",
@@ -3289,20 +1976,7 @@
    "discount": 57,
    "available": true,
    "category": "Laptops",
-   "lastSeen": "2026-12-08T22:57:45.054Z"
-  },
-  {
-   "id": "amz-B0GR1K73L4",
-   "store": "Amazon",
-   "title": "Apple",
-   "image": "https://m.media-amazon.com/images/I/61+jOMbYhYL._AC_UY218_.jpg",
-   "url": "https://www.amazon.in/dp/B0GR1K73L4?tag=mdzareef-21",
-   "price": "₹3,59,910",
-   "originalPrice": "₹3,99,900",
-   "discount": 10,
-   "available": true,
-   "category": "Laptops",
-   "lastSeen": "2026-12-08T22:57:45.054Z"
+   "lastSeen": "2026-12-08T23:20:27.422Z"
   },
   {
    "id": "amz-B0HGGMT747",
@@ -3315,7 +1989,7 @@
    "discount": 10,
    "available": true,
    "category": "Laptops",
-   "lastSeen": "2026-12-08T22:57:45.054Z"
+   "lastSeen": "2026-12-08T23:20:27.422Z"
   },
   {
    "id": "amz-B0HPGLJ1R8",
@@ -3328,7 +2002,1481 @@
    "discount": 7,
    "available": true,
    "category": "Laptops",
-   "lastSeen": "2026-12-08T22:57:45.054Z"
+   "lastSeen": "2026-12-08T23:20:27.422Z"
+  },
+  {
+   "id": "amz-B0HKMRG5XR",
+   "store": "Amazon",
+   "title": "Acer",
+   "image": "https://m.media-amazon.com/images/I/71vq1mGb7ZL._AC_UY218_.jpg",
+   "url": "https://www.amazon.in/dp/B0HKMRG5XR?tag=mdzareef-21",
+   "price": "₹79,990",
+   "originalPrice": "₹1,39,999",
+   "discount": 43,
+   "available": true,
+   "category": "Laptops",
+   "lastSeen": "2026-12-08T23:20:27.422Z"
+  },
+  {
+   "id": "amz-B0GSZY88RM",
+   "store": "Amazon",
+   "title": "Samsung",
+   "image": "https://m.media-amazon.com/images/I/71u-zAQGavL._AC_UY218_.jpg",
+   "url": "https://www.amazon.in/dp/B0GSZY88RM?tag=mdzareef-21",
+   "price": "₹1,12,990",
+   "originalPrice": "₹1,42,790",
+   "discount": 21,
+   "available": true,
+   "category": "Laptops",
+   "lastSeen": "2026-12-08T23:20:27.422Z"
+  },
+  {
+   "id": "amz-B0CQ4KTCH1",
+   "store": "Amazon",
+   "title": "Noise Twist Go Round dial Smartwatch with BT Calling, 1.39\" Display, Metal Build, 100+ Watch Faces, IP68, Sleep Tracking, 100+ Sports Modes, 24/7 Heart Rate Monitoring (Jet Black)",
+   "image": "https://m.media-amazon.com/images/I/61BoaOUf+KL._AC_UY218_.jpg",
+   "url": "https://www.amazon.in/dp/B0CQ4KTCH1?tag=mdzareef-21",
+   "price": "₹1,599",
+   "originalPrice": "₹4,999",
+   "discount": 68,
+   "available": true,
+   "category": "Electronics",
+   "lastSeen": "2026-12-08T23:20:27.422Z"
+  },
+  {
+   "id": "amz-B0D6GJH129",
+   "store": "Amazon",
+   "title": "Noise Pulse 4 Max Smart Watch with AI Create (India's 1st Ever with Unlimited Watch Faces), AI Search, 1.96\" AMOLED Display, Functional Crown, Premium Metallic Finish, Health Suite (Space Blue)",
+   "image": "https://m.media-amazon.com/images/I/61gvNkugY4L._AC_UY218_.jpg",
+   "url": "https://www.amazon.in/dp/B0D6GJH129?tag=mdzareef-21",
+   "price": "₹2,199",
+   "originalPrice": "₹6,999",
+   "discount": 69,
+   "available": true,
+   "category": "Electronics",
+   "lastSeen": "2026-12-08T23:20:27.422Z"
+  },
+  {
+   "id": "amz-B0GF4CWPK1",
+   "store": "Amazon",
+   "title": "Goboult Tuff Rivet Smart Watch for Men, 1.9” HD Display, Bluetooth Calling, 120+ Sports Modes, Up to 7 Days Battery Life, BT 5.3, Working Crown & Dedicated Flashlight (Jet Black,Free Strap, Free Size)",
+   "image": "https://m.media-amazon.com/images/I/61niby6+-OL._AC_UY218_.jpg",
+   "url": "https://www.amazon.in/dp/B0GF4CWPK1?tag=mdzareef-21",
+   "price": "₹1,699",
+   "originalPrice": "₹5,999",
+   "discount": 72,
+   "available": true,
+   "category": "Electronics",
+   "lastSeen": "2026-12-08T23:20:27.422Z"
+  },
+  {
+   "id": "amz-B0FNMQW9HW",
+   "store": "Amazon",
+   "title": "Samsung",
+   "image": "https://m.media-amazon.com/images/I/4143cMel2GL._AC_UY218_.jpg",
+   "url": "https://www.amazon.in/dp/B0FNMQW9HW?tag=mdzareef-21",
+   "price": "₹46,290",
+   "originalPrice": "₹89,999",
+   "discount": 49,
+   "available": true,
+   "category": "Mobiles",
+   "lastSeen": "2026-12-08T23:20:27.422Z"
+  },
+  {
+   "id": "amz-B0DSKNLFBG",
+   "store": "Amazon",
+   "title": "Samsung",
+   "image": "https://m.media-amazon.com/images/I/61D3EdXKG5L._AC_UY218_.jpg",
+   "url": "https://www.amazon.in/dp/B0DSKNLFBG?tag=mdzareef-21",
+   "price": "₹62,999",
+   "originalPrice": "₹1,14,999",
+   "discount": 45,
+   "available": true,
+   "category": "Mobiles",
+   "lastSeen": "2026-12-08T23:20:27.422Z"
+  },
+  {
+   "id": "amz-B0FNMR6KTQ",
+   "store": "Amazon",
+   "title": "Samsung",
+   "image": "https://m.media-amazon.com/images/I/416iJKkGBGL._AC_UY218_.jpg",
+   "url": "https://www.amazon.in/dp/B0FNMR6KTQ?tag=mdzareef-21",
+   "price": "₹45,999",
+   "originalPrice": "₹89,999",
+   "discount": 49,
+   "available": true,
+   "category": "Mobiles",
+   "lastSeen": "2026-12-08T23:20:27.422Z"
+  },
+  {
+   "id": "amz-B0FNMP4BC4",
+   "store": "Amazon",
+   "title": "Samsung",
+   "image": "https://m.media-amazon.com/images/I/51nSFFAdzeL._AC_UY218_.jpg",
+   "url": "https://www.amazon.in/dp/B0FNMP4BC4?tag=mdzareef-21",
+   "price": "₹51,899",
+   "originalPrice": "₹99,999",
+   "discount": 48,
+   "available": true,
+   "category": "Mobiles",
+   "lastSeen": "2026-12-08T23:20:27.422Z"
+  },
+  {
+   "id": "amz-B0H5Q6HHWC",
+   "store": "Amazon",
+   "title": "Samsung",
+   "image": "https://m.media-amazon.com/images/I/41Xf+5AFYUL._AC_UY218_.jpg",
+   "url": "https://www.amazon.in/dp/B0H5Q6HHWC?tag=mdzareef-21",
+   "price": "₹61,500",
+   "originalPrice": "₹1,14,999",
+   "discount": 47,
+   "available": true,
+   "category": "Mobiles",
+   "lastSeen": "2026-12-08T23:20:27.422Z"
+  },
+  {
+   "id": "amz-B09SH994JW",
+   "store": "Amazon",
+   "title": "Samsung",
+   "image": "https://m.media-amazon.com/images/I/819HePm8FRL._AC_UY218_.jpg",
+   "url": "https://www.amazon.in/dp/B09SH994JW?tag=mdzareef-21",
+   "price": "₹69,999",
+   "originalPrice": "₹1,31,999",
+   "discount": 47,
+   "available": true,
+   "category": "Mobiles",
+   "lastSeen": "2026-12-08T23:20:27.422Z"
+  },
+  {
+   "id": "amz-B0CXMD9YX5",
+   "store": "Amazon",
+   "title": "Samsung",
+   "image": "https://m.media-amazon.com/images/I/41mpz+G0STL._AC_UY218_.jpg",
+   "url": "https://www.amazon.in/dp/B0CXMD9YX5?tag=mdzareef-21",
+   "price": "₹33,999",
+   "originalPrice": "",
+   "discount": 0,
+   "available": true,
+   "category": "Mobiles",
+   "lastSeen": "2026-12-08T23:20:27.422Z"
+  },
+  {
+   "id": "amz-B0H3FHXMFJ",
+   "store": "Amazon",
+   "title": "Samsung",
+   "image": "https://m.media-amazon.com/images/I/31VlRjMsXgL._AC_UY218_.jpg",
+   "url": "https://www.amazon.in/dp/B0H3FHXMFJ?tag=mdzareef-21",
+   "price": "₹61,900",
+   "originalPrice": "₹1,14,999",
+   "discount": 46,
+   "available": true,
+   "category": "Mobiles",
+   "lastSeen": "2026-12-08T23:20:27.422Z"
+  },
+  {
+   "id": "amz-B0HJ1YVT1V",
+   "store": "Amazon",
+   "title": "Samsung",
+   "image": "https://m.media-amazon.com/images/I/41KsebppJcL._AC_UY218_.jpg",
+   "url": "https://www.amazon.in/dp/B0HJ1YVT1V?tag=mdzareef-21",
+   "price": "₹27,190",
+   "originalPrice": "₹39,499",
+   "discount": 31,
+   "available": true,
+   "category": "Mobiles",
+   "lastSeen": "2026-12-08T23:20:27.422Z"
+  },
+  {
+   "id": "amz-B0HFZVG68L",
+   "store": "Amazon",
+   "title": "Samsung",
+   "image": "https://m.media-amazon.com/images/I/71L4tbw-R3L._AC_UY218_.jpg",
+   "url": "https://www.amazon.in/dp/B0HFZVG68L?tag=mdzareef-21",
+   "price": "₹70,495",
+   "originalPrice": "₹1,09,999",
+   "discount": 36,
+   "available": true,
+   "category": "Mobiles",
+   "lastSeen": "2026-12-08T23:20:27.422Z"
+  },
+  {
+   "id": "amz-B0H1X5XP25",
+   "store": "Amazon",
+   "title": "Samsung",
+   "image": "https://m.media-amazon.com/images/I/71huGP+5FkL._AC_UY218_.jpg",
+   "url": "https://www.amazon.in/dp/B0H1X5XP25?tag=mdzareef-21",
+   "price": "₹41,999",
+   "originalPrice": "₹49,999",
+   "discount": 16,
+   "available": true,
+   "category": "Mobiles",
+   "lastSeen": "2026-12-08T23:20:27.422Z"
+  },
+  {
+   "id": "amz-B0DSKNKCYX",
+   "store": "Amazon",
+   "title": "Samsung",
+   "image": "https://m.media-amazon.com/images/I/71AlmDfE-WL._AC_UY218_.jpg",
+   "url": "https://www.amazon.in/dp/B0DSKNKCYX?tag=mdzareef-21",
+   "price": "₹1,04,999",
+   "originalPrice": "₹1,29,999",
+   "discount": 19,
+   "available": true,
+   "category": "Mobiles",
+   "lastSeen": "2026-12-08T23:20:27.422Z"
+  },
+  {
+   "id": "amz-B0CS69QQTG",
+   "store": "Amazon",
+   "title": "Samsung",
+   "image": "https://m.media-amazon.com/images/I/714DutH6IBL._AC_UY218_.jpg",
+   "url": "https://www.amazon.in/dp/B0CS69QQTG?tag=mdzareef-21",
+   "price": "₹58,999",
+   "originalPrice": "₹79,999",
+   "discount": 26,
+   "available": true,
+   "category": "Mobiles",
+   "lastSeen": "2026-12-08T23:20:27.422Z"
+  },
+  {
+   "id": "amz-B0HDYYYY13",
+   "store": "Amazon",
+   "title": "Samsung",
+   "image": "https://m.media-amazon.com/images/I/51050uqKa-L._AC_UY218_.jpg",
+   "url": "https://www.amazon.in/dp/B0HDYYYY13?tag=mdzareef-21",
+   "price": "₹24,999",
+   "originalPrice": "₹46,999",
+   "discount": 47,
+   "available": true,
+   "category": "Mobiles",
+   "lastSeen": "2026-12-08T23:20:27.422Z"
+  },
+  {
+   "id": "amz-B0HFZNYNXN",
+   "store": "Amazon",
+   "title": "Samsung",
+   "image": "https://m.media-amazon.com/images/I/71UvHgE2oPL._AC_UY218_.jpg",
+   "url": "https://www.amazon.in/dp/B0HFZNYNXN?tag=mdzareef-21",
+   "price": "₹70,288",
+   "originalPrice": "₹1,09,999",
+   "discount": 36,
+   "available": true,
+   "category": "Mobiles",
+   "lastSeen": "2026-12-08T23:20:27.422Z"
+  },
+  {
+   "id": "amz-B0H2J3PRKV",
+   "store": "Amazon",
+   "title": "Samsung",
+   "image": "https://m.media-amazon.com/images/I/51rgNIMsRFL._AC_UY218_.jpg",
+   "url": "https://www.amazon.in/dp/B0H2J3PRKV?tag=mdzareef-21",
+   "price": "₹64,000",
+   "originalPrice": "₹1,14,999",
+   "discount": 44,
+   "available": true,
+   "category": "Mobiles",
+   "lastSeen": "2026-12-08T23:20:27.422Z"
+  },
+  {
+   "id": "amz-B0FMDLD86P",
+   "store": "Amazon",
+   "title": "OnePlus Nord Buds 3r TWS Earbuds up to 54 Hours Playback, 2-mic Clear Calls, 3D Spatial Audio, AI Translation, 12.4mm Drivers, Dual-Device Connectivity, 47ms Low Latency - Aura Blue",
+   "image": "https://m.media-amazon.com/images/I/61nFKgi0qPL._AC_UY218_.jpg",
+   "url": "https://www.amazon.in/dp/B0FMDLD86P?tag=mdzareef-21",
+   "price": "₹1,849",
+   "originalPrice": "₹1,999",
+   "discount": 8,
+   "available": true,
+   "category": "Electronics",
+   "lastSeen": "2026-12-08T23:20:27.422Z"
+  },
+  {
+   "id": "amz-B0GTFQG1BQ",
+   "store": "Amazon",
+   "title": "OnePlus Nord Buds 3r TWS Earbuds up to 54 Hours Playback, 2-mic Clear Calls, 3D Spatial Audio, 12.4mm Drivers, Dual-Device Connectivity, 47ms Low Latency - Jade Mist",
+   "image": "https://m.media-amazon.com/images/I/61LR5gjh3eL._AC_UY218_.jpg",
+   "url": "https://www.amazon.in/dp/B0GTFQG1BQ?tag=mdzareef-21",
+   "price": "₹1,849",
+   "originalPrice": "₹1,999",
+   "discount": 8,
+   "available": true,
+   "category": "Electronics",
+   "lastSeen": "2026-12-08T23:20:27.422Z"
+  },
+  {
+   "id": "amz-B0DBGNDTY2",
+   "store": "Amazon",
+   "title": "realme Buds T310 Truly Wireless in Ear Earbuds with 46dB Hybrid ANC, 360° Spatial Audio, 12.4mm Dynamic Bass Driver, Upto 40Hrs Battery and Fast Charging (Agile White)",
+   "image": "https://m.media-amazon.com/images/I/51Y+40MkawL._AC_UY218_.jpg",
+   "url": "https://www.amazon.in/dp/B0DBGNDTY2?tag=mdzareef-21",
+   "price": "₹2,399",
+   "originalPrice": "₹3,999",
+   "discount": 40,
+   "available": true,
+   "category": "Electronics",
+   "lastSeen": "2026-12-08T23:20:27.422Z"
+  },
+  {
+   "id": "amz-B0HSRTYN5T",
+   "store": "Amazon",
+   "title": "𝗗𝗲𝗹𝗹Laptop Model 3410 Business Laptop | Core i5 10th Gen | 8GB DDR4 RAM | 256GB SSD | 14\" Full HD Display | Win 10 | A+Condition (Pre-Owned & Tested)",
+   "image": "https://m.media-amazon.com/images/I/51LHNjAjH9L._AC_UY218_.jpg",
+   "url": "https://www.amazon.in/dp/B0HSRTYN5T?tag=mdzareef-21",
+   "price": "₹25,499",
+   "originalPrice": "₹64,999",
+   "discount": 61,
+   "available": true,
+   "category": "Laptops",
+   "lastSeen": "2026-12-08T22:57:45.054Z",
+   "stale": false
+  },
+  {
+   "id": "amz-B0G2MT8YVV",
+   "store": "Amazon",
+   "title": "Neopticon EBook 11.6\" HD Laptop | Best Student & Office Work Laptop | Celeron N4020 | 4GB DDR4 | 128GB eMMC + M.2 SSD Expandable Slot | Win 11 Home |31Wh Battery | UHD Graphics 600 | Black",
+   "image": "https://m.media-amazon.com/images/I/71F8TUSryhL._AC_UY218_.jpg",
+   "url": "https://www.amazon.in/dp/B0G2MT8YVV?tag=mdzareef-21",
+   "price": "₹13,468",
+   "originalPrice": "₹25,000",
+   "discount": 46,
+   "available": true,
+   "category": "Laptops",
+   "lastSeen": "2026-12-08T22:57:45.054Z",
+   "stale": false
+  },
+  {
+   "id": "amz-B0GZ3FBR3W",
+   "store": "Amazon",
+   "title": "HP 15, Intel Core 5 120U (14th Gen) 8GB DDR4, 512GB SSD, FHD, Anti-Glare, Micro-Edge, 15.6''/39.6cm, Win11, M365(1yr)* Offic24, Silver,1.65kg, fd1444TU/fd1654tu, FHD Camera w/Shutter, Backlit Laptop",
+   "image": "https://m.media-amazon.com/images/I/719lk7wOueL._AC_UY218_.jpg",
+   "url": "https://www.amazon.in/dp/B0GZ3FBR3W?tag=mdzareef-21",
+   "price": "₹74,990",
+   "originalPrice": "₹1,08,576",
+   "discount": 31,
+   "available": true,
+   "category": "Laptops",
+   "lastSeen": "2026-12-08T22:57:45.054Z",
+   "stale": false
+  },
+  {
+   "id": "amz-B09BB8DQKN",
+   "store": "Amazon",
+   "title": "ASUS Vivobook 15 (2026),Intel Core 3 100U (i3-14th Gen), Intel iGPU, 8GB/512GB,FHD,15.6\"(39.6 cm),Windows 11,M365 Basic(1 Year)* Office 2024,Cool Silver,1.7 Kg, X1504VAP-BQ1321WS,Thin & Light Laptop",
+   "image": "https://m.media-amazon.com/images/I/7107vv60uqL._AC_UY218_.jpg",
+   "url": "https://www.amazon.in/dp/B09BB8DQKN?tag=mdzareef-21",
+   "price": "₹51,650",
+   "originalPrice": "₹84,990",
+   "discount": 39,
+   "available": true,
+   "category": "Laptops",
+   "lastSeen": "2026-12-08T22:57:45.054Z",
+   "stale": false
+  },
+  {
+   "id": "amz-B0GHSYD43X",
+   "store": "Amazon",
+   "title": "HP Professional 15 (2026), Intel (i3 14th Gen) Core 3 100U - (8 GB DDR5/512 GB SSD/Intel UHD Graphics) - Thin & Light Business Laptop/15.6\" FHD/Silver/1.5kg",
+   "image": "https://m.media-amazon.com/images/I/81O2FaZ1L2L._AC_UY218_.jpg",
+   "url": "https://www.amazon.in/dp/B0GHSYD43X?tag=mdzareef-21",
+   "price": "₹48,580",
+   "originalPrice": "₹1,45,899",
+   "discount": 67,
+   "available": true,
+   "category": "Laptops",
+   "lastSeen": "2026-12-08T22:57:45.054Z",
+   "stale": false
+  },
+  {
+   "id": "amz-B0C5JPYF86",
+   "store": "Amazon",
+   "title": "Fujifilm Instax Square SQ40 Black",
+   "image": "https://m.media-amazon.com/images/I/617DF3wgMyL._AC_UY218_.jpg",
+   "url": "https://www.amazon.in/dp/B0C5JPYF86?tag=mdzareef-21",
+   "price": "₹13,999",
+   "originalPrice": "₹16,999",
+   "discount": 18,
+   "available": true,
+   "category": "Electronics",
+   "lastSeen": "2026-12-08T22:57:45.054Z",
+   "stale": false
+  },
+  {
+   "id": "amz-B08H89FP2P",
+   "store": "Amazon",
+   "title": "Fujifilm Instax Square SQ1 Camera - Glacier Blue",
+   "image": "https://m.media-amazon.com/images/I/51eEzK9t01L._AC_UY218_.jpg",
+   "url": "https://www.amazon.in/dp/B08H89FP2P?tag=mdzareef-21",
+   "price": "₹10,171",
+   "originalPrice": "₹13,999",
+   "discount": 27,
+   "available": true,
+   "category": "Electronics",
+   "lastSeen": "2026-12-08T22:57:45.054Z",
+   "stale": false
+  },
+  {
+   "id": "amz-B0D647ST7B",
+   "store": "Amazon",
+   "title": "Fujifilm Instax Mini LiPlay Hybrid Instant Camera (White)",
+   "image": "https://m.media-amazon.com/images/I/51fKUWUMnfL._AC_UY218_.jpg",
+   "url": "https://www.amazon.in/dp/B0D647ST7B?tag=mdzareef-21",
+   "price": "₹15,979",
+   "originalPrice": "₹18,999",
+   "discount": 16,
+   "available": true,
+   "category": "Electronics",
+   "lastSeen": "2026-12-08T22:57:45.054Z",
+   "stale": false
+  },
+  {
+   "id": "amz-B0CJKYKT2P",
+   "store": "Amazon",
+   "title": "Fujifilm Instax Pal Pistachio Green",
+   "image": "https://m.media-amazon.com/images/I/51JcyXgEgtL._AC_UY218_.jpg",
+   "url": "https://www.amazon.in/dp/B0CJKYKT2P?tag=mdzareef-21",
+   "price": "₹10,999",
+   "originalPrice": "₹13,999",
+   "discount": 21,
+   "available": true,
+   "category": "Electronics",
+   "lastSeen": "2026-12-08T22:57:45.054Z",
+   "stale": false
+  },
+  {
+   "id": "amz-B0HJWHBFKL",
+   "store": "Amazon",
+   "title": "PLAYZZ 48MP Digital Camera with 180° Flip Screen, Fill Light & 8GB SD Card, Compact Point & Shoot Selfie Vlogging Camera for Beginners, Teens & Travel - White",
+   "image": "https://m.media-amazon.com/images/I/61vAdnzn-1L._AC_UY218_.jpg",
+   "url": "https://www.amazon.in/dp/B0HJWHBFKL?tag=mdzareef-21",
+   "price": "₹2,499",
+   "originalPrice": "₹3,999",
+   "discount": 38,
+   "available": true,
+   "category": "Electronics",
+   "lastSeen": "2026-12-08T22:57:45.054Z",
+   "stale": false
+  },
+  {
+   "id": "amz-B0HJZS8HNP",
+   "store": "Amazon",
+   "title": "Blush Sliding Retro Digital Camera, 64MP 4K Point & Shoot Camera with Auto Focus, 16X Digital Zoom & 2.8\" IPS Screen, Compact Vlogging Camera for Travel & Everyday Photography - Pink",
+   "image": "https://m.media-amazon.com/images/I/71L7l+C6+vL._AC_UY218_.jpg",
+   "url": "https://www.amazon.in/dp/B0HJZS8HNP?tag=mdzareef-21",
+   "price": "₹6,199",
+   "originalPrice": "₹8,999",
+   "discount": 31,
+   "available": true,
+   "category": "Electronics",
+   "lastSeen": "2026-12-08T22:57:45.054Z",
+   "stale": false
+  },
+  {
+   "id": "amz-B0D5J4749K",
+   "store": "Amazon",
+   "title": "instax Fujifilm Wide 400 Instant Camera- Green",
+   "image": "https://m.media-amazon.com/images/I/71pBOAvS5wL._AC_UY218_.jpg",
+   "url": "https://www.amazon.in/dp/B0D5J4749K?tag=mdzareef-21",
+   "price": "₹14,999",
+   "originalPrice": "₹18,999",
+   "discount": 21,
+   "available": true,
+   "category": "Electronics",
+   "lastSeen": "2026-12-08T22:57:45.054Z",
+   "stale": false
+  },
+  {
+   "id": "amz-B0DYVSGMT5",
+   "store": "Amazon",
+   "title": "Fujifilm Instax Mini 41",
+   "image": "https://m.media-amazon.com/images/I/71lgMpNipIL._AC_UY218_.jpg",
+   "url": "https://www.amazon.in/dp/B0DYVSGMT5?tag=mdzareef-21",
+   "price": "₹10,499",
+   "originalPrice": "₹13,999",
+   "discount": 25,
+   "available": true,
+   "category": "Electronics",
+   "lastSeen": "2026-12-08T22:57:45.054Z",
+   "stale": false
+  },
+  {
+   "id": "amz-B0F2GBXRYQ",
+   "store": "Amazon",
+   "title": "Cason 48MP Digital Camera for Kids & Adults -Real Photo & Video Mini Camera for Photography 2.4” Rotating Screen, Built in Games Kids Cameras for 5-15 Years Girls & Boys with 8 GB Sd Card (Pink)",
+   "image": "https://m.media-amazon.com/images/I/71b82+sYMHL._AC_UY218_.jpg",
+   "url": "https://www.amazon.in/dp/B0F2GBXRYQ?tag=mdzareef-21",
+   "price": "₹2,695",
+   "originalPrice": "₹4,995",
+   "discount": 46,
+   "available": true,
+   "category": "Electronics",
+   "lastSeen": "2026-12-08T22:57:45.054Z",
+   "stale": false
+  },
+  {
+   "id": "amz-B0GQZBFLDK",
+   "store": "Amazon",
+   "title": "4K Vlogging Camera with 330° Rotating Lens & Face Tracking, Portable Pocket Digital Camera for YouTube TikTok with WiFi, Includes 16GB Card, Tripod & Carrying Bag,Black",
+   "image": "https://m.media-amazon.com/images/I/51yk54xeKGL._AC_UY218_.jpg",
+   "url": "https://www.amazon.in/dp/B0GQZBFLDK?tag=mdzareef-21",
+   "price": "₹7,990",
+   "originalPrice": "₹19,999",
+   "discount": 60,
+   "available": true,
+   "category": "Electronics",
+   "lastSeen": "2026-12-08T22:57:45.054Z",
+   "stale": false
+  },
+  {
+   "id": "amz-B0FKMLFTY8",
+   "store": "Amazon",
+   "title": "Sony Alpha ZV-E10K (Previously ZV-E10L)| APS-C Interchangeable-Lens Mirrorless vlog Camera|Upgraded SELP1650 (Ver 2) Power Zoom Lens | 24.2 MP|4K Recording |Made for Creators (DSLR)|-Black",
+   "image": "https://m.media-amazon.com/images/I/712ywHZbdNL._AC_UY218_.jpg",
+   "url": "https://www.amazon.in/dp/B0FKMLFTY8?tag=mdzareef-21",
+   "price": "₹61,400",
+   "originalPrice": "₹72,990",
+   "discount": 16,
+   "available": true,
+   "category": "Electronics",
+   "lastSeen": "2026-12-08T22:57:45.054Z",
+   "stale": false
+  },
+  {
+   "id": "amz-B0BYZHDRN6",
+   "store": "Amazon",
+   "title": "Canon EOS R50 RF-S18-45mm f/4.5-6.3 is STM Mirrorless Camera (Black)- 4K Video Vlogging with 24.2 MP",
+   "image": "https://m.media-amazon.com/images/I/81LskAU5h1L._AC_UY218_.jpg",
+   "url": "https://www.amazon.in/dp/B0BYZHDRN6?tag=mdzareef-21",
+   "price": "₹64,989",
+   "originalPrice": "₹75,995",
+   "discount": 14,
+   "available": true,
+   "category": "Electronics",
+   "lastSeen": "2026-12-08T22:57:45.054Z",
+   "stale": false
+  },
+  {
+   "id": "amz-B0HRZNW5S4",
+   "store": "Amazon",
+   "title": "Video Calling Camera Indoor 1080P Full HD WiFi Security Camera",
+   "image": "https://m.media-amazon.com/images/I/61A7csTSgrL._AC_UY218_.jpg",
+   "url": "https://www.amazon.in/dp/B0HRZNW5S4?tag=mdzareef-21",
+   "price": "₹2,499",
+   "originalPrice": "₹5,999",
+   "discount": 58,
+   "available": true,
+   "category": "Electronics",
+   "lastSeen": "2026-12-08T22:57:45.054Z",
+   "stale": false
+  },
+  {
+   "id": "amz-B0HKR7SR72",
+   "store": "Amazon",
+   "title": "Vintage Digicam for Kids and Adults, Retro Aesthetic 48MP 1080P Photo Video Camera with 2.4 Inch Rotating Flip Screen, 8X Zoom, Games, Filters, Selfie, Rechargeable 8GB Card, Ages 5-15",
+   "image": "https://m.media-amazon.com/images/I/61D5D5bZWXL._AC_UY218_.jpg",
+   "url": "https://www.amazon.in/dp/B0HKR7SR72?tag=mdzareef-21",
+   "price": "₹2,470",
+   "originalPrice": "₹5,600",
+   "discount": 56,
+   "available": true,
+   "category": "Electronics",
+   "lastSeen": "2026-12-08T22:57:45.054Z",
+   "stale": false
+  },
+  {
+   "id": "amz-B0CFZRPQMZ",
+   "store": "Amazon",
+   "title": "Saneen Digital Camera, 4K Cameras for Photography and Video, 64MP WiFi Touchscreen, Vlogging Camera for YouTube with Flash, 32GB Card, Sunshade, 3000mAh Battery, Front Cameras",
+   "image": "https://m.media-amazon.com/images/I/711X0g9zd5L._AC_UY218_.jpg",
+   "url": "https://www.amazon.in/dp/B0CFZRPQMZ?tag=mdzareef-21",
+   "price": "₹14,875",
+   "originalPrice": "₹29,999",
+   "discount": 50,
+   "available": true,
+   "category": "Electronics",
+   "lastSeen": "2026-12-08T22:57:45.054Z",
+   "stale": false
+  },
+  {
+   "id": "amz-B0H45JCZV5",
+   "store": "Amazon",
+   "title": "SNAPPSY 1080P HD Recording Retro Sensor Camera Anti-Stabilization Compact Digital Camera Built-in Flash Photography Equipment 50 Megapixels for Students, Teens, Beginners, Travel, Pink, No Card",
+   "image": "https://m.media-amazon.com/images/I/61fCWaK6fsL._AC_UY218_.jpg",
+   "url": "https://www.amazon.in/dp/B0H45JCZV5?tag=mdzareef-21",
+   "price": "₹2,899",
+   "originalPrice": "₹4,999",
+   "discount": 42,
+   "available": true,
+   "category": "Electronics",
+   "lastSeen": "2026-12-08T22:57:45.054Z",
+   "stale": false
+  },
+  {
+   "id": "amz-B0HH9K634M",
+   "store": "Amazon",
+   "title": "48MP Digital Camera for Kids & Adults -Real Photo & Video Mini Camera for Photography 2.4” Rotating Screen, Built in Games Kids Cameras for 5-15 Years with 8 GB Sd Card(White)",
+   "image": "https://m.media-amazon.com/images/I/61zZUTCsSKL._AC_UY218_.jpg",
+   "url": "https://www.amazon.in/dp/B0HH9K634M?tag=mdzareef-21",
+   "price": "₹2,478",
+   "originalPrice": "₹4,999",
+   "discount": 50,
+   "available": true,
+   "category": "Electronics",
+   "lastSeen": "2026-12-08T22:57:45.054Z",
+   "stale": false
+  },
+  {
+   "id": "amz-B0H83XVS8S",
+   "store": "Amazon",
+   "title": "realme C100x 4G Smartphone 4+64GB Blue",
+   "image": "https://m.media-amazon.com/images/I/71nigHWkvNL._AC_UY218_.jpg",
+   "url": "https://www.amazon.in/dp/B0H83XVS8S?tag=mdzareef-21",
+   "price": "₹17,999",
+   "originalPrice": "₹29,999",
+   "discount": 40,
+   "available": true,
+   "category": "Mobiles",
+   "lastSeen": "2026-12-08T22:57:45.054Z",
+   "stale": false
+  },
+  {
+   "id": "amz-B0DZHRYFG7",
+   "store": "Amazon",
+   "title": "TCL 101 cms (40 inches) Smartchoice Full HD Smart QLED Google TV | Dolby Audio 24 watts | Ai Clarity | Metallic Bezel-Less | Multiple Viewing Mode | 40V5C",
+   "image": "https://m.media-amazon.com/images/I/71keqeuJ0eL._AC_UY218_.jpg",
+   "url": "https://www.amazon.in/dp/B0DZHRYFG7?tag=mdzareef-21",
+   "price": "₹23,990",
+   "originalPrice": "₹32,390",
+   "discount": 26,
+   "available": true,
+   "category": "Electronics",
+   "lastSeen": "2026-12-08T22:57:45.054Z",
+   "stale": false
+  },
+  {
+   "id": "amz-B0FJLR7CHW",
+   "store": "Amazon",
+   "title": "Hisense 108 cm (43 Inches) 4K Ultra HD Smart Hi-QLED TV | 48W Speakers | Dolby Atmos & HDR10+ | Cricket Mode | World Fastest TV OS - VIDAA | 43E75Q (Black)",
+   "image": "https://m.media-amazon.com/images/I/71dO5t7+4jL._AC_UY218_.jpg",
+   "url": "https://www.amazon.in/dp/B0FJLR7CHW?tag=mdzareef-21",
+   "price": "₹29,990",
+   "originalPrice": "₹44,999",
+   "discount": 33,
+   "available": true,
+   "category": "Electronics",
+   "lastSeen": "2026-12-08T22:57:45.054Z",
+   "stale": false
+  },
+  {
+   "id": "amz-B0GX5BF141",
+   "store": "Amazon",
+   "title": "Visio World VW 80 cm (32 Inches) SmartChoice Spectra Series Full HD Smart QLED Android TV VW32AQ3",
+   "image": "https://m.media-amazon.com/images/I/81oOBnd1iiL._AC_UY218_.jpg",
+   "url": "https://www.amazon.in/dp/B0GX5BF141?tag=mdzareef-21",
+   "price": "₹9,799",
+   "originalPrice": "₹13,000",
+   "discount": 25,
+   "available": true,
+   "category": "Electronics",
+   "lastSeen": "2026-12-08T22:57:45.054Z",
+   "stale": false
+  },
+  {
+   "id": "amz-B0GXNND5DS",
+   "store": "Amazon",
+   "title": "Visio World VW 101 cm (40 Inches) SmartChoice Spectra Series Full HD Smart QLED Android TV VW40AQ3",
+   "image": "https://m.media-amazon.com/images/I/81KvQUwuSkL._AC_UY218_.jpg",
+   "url": "https://www.amazon.in/dp/B0GXNND5DS?tag=mdzareef-21",
+   "price": "₹12,999",
+   "originalPrice": "₹24,999",
+   "discount": 48,
+   "available": true,
+   "category": "Electronics",
+   "lastSeen": "2026-12-08T22:57:45.054Z",
+   "stale": false
+  },
+  {
+   "id": "amz-B0GX6FMSQ7",
+   "store": "Amazon",
+   "title": "TCL 164 cm (65 inches) 4K UHD RGB-MiniLED Google TV | 144Hz Refresh Rate | 3GB RAM | 46W Onkyo 2.1ch Speakers | Upto HDR 2000nits | 65Q7D",
+   "image": "https://m.media-amazon.com/images/I/81jvwE4AkOL._AC_UY218_.jpg",
+   "url": "https://www.amazon.in/dp/B0GX6FMSQ7?tag=mdzareef-21",
+   "price": "₹1,09,990",
+   "originalPrice": "₹1,99,990",
+   "discount": 45,
+   "available": true,
+   "category": "Electronics",
+   "lastSeen": "2026-12-08T22:57:45.054Z",
+   "stale": false
+  },
+  {
+   "id": "amz-B0HHNKMGF5",
+   "store": "Amazon",
+   "title": "Panasonic 108 cms (43 Inches) Lumina Neo Series (1920X1080) Pixels Resolution Smart Google IPS Display Vivid QLED+ TV (TN-43S56CGW)",
+   "image": "https://m.media-amazon.com/images/I/91Lq03bKy1L._AC_UY218_.jpg",
+   "url": "https://www.amazon.in/dp/B0HHNKMGF5?tag=mdzareef-21",
+   "price": "₹29,990",
+   "originalPrice": "₹59,990",
+   "discount": 50,
+   "available": true,
+   "category": "Electronics",
+   "lastSeen": "2026-12-08T22:57:45.054Z",
+   "stale": false
+  },
+  {
+   "id": "amz-B0GXKC3ZXH",
+   "store": "Amazon",
+   "title": "VW 100 cm (40 inches) Frameless Series HD Ready QLED TV VW40S1",
+   "image": "https://m.media-amazon.com/images/I/81oZcQGUwKL._AC_UY218_.jpg",
+   "url": "https://www.amazon.in/dp/B0GXKC3ZXH?tag=mdzareef-21",
+   "price": "₹10,999",
+   "originalPrice": "₹19,999",
+   "discount": 45,
+   "available": true,
+   "category": "Electronics",
+   "lastSeen": "2026-12-08T22:57:45.054Z",
+   "stale": false
+  },
+  {
+   "id": "amz-B0GX52LD7V",
+   "store": "Amazon",
+   "title": "Visio World VW 109 cm (43 Inches) SmartChoice Spectra Series Full HD Smart QLED Android TV VW43AQ3",
+   "image": "https://m.media-amazon.com/images/I/817R+GUhSXL._AC_UY218_.jpg",
+   "url": "https://www.amazon.in/dp/B0GX52LD7V?tag=mdzareef-21",
+   "price": "₹14,999",
+   "originalPrice": "₹29,999",
+   "discount": 50,
+   "available": true,
+   "category": "Electronics",
+   "lastSeen": "2026-12-08T22:57:45.054Z",
+   "stale": false
+  },
+  {
+   "id": "amz-B0HC3BTZDS",
+   "store": "Amazon",
+   "title": "Samsung 43 inch (108cm) FHD Smart LED 2026 TV | HDR10+ | 150+ Channels | Voice Assistance Remote | PurColor | Contrast Enhancer | Knox Security | UA43F5650FUXXL",
+   "image": "https://m.media-amazon.com/images/I/81SFXICN0SL._AC_UY218_.jpg",
+   "url": "https://www.amazon.in/dp/B0HC3BTZDS?tag=mdzareef-21",
+   "price": "₹24,990",
+   "originalPrice": "₹30,900",
+   "discount": 19,
+   "available": true,
+   "category": "Electronics",
+   "lastSeen": "2026-12-08T22:57:45.054Z",
+   "stale": false
+  },
+  {
+   "id": "amz-B0GTZ27TH9",
+   "store": "Amazon",
+   "title": "LG 80 cms (32 inches) LB650 AI Series HD Smart webOS VA LED TV 32LB650BPLA 2026",
+   "image": "https://m.media-amazon.com/images/I/81M+hXhzjLL._AC_UY218_.jpg",
+   "url": "https://www.amazon.in/dp/B0GTZ27TH9?tag=mdzareef-21",
+   "price": "₹16,999",
+   "originalPrice": "₹24,490",
+   "discount": 31,
+   "available": true,
+   "category": "Electronics",
+   "lastSeen": "2026-12-08T22:57:45.054Z",
+   "stale": false
+  },
+  {
+   "id": "amz-B0H4ZYY1P3",
+   "store": "Amazon",
+   "title": "VW 60 cm (24 inch) HD Ready QLED Smart Android TV VW24SFL",
+   "image": "https://m.media-amazon.com/images/I/81fi2gHnyYL._AC_UY218_.jpg",
+   "url": "https://www.amazon.in/dp/B0H4ZYY1P3?tag=mdzareef-21",
+   "price": "₹7,499",
+   "originalPrice": "₹14,999",
+   "discount": 50,
+   "available": true,
+   "category": "Electronics",
+   "lastSeen": "2026-12-08T22:57:45.054Z",
+   "stale": false
+  },
+  {
+   "id": "amz-B0GK9D99SG",
+   "store": "Amazon",
+   "title": "VW 127 cm (50 Inches) SmartChoice Pro Series 4K Ultra HD Smart QLED Google TV VW50GQ2",
+   "image": "https://m.media-amazon.com/images/I/81-1mnN4ExL._AC_UY218_.jpg",
+   "url": "https://www.amazon.in/dp/B0GK9D99SG?tag=mdzareef-21",
+   "price": "₹26,999",
+   "originalPrice": "₹99,999",
+   "discount": 73,
+   "available": true,
+   "category": "Electronics",
+   "lastSeen": "2026-12-08T22:57:45.054Z",
+   "stale": false
+  },
+  {
+   "id": "amz-B0HP624C2Q",
+   "store": "Amazon",
+   "title": "UNICRON 24 inch smart tv Android Frameless HD LED TV | WiFi Enabled | Built-in Apps Compatible (YouTube, Netflix, Prime Video) | HDMI, USB Connectivity | Screenmirror | Slim & Stylish | UNS24TDZIRE",
+   "image": "https://m.media-amazon.com/images/I/71tdO9lCSCL._AC_UY218_.jpg",
+   "url": "https://www.amazon.in/dp/B0HP624C2Q?tag=mdzareef-21",
+   "price": "₹7,499",
+   "originalPrice": "₹12,999",
+   "discount": 42,
+   "available": true,
+   "category": "Electronics",
+   "lastSeen": "2026-12-08T22:57:45.054Z",
+   "stale": false
+  },
+  {
+   "id": "amz-B0HK3FT8T2",
+   "store": "Amazon",
+   "title": "Fastrack Smart Revoltt R1 Smartwatch with 1.38 Inch Display, Bluetooth Calling, AI Voice Assistant and SpO2 Monitor",
+   "image": "https://m.media-amazon.com/images/I/61dZfQ-LrWL._AC_UY218_.jpg",
+   "url": "https://www.amazon.in/dp/B0HK3FT8T2?tag=mdzareef-21",
+   "price": "₹1,499",
+   "originalPrice": "₹2,499",
+   "discount": 40,
+   "available": true,
+   "category": "Electronics",
+   "lastSeen": "2026-12-08T22:57:45.054Z",
+   "stale": false
+  },
+  {
+   "id": "amz-B0H8NW369M",
+   "store": "Amazon",
+   "title": "Zeno 100 Lite | UNISOC Octa-Core Processor | 2GB + 4GB RAM 64GB Storage | 5000mAh Battery | 6.6\" HD+ 90Hz Display | DTS Sound | Titanium Gold",
+   "image": "https://m.media-amazon.com/images/I/618fBXc1CLL._AC_UY218_.jpg",
+   "url": "https://www.amazon.in/dp/B0H8NW369M?tag=mdzareef-21",
+   "price": "₹7,999",
+   "originalPrice": "₹11,999",
+   "discount": 33,
+   "available": true,
+   "category": "Mobiles",
+   "lastSeen": "2026-12-08T22:57:45.054Z",
+   "stale": false
+  },
+  {
+   "id": "amz-B0HN7WXL4V",
+   "store": "Amazon",
+   "title": "BlackZone BZ16 PRO MAXX (DESERT GOLD, 64 GB) (8 GB RAM)",
+   "image": "https://m.media-amazon.com/images/I/61RetMxOBPL._AC_UY218_.jpg",
+   "url": "https://www.amazon.in/dp/B0HN7WXL4V?tag=mdzareef-21",
+   "price": "₹11,599",
+   "originalPrice": "₹12,999",
+   "discount": 11,
+   "available": true,
+   "category": "Mobiles",
+   "lastSeen": "2026-12-08T22:57:45.054Z",
+   "stale": false
+  },
+  {
+   "id": "amz-B0HDPDGKJ4",
+   "store": "Amazon",
+   "title": "Lava Bold N4 Lite (Empire Gold, 3GB RAM, 32GB Storage) | 6.56\" qHD Display | 8MP Rear Camera | 5000 mAh Battery | Free Service @ Home | Fingerprint Reader | Charger & Phone-Cover in Box",
+   "image": "https://m.media-amazon.com/images/I/61WigEFZpKL._AC_UY218_.jpg",
+   "url": "https://www.amazon.in/dp/B0HDPDGKJ4?tag=mdzareef-21",
+   "price": "₹8,299",
+   "originalPrice": "₹9,999",
+   "discount": 17,
+   "available": true,
+   "category": "Mobiles",
+   "lastSeen": "2026-12-08T22:57:45.054Z",
+   "stale": false
+  },
+  {
+   "id": "amz-B0GPCP7ZSM",
+   "store": "Amazon",
+   "title": "Samsung Galaxy F70e 5G (Limelight Green, 128 GB) (4 GB RAM) | 6000 mAh Battery | Dimensity 6300 | Octa Core Processor | 6.74\" PLS LCD Display",
+   "image": "https://m.media-amazon.com/images/I/61OcW66kbDL._AC_UY218_.jpg",
+   "url": "https://www.amazon.in/dp/B0GPCP7ZSM?tag=mdzareef-21",
+   "price": "₹15,899",
+   "originalPrice": "₹22,999",
+   "discount": 31,
+   "available": true,
+   "category": "Mobiles",
+   "lastSeen": "2026-12-08T22:57:45.054Z",
+   "stale": false
+  },
+  {
+   "id": "amz-B0F4641FNK",
+   "store": "Amazon",
+   "title": "Motorola Edge 60 Fusion_Parent (Slipstream, 12, GB, 256)",
+   "image": "https://m.media-amazon.com/images/I/61mIHb7PkhL._AC_UY218_.jpg",
+   "url": "https://www.amazon.in/dp/B0F4641FNK?tag=mdzareef-21",
+   "price": "₹29,999",
+   "originalPrice": "₹37,999",
+   "discount": 21,
+   "available": true,
+   "category": "Mobiles",
+   "lastSeen": "2026-12-08T22:57:45.054Z",
+   "stale": false
+  },
+  {
+   "id": "amz-B0HGMG5YHR",
+   "store": "Amazon",
+   "title": "OPPO A6 Pro 5G Smartphone 8+128GB Brown with No Cost EMI",
+   "image": "https://m.media-amazon.com/images/I/617S5Qqt-IL._AC_UY218_.jpg",
+   "url": "https://www.amazon.in/dp/B0HGMG5YHR?tag=mdzareef-21",
+   "price": "₹32,999",
+   "originalPrice": "₹42,999",
+   "discount": 23,
+   "available": true,
+   "category": "Mobiles",
+   "lastSeen": "2026-12-08T22:57:45.054Z",
+   "stale": false
+  },
+  {
+   "id": "amz-B0HJ2WM92Y",
+   "store": "Amazon",
+   "title": "Itel Zeno 300 | 6000mAh Mega Battery Smartphone | 18W Type-C Fast Charging | 6.56” HD+ 90Hz Display | Unisoc T7100 Octa-Core | 4GB + 8GB RAM, 64GB Storage | Android 16 Go | Lavender Purple",
+   "image": "https://m.media-amazon.com/images/I/61vIy7DnUZL._AC_UY218_.jpg",
+   "url": "https://www.amazon.in/dp/B0HJ2WM92Y?tag=mdzareef-21",
+   "price": "₹9,499",
+   "originalPrice": "₹14,999",
+   "discount": 37,
+   "available": true,
+   "category": "Mobiles",
+   "lastSeen": "2026-12-08T22:57:45.054Z",
+   "stale": false
+  },
+  {
+   "id": "amz-B0GVZ3MP99",
+   "store": "Amazon",
+   "title": "POCO C85X 5G Smartphone, Emerald Green, 4GB RAM, 64GB Storage",
+   "image": "https://m.media-amazon.com/images/I/61eSGbmkw9L._AC_UY218_.jpg",
+   "url": "https://www.amazon.in/dp/B0GVZ3MP99?tag=mdzareef-21",
+   "price": "₹14,045",
+   "originalPrice": "₹20,999",
+   "discount": 33,
+   "available": true,
+   "category": "Mobiles",
+   "lastSeen": "2026-12-08T22:57:45.054Z",
+   "stale": false
+  },
+  {
+   "id": "amz-B0FN7RN9TH",
+   "store": "Amazon",
+   "title": "Samsung Galaxy M17 5G Mobile (Sapphire Black, 4GB RAM, 128GB Storage) | 50MP OIS Triple Camera | Super AMOLED Display | Gorilla Glass Victus | 6 Gen OS Upgrades | Knox Security | AI",
+   "image": "https://m.media-amazon.com/images/I/716DAvqFEKL._AC_UY218_.jpg",
+   "url": "https://www.amazon.in/dp/B0FN7RN9TH?tag=mdzareef-21",
+   "price": "₹17,999",
+   "originalPrice": "",
+   "discount": 0,
+   "available": true,
+   "category": "Mobiles",
+   "lastSeen": "2026-12-08T22:57:45.054Z",
+   "stale": false
+  },
+  {
+   "id": "amz-B0GYJ7BKXH",
+   "store": "Amazon",
+   "title": "DOMO Slate SL39 10.1-Inch Tablet PC, Dual SIM Slot, Octa Core CPU, GPS, 4G, Bluetooth, 4GB RAM + 32GB Inbuilt Storage, 1TB Expandable, (Green)",
+   "image": "https://m.media-amazon.com/images/I/513rGKFUKLL._AC_UY218_.jpg",
+   "url": "https://www.amazon.in/dp/B0GYJ7BKXH?tag=mdzareef-21",
+   "price": "₹7,549",
+   "originalPrice": "₹24,990",
+   "discount": 70,
+   "available": true,
+   "category": "Electronics",
+   "lastSeen": "2026-12-08T22:57:45.054Z",
+   "stale": false
+  },
+  {
+   "id": "amz-B0G1BS9S4Q",
+   "store": "Amazon",
+   "title": "Samsung Galaxy Tab A11+ [Smartchoice], 11-inch (27.82 CM), LCD Display, 6GB RAM, 128GB ROM, Wi-Fi, Quad Speakers, Dolby Atmos, Silver, AI Enabled",
+   "image": "https://m.media-amazon.com/images/I/61O8HKhZ4xL._AC_UY218_.jpg",
+   "url": "https://www.amazon.in/dp/B0G1BS9S4Q?tag=mdzareef-21",
+   "price": "₹22,999",
+   "originalPrice": "₹27,999",
+   "discount": 18,
+   "available": true,
+   "category": "Electronics",
+   "lastSeen": "2026-12-08T22:57:45.054Z",
+   "stale": false
+  },
+  {
+   "id": "amz-B0HH2THNG1",
+   "store": "Amazon",
+   "title": "DOMO Slate SL40 2C Android 10 Inch Tablet, IPS Display, 4G Dual SIM, 4GB RAM, 32GB Storage (Expandable to 1TB), Octa-Core Processor, WiFi, GPS, Bluetooth, for Students Foundation Exams (Grey)",
+   "image": "https://m.media-amazon.com/images/I/61V6T6ELEqL._AC_UY218_.jpg",
+   "url": "https://www.amazon.in/dp/B0HH2THNG1?tag=mdzareef-21",
+   "price": "₹7,990",
+   "originalPrice": "₹24,990",
+   "discount": 68,
+   "available": true,
+   "category": "Electronics",
+   "lastSeen": "2026-12-08T22:57:45.054Z",
+   "stale": false
+  },
+  {
+   "id": "amz-B0GD5J6HBJ",
+   "store": "Amazon",
+   "title": "Android 16 10 inch Tablets, 20GB RAM 128GB ROM 2TB Expandable, 2.0GHz Quad-core Processor, 2 in 1 Tablet with Stylus Mouse Keyboard Case, 5G WiFi6, BT 5.0, 6000mAh, Widevine L1",
+   "image": "https://m.media-amazon.com/images/I/71SRmx4wUKL._AC_UY218_.jpg",
+   "url": "https://www.amazon.in/dp/B0GD5J6HBJ?tag=mdzareef-21",
+   "price": "₹11,649",
+   "originalPrice": "₹22,999",
+   "discount": 49,
+   "available": true,
+   "category": "Electronics",
+   "lastSeen": "2026-12-08T22:57:45.054Z",
+   "stale": false
+  },
+  {
+   "id": "amz-B0FBRVY484",
+   "store": "Amazon",
+   "title": "Redmi Pad 2, 11-inch (27.94 CM), LCD Display - 2.5K Sharp & Clear, 4GB RAM, 128GB ROM, Wi-Fi, Quad Speakers, Dolby Atmos, Sky Blue, AI Enabled",
+   "image": "https://m.media-amazon.com/images/I/71DkSicrb3L._AC_UY218_.jpg",
+   "url": "https://www.amazon.in/dp/B0FBRVY484?tag=mdzareef-21",
+   "price": "₹19,999",
+   "originalPrice": "",
+   "discount": 0,
+   "available": true,
+   "category": "Electronics",
+   "lastSeen": "2026-12-08T22:57:45.054Z",
+   "stale": false
+  },
+  {
+   "id": "amz-B0FHWR3TBX",
+   "store": "Amazon",
+   "title": "OnePlus,Pad Lite, 11-inch (27.94 CM), LCD, 8GB RAM, 128GB ROM, WiFi + LTE, Quad Speakers, 9340mAh Battery, Aero Blue, Not AI Enabled",
+   "image": "https://m.media-amazon.com/images/I/61NmETUvDiL._AC_UY218_.jpg",
+   "url": "https://www.amazon.in/dp/B0FHWR3TBX?tag=mdzareef-21",
+   "price": "₹24,990",
+   "originalPrice": "₹24,999",
+   "discount": 0,
+   "available": true,
+   "category": "Electronics",
+   "lastSeen": "2026-12-08T22:57:45.054Z",
+   "stale": false
+  },
+  {
+   "id": "amz-B0FDWFRC48",
+   "store": "Amazon",
+   "title": "Lenovo Tab (Smartchoice) | 10.1 Inch Display| Wi-Fi Only| 4 GB RAM + 64 GB ROM (Expandable up to 1 TB)| Metal Body| Dual Speakers with Dolby Atmos| Android 14| Color: Polar Blue",
+   "image": "https://m.media-amazon.com/images/I/71qxj-OeOWL._AC_UY218_.jpg",
+   "url": "https://www.amazon.in/dp/B0FDWFRC48?tag=mdzareef-21",
+   "price": "₹17,927",
+   "originalPrice": "₹18,000",
+   "discount": 0,
+   "available": true,
+   "category": "Electronics",
+   "lastSeen": "2026-12-08T22:57:45.054Z",
+   "stale": false
+  },
+  {
+   "id": "amz-B0H9KQSHKK",
+   "store": "Amazon",
+   "title": "Acer Iconia Tab11 | 11.45\" | 2.2K IPS Display, 450 Nit | Quad Speakers | 8GB + 128GB (Expandable) | Wi-Fi + (Calling) | Fingerprint Reader| Slim Metal Body| Blue",
+   "image": "https://m.media-amazon.com/images/I/71we89Nf0RL._AC_UY218_.jpg",
+   "url": "https://www.amazon.in/dp/B0H9KQSHKK?tag=mdzareef-21",
+   "price": "₹19,999",
+   "originalPrice": "₹39,990",
+   "discount": 50,
+   "available": true,
+   "category": "Electronics",
+   "lastSeen": "2026-12-08T22:57:45.054Z",
+   "stale": false
+  },
+  {
+   "id": "amz-B0HBBTV4J4",
+   "store": "Amazon",
+   "title": "Lenovo Idea Tab (Smartchoice) with Tab Pen | WiFi Only |11\" 2.5K IPS Display |6GB RAM + 128GB ROM (Expandable Upto 2TB)| MediaTek Dimensity 6300|7040mAh|4 Speakers| Grey",
+   "image": "https://m.media-amazon.com/images/I/81r-RPv-HxL._AC_UY218_.jpg",
+   "url": "https://www.amazon.in/dp/B0HBBTV4J4?tag=mdzareef-21",
+   "price": "₹24,998",
+   "originalPrice": "₹48,000",
+   "discount": 48,
+   "available": true,
+   "category": "Electronics",
+   "lastSeen": "2026-12-08T22:57:45.054Z",
+   "stale": false
+  },
+  {
+   "id": "amz-B0HCTHQRVJ",
+   "store": "Amazon",
+   "title": "OnePlus,Pad Lite, 11-inch (27.94 CM), LCD, 6GB RAM, 128GB ROM, WiFi, Quad Speakers, 9340mAh Battery, Blue, Not AI Enabled",
+   "image": "https://m.media-amazon.com/images/I/71b16BnVcUL._AC_UY218_.jpg",
+   "url": "https://www.amazon.in/dp/B0HCTHQRVJ?tag=mdzareef-21",
+   "price": "₹22,999",
+   "originalPrice": "₹29,999",
+   "discount": 23,
+   "available": true,
+   "category": "Electronics",
+   "lastSeen": "2026-12-08T22:57:45.054Z",
+   "stale": false
+  },
+  {
+   "id": "amz-B0G4QQNK1K",
+   "store": "Amazon",
+   "title": "OnePlus, Pad Go 2, 12.1 inch (30.73 CM), LCD, 8GB RAM, 128GB ROM, Wi-Fi, Quad Speakers, Eye Care,Shadow Black, AI Enabled",
+   "image": "https://m.media-amazon.com/images/I/61HTBi5HNQL._AC_UY218_.jpg",
+   "url": "https://www.amazon.in/dp/B0G4QQNK1K?tag=mdzareef-21",
+   "price": "₹29,999",
+   "originalPrice": "",
+   "discount": 0,
+   "available": true,
+   "category": "Electronics",
+   "lastSeen": "2026-12-08T22:57:45.054Z",
+   "stale": false
+  },
+  {
+   "id": "amz-B0D6B9S22P",
+   "store": "Amazon",
+   "title": "14 10\" Android Tablet, 4G Octa-Core, 128GB Storage+14(8+6) GB RAM/1TB Expandable WiFi, 8000mAh Battery, Bluetooth 5.0, 13MP Camera + 8MP",
+   "image": "https://m.media-amazon.com/images/I/71ugT4k3XdL._AC_UY218_.jpg",
+   "url": "https://www.amazon.in/dp/B0D6B9S22P?tag=mdzareef-21",
+   "price": "₹14,800",
+   "originalPrice": "₹24,999",
+   "discount": 41,
+   "available": true,
+   "category": "Electronics",
+   "lastSeen": "2026-12-08T22:57:45.054Z",
+   "stale": false
+  },
+  {
+   "id": "amz-B0HCC649HZ",
+   "store": "Amazon",
+   "title": "DOMO Slate SL39 10.1-Inch 4G Tablet PC, 4GB RAM + 32GB inbuilt Storage,1TB Expandable, Dual SIM Slot, Bluetooth, Octa Core CPU, GPS Blue",
+   "image": "https://m.media-amazon.com/images/I/71yFmi556pL._AC_UY218_.jpg",
+   "url": "https://www.amazon.in/dp/B0HCC649HZ?tag=mdzareef-21",
+   "price": "₹7,549",
+   "originalPrice": "₹24,990",
+   "discount": 70,
+   "available": true,
+   "category": "Electronics",
+   "lastSeen": "2026-12-08T22:57:45.054Z",
+   "stale": false
+  },
+  {
+   "id": "amz-B0FNWNZZ1B",
+   "store": "Amazon",
+   "title": "Samsung Galaxy Tab S10 Lite [Smartchoice], 10.9-inch (27.7 CM), LCD Display, 6GB RAM, 128GB ROM, Wi-Fi, Dual Speakers, S Pen, Gray, AI Enabled",
+   "image": "https://m.media-amazon.com/images/I/61CEEuPRM9L._AC_UY218_.jpg",
+   "url": "https://www.amazon.in/dp/B0FNWNZZ1B?tag=mdzareef-21",
+   "price": "₹33,999",
+   "originalPrice": "₹57,999",
+   "discount": 41,
+   "available": true,
+   "category": "Electronics",
+   "lastSeen": "2026-12-08T22:57:45.054Z",
+   "stale": false
+  },
+  {
+   "id": "amz-B0H1RCSFSK",
+   "store": "Amazon",
+   "title": "IKALL N7 Pro 7-Inch Android Wi-Fi Tablet, Black 2GB RAM, 16GB Storage, 3000mAh Battery, Dual Camera, Compact & Lightweight",
+   "image": "https://m.media-amazon.com/images/I/613NCPO4miL._AC_UY218_.jpg",
+   "url": "https://www.amazon.in/dp/B0H1RCSFSK?tag=mdzareef-21",
+   "price": "₹4,449",
+   "originalPrice": "₹5,999",
+   "discount": 26,
+   "available": true,
+   "category": "Electronics",
+   "lastSeen": "2026-12-08T22:57:45.054Z",
+   "stale": false
+  },
+  {
+   "id": "amz-B0HBBGL6C2",
+   "store": "Amazon",
+   "title": "Lenovo Idea Tab ( Smartchoice) with Tab Pen | WiFi+5G |11\" 2.5K IPS Display |6GB RAM + 128GB ROM (Expandable Upto 2TB)| MediaTek Dimensity 6300|7040mAh|4 Speakers| Grey",
+   "image": "https://m.media-amazon.com/images/I/81r-RPv-HxL._AC_UY218_.jpg",
+   "url": "https://www.amazon.in/dp/B0HBBGL6C2?tag=mdzareef-21",
+   "price": "₹27,999",
+   "originalPrice": "₹53,000",
+   "discount": 47,
+   "available": true,
+   "category": "Electronics",
+   "lastSeen": "2026-12-08T22:57:45.054Z",
+   "stale": false
+  },
+  {
+   "id": "amz-B0HMK24JL6",
+   "store": "Amazon",
+   "title": "Original Airpodss Pro (2nd Generation) — Wireless Earbuds with Active Noise Cancellation and Wireless Charging Case",
+   "image": "https://m.media-amazon.com/images/I/41tHXsKPQEL._AC_UY218_.jpg",
+   "url": "https://www.amazon.in/dp/B0HMK24JL6?tag=mdzareef-21",
+   "price": "₹2,299",
+   "originalPrice": "₹4,999",
+   "discount": 54,
+   "available": true,
+   "category": "Electronics",
+   "lastSeen": "2026-12-08T22:57:45.054Z",
+   "stale": false
+  },
+  {
+   "id": "amz-B0D2J4FT99",
+   "store": "Amazon",
+   "title": "HAMMER Screen TWS Earbuds Wireless with 13mm Drivers, ANC Ear Buds 32dB, up to 50H Playtime TWS Ear Buds, Type-C Fast Charging, BT v5.4, True Wireless Earbuds Bluetooth,Transparency & EQ Mode (White)",
+   "image": "https://m.media-amazon.com/images/I/61ijqQmmZ3L._AC_UY218_.jpg",
+   "url": "https://www.amazon.in/dp/B0D2J4FT99?tag=mdzareef-21",
+   "price": "₹1,299",
+   "originalPrice": "₹8,999",
+   "discount": 86,
+   "available": true,
+   "category": "Electronics",
+   "lastSeen": "2026-12-08T22:57:45.054Z",
+   "stale": false
+  },
+  {
+   "id": "amz-B0FQF9ZY2X",
+   "store": "Amazon",
+   "title": "Apple",
+   "image": "https://m.media-amazon.com/images/I/61UCtwkgV7L._AC_UY218_.jpg",
+   "url": "https://www.amazon.in/dp/B0FQF9ZY2X?tag=mdzareef-21",
+   "price": "₹94,900",
+   "originalPrice": "₹99,900",
+   "discount": 5,
+   "available": true,
+   "category": "Mobiles",
+   "lastSeen": "2026-12-08T22:57:45.054Z",
+   "stale": false
+  },
+  {
+   "id": "amz-B0FQFW4MVJ",
+   "store": "Amazon",
+   "title": "Apple",
+   "image": "https://m.media-amazon.com/images/I/616-Eh2FbPL._AC_UY218_.jpg",
+   "url": "https://www.amazon.in/dp/B0FQFW4MVJ?tag=mdzareef-21",
+   "price": "₹1,40,900",
+   "originalPrice": "₹1,49,900",
+   "discount": 6,
+   "available": true,
+   "category": "Mobiles",
+   "lastSeen": "2026-12-08T22:57:45.054Z",
+   "stale": false
+  },
+  {
+   "id": "amz-B0FQF5DG3P",
+   "store": "Amazon",
+   "title": "Apple",
+   "image": "https://m.media-amazon.com/images/I/618vU2qKXQL._AC_UY218_.jpg",
+   "url": "https://www.amazon.in/dp/B0FQF5DG3P?tag=mdzareef-21",
+   "price": "₹1,48,900",
+   "originalPrice": "₹1,54,900",
+   "discount": 4,
+   "available": true,
+   "category": "Mobiles",
+   "lastSeen": "2026-12-08T22:57:45.054Z",
+   "stale": false
+  },
+  {
+   "id": "amz-B0GQW31KLK",
+   "store": "Amazon",
+   "title": "Apple",
+   "image": "https://m.media-amazon.com/images/I/61FSUAh5yHL._AC_UY218_.jpg",
+   "url": "https://www.amazon.in/dp/B0GQW31KLK?tag=mdzareef-21",
+   "price": "₹74,990",
+   "originalPrice": "₹79,900",
+   "discount": 6,
+   "available": true,
+   "category": "Mobiles",
+   "lastSeen": "2026-12-08T22:57:45.054Z",
+   "stale": false
+  },
+  {
+   "id": "amz-B0HJB696TW",
+   "store": "Amazon",
+   "title": "iPhone 18 Pro (1 TB) - Burgundy",
+   "image": "https://m.media-amazon.com/images/I/71PvCbPVCEL._AC_UY218_.jpg",
+   "url": "https://www.amazon.in/dp/B0HJB696TW?tag=mdzareef-21",
+   "price": "₹2,32,900",
+   "originalPrice": "₹2,39,900",
+   "discount": 3,
+   "available": true,
+   "category": "Mobiles",
+   "lastSeen": "2026-12-08T22:57:45.054Z",
+   "stale": false
+  },
+  {
+   "id": "amz-B0HJBCGNFM",
+   "store": "Amazon",
+   "title": "iPhone 18 Pro (256 GB) - Silver",
+   "image": "https://m.media-amazon.com/images/I/71E-J09sb6L._AC_UY218_.jpg",
+   "url": "https://www.amazon.in/dp/B0HJBCGNFM?tag=mdzareef-21",
+   "price": "₹1,58,900",
+   "originalPrice": "₹1,64,900",
+   "discount": 4,
+   "available": true,
+   "category": "Mobiles",
+   "lastSeen": "2026-12-08T22:57:45.054Z",
+   "stale": false
+  },
+  {
+   "id": "amz-B0DGJ8YZDF",
+   "store": "Amazon",
+   "title": "Apple",
+   "image": "https://m.media-amazon.com/images/I/61zwK7mmLtL._AC_UY218_.jpg",
+   "url": "https://www.amazon.in/dp/B0DGJ8YZDF?tag=mdzareef-21",
+   "price": "₹76,990",
+   "originalPrice": "₹89,900",
+   "discount": 14,
+   "available": true,
+   "category": "Mobiles",
+   "lastSeen": "2026-12-08T22:57:45.054Z",
+   "stale": false
+  },
+  {
+   "id": "amz-B0FQG1YHYR",
+   "store": "Amazon",
+   "title": "Apple",
+   "image": "https://m.media-amazon.com/images/I/61NBcHAmCpL._AC_UY218_.jpg",
+   "url": "https://www.amazon.in/dp/B0FQG1YHYR?tag=mdzareef-21",
+   "price": "₹1,19,990",
+   "originalPrice": "₹1,24,900",
+   "discount": 4,
+   "available": true,
+   "category": "Mobiles",
+   "lastSeen": "2026-12-08T22:57:45.054Z",
+   "stale": false
+  },
+  {
+   "id": "amz-B0GQVL6STN",
+   "store": "Amazon",
+   "title": "Apple",
+   "image": "https://m.media-amazon.com/images/I/61ULimPWODL._AC_UY218_.jpg",
+   "url": "https://www.amazon.in/dp/B0GQVL6STN?tag=mdzareef-21",
+   "price": "₹74,990",
+   "originalPrice": "₹79,900",
+   "discount": 6,
+   "available": true,
+   "category": "Mobiles",
+   "lastSeen": "2026-12-08T22:57:45.054Z",
+   "stale": false
+  },
+  {
+   "id": "amz-B0GP8SY9MB",
+   "store": "Amazon",
+   "title": "Google",
+   "image": "https://m.media-amazon.com/images/I/41rjOIqU5pL._AC_UY218_.jpg",
+   "url": "https://www.amazon.in/dp/B0GP8SY9MB?tag=mdzareef-21",
+   "price": "₹53,999",
+   "originalPrice": "₹75,999",
+   "discount": 29,
+   "available": true,
+   "category": "Mobiles",
+   "lastSeen": "2026-12-08T22:57:45.054Z",
+   "stale": false
+  },
+  {
+   "id": "amz-B0HFX8WCNF",
+   "store": "Amazon",
+   "title": "Google",
+   "image": "https://m.media-amazon.com/images/I/61mFA6EhqdL._AC_UY218_.jpg",
+   "url": "https://www.amazon.in/dp/B0HFX8WCNF?tag=mdzareef-21",
+   "price": "₹75,299",
+   "originalPrice": "₹89,999",
+   "discount": 16,
+   "available": true,
+   "category": "Mobiles",
+   "lastSeen": "2026-12-08T22:57:45.054Z",
+   "stale": false
+  },
+  {
+   "id": "amz-B0HJB2N388",
+   "store": "Amazon",
+   "title": "iPhone Duo (256 GB) - Night Sky",
+   "image": "https://m.media-amazon.com/images/I/71X01GGUfOL._AC_UY218_.jpg",
+   "url": "https://www.amazon.in/dp/B0HJB2N388?tag=mdzareef-21",
+   "price": "₹2,99,900",
+   "originalPrice": "",
+   "discount": 0,
+   "available": true,
+   "category": "Mobiles",
+   "lastSeen": "2026-12-08T22:57:45.054Z",
+   "stale": false
+  },
+  {
+   "id": "amz-B0HJB6KG27",
+   "store": "Amazon",
+   "title": "iPhone 18 Pro Max (256 GB) - Silver",
+   "image": "https://m.media-amazon.com/images/I/71VG1Qmy2eL._AC_UY218_.jpg",
+   "url": "https://www.amazon.in/dp/B0HJB6KG27?tag=mdzareef-21",
+   "price": "₹1,73,900",
+   "originalPrice": "₹1,79,900",
+   "discount": 3,
+   "available": true,
+   "category": "Mobiles",
+   "lastSeen": "2026-12-08T22:57:45.054Z",
+   "stale": false
+  },
+  {
+   "id": "amz-B0DSKNQ4YR",
+   "store": "Amazon",
+   "title": "Samsung",
+   "image": "https://m.media-amazon.com/images/I/61w7JQ+BFOL._AC_UY218_.jpg",
+   "url": "https://www.amazon.in/dp/B0DSKNQ4YR?tag=mdzareef-21",
+   "price": "₹62,499",
+   "originalPrice": "₹1,14,999",
+   "discount": 46,
+   "available": true,
+   "category": "Mobiles",
+   "lastSeen": "2026-12-08T22:57:45.054Z",
+   "stale": false
+  },
+  {
+   "id": "amz-B0GQVQY8B7",
+   "store": "Amazon",
+   "title": "Apple",
+   "image": "https://m.media-amazon.com/images/I/61zVFiTawKL._AC_UY218_.jpg",
+   "url": "https://www.amazon.in/dp/B0GQVQY8B7?tag=mdzareef-21",
+   "price": "₹74,990",
+   "originalPrice": "₹79,900",
+   "discount": 6,
+   "available": true,
+   "category": "Mobiles",
+   "lastSeen": "2026-12-08T22:57:45.054Z",
+   "stale": false
+  },
+  {
+   "id": "amz-B0GR1RQ144",
+   "store": "Amazon",
+   "title": "Apple",
+   "image": "https://m.media-amazon.com/images/I/71kKQjKzW1L._AC_UY218_.jpg",
+   "url": "https://www.amazon.in/dp/B0GR1RQ144?tag=mdzareef-21",
+   "price": "₹1,34,910",
+   "originalPrice": "₹1,49,900",
+   "discount": 10,
+   "available": true,
+   "category": "Laptops",
+   "lastSeen": "2026-12-08T22:57:45.054Z",
+   "stale": false
+  },
+  {
+   "id": "amz-B0GR1JFTPR",
+   "store": "Amazon",
+   "title": "Apple",
+   "image": "https://m.media-amazon.com/images/I/71upqrupfYL._AC_UY218_.jpg",
+   "url": "https://www.amazon.in/dp/B0GR1JFTPR?tag=mdzareef-21",
+   "price": "₹1,34,910",
+   "originalPrice": "₹1,49,900",
+   "discount": 10,
+   "available": true,
+   "category": "Laptops",
+   "lastSeen": "2026-12-08T22:57:45.054Z",
+   "stale": false
+  },
+  {
+   "id": "amz-B0GR1LB81D",
+   "store": "Amazon",
+   "title": "Apple",
+   "image": "https://m.media-amazon.com/images/I/61h78UMEXjL._AC_UY218_.jpg",
+   "url": "https://www.amazon.in/dp/B0GR1LB81D?tag=mdzareef-21",
+   "price": "₹5,57,910",
+   "originalPrice": "₹6,19,900",
+   "discount": 10,
+   "available": true,
+   "category": "Laptops",
+   "lastSeen": "2026-12-08T22:57:45.054Z",
+   "stale": false
+  },
+  {
+   "id": "amz-B0GR1K73L4",
+   "store": "Amazon",
+   "title": "Apple",
+   "image": "https://m.media-amazon.com/images/I/61+jOMbYhYL._AC_UY218_.jpg",
+   "url": "https://www.amazon.in/dp/B0GR1K73L4?tag=mdzareef-21",
+   "price": "₹3,59,910",
+   "originalPrice": "₹3,99,900",
+   "discount": 10,
+   "available": true,
+   "category": "Laptops",
+   "lastSeen": "2026-12-08T22:57:45.054Z",
+   "stale": false
   }
  ]
 }
