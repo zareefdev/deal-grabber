@@ -82,14 +82,25 @@ export function priceRatioIsPlausible(deal) {
   return was / price <= MAX_PLAUSIBLE_PRICE_RATIO;
 }
 
-/** Stale carries, out-of-stock rows and anything under the floor never get published. */
+/**
+ * A ceiling per category, not a quality judgement: the scraper occasionally mis-parses a
+ * price ("₹37,900" landing as ₹37,90,000 on an entry-level Acer), and one absurd figure on
+ * a landing page costs more trust than the row is worth. Every legitimate listing in this
+ * feed sits under these caps, so only a parse error can trip them.
+ */
+export const MAX_PLAUSIBLE_PRICE = { Mobiles: 500000, Laptops: 800000, Electronics: 500000 };
+
+/** Stale carries, out-of-stock rows, junk titles and anything outside the sane range. */
 export function isPublishable(deal) {
   if (!deal || typeof deal !== 'object') return false;
   if (deal.stale) return false;
   if (deal.available === false) return false;
   if (!deal.title || !deal.url) return false;
+  if (isJunkTitle(deal.title)) return false;
   if (!priceRatioIsPlausible(deal)) return false;
-  return dealPrice(deal) >= MIN_DEAL_PRICE;
+  const price = dealPrice(deal);
+  if (price < MIN_DEAL_PRICE) return false;
+  return price <= (MAX_PLAUSIBLE_PRICE[deal.category] || MAX_PLAUSIBLE_PRICE.Electronics);
 }
 
 /**
@@ -190,6 +201,17 @@ export const SPOTLIGHT_ACCESSORY = /screen ?protector|tempered|glass|case\b|back
  */
 export const SPOTLIGHT_BARE_BRAND = /^(apple|samsung|google|redmi|oneplus|vivo|xiaomi|realme|oppo|nothing|motorola|nokia|honor|iqoo|asus|lenovo|dell|hp|acer|sony|jbl|boat|fire[-\s]?bolt|noise|lava|micromax|poco|tecno|infinix|nubia|casio|canon|nikon|garmin|fossil|fitbit|amazfit|realme|anker|boAt|mivi|zebronics|philips|titan|fastrack|wildcraft|nakshatra|beardo|beardo)\s*[0-9a-z+\-]{0,6}$/i;
 
+/**
+ * A listing whose whole title is a brand word ("Apple", "Samsung") or a single token
+ * has no product name to show. The scraper emits these when a card's name lives in the
+ * image rather than its text, and seventeen identical "Apple" tiles are junk for a
+ * visitor and for a crawler, so they never reach the feed or a landing page.
+ */
+export function isJunkTitle(title) {
+  const text = String(title || '').trim();
+  return !text || text.split(/\s+/).length < 2 || SPOTLIGHT_BARE_BRAND.test(text);
+}
+
 /** Ranks by markdown, newest-first as the tiebreak so equal discounts stay stable. */
 function deepestDiscount(a, b) {
   const da = Number(a.discount) || 0;
@@ -225,23 +247,71 @@ export const SPOTLIGHT_FAMILIES = [
  * a title naming a manufacturer resolves to that manufacturer first.
  */
 const SPOTLIGHT_BRANDS = [
-  { tag: 'Apple', test: /\b(apple|macbook|iphone|ipad)\b/i },
-  { tag: 'Samsung', test: /\b(samsung|galaxy)\b/i },
-  { tag: 'OnePlus', test: /\bone\s?plus\b/i },
-  { tag: 'Xiaomi', test: /\b(xiaomi|redmi|poco|mi\s?\d|note\s?\d)\b/i },
-  { tag: 'Realme', test: /\brealme\b/i },
-  { tag: 'Vivo', test: /\b(vivo|iQOO)\b/i },
-  { tag: 'Nothing', test: /\bnothing\b/i },
-  { tag: 'Motorola', test: /\bmotorola\b/i },
-  { tag: 'Lenovo', test: /\b(lenovo|thinkpad|ideapad|legion)\b/i },
-  { tag: 'Dell', test: /\b(dell|xps|inspiron|alienware|lattitude)\b/i },
-  { tag: 'HP', test: /\b(hp\b|pavilion|omen|envy|elite ?book)/i },
-  { tag: 'Asus', test: /\b(asus|rog\b|zenbook|vivo ?book)\b/i },
-  { tag: 'Acer', test: /\b(acer|acerpure)\b/i },
-  { tag: 'Sony', test: /\b(sony|bravia|wh-\d)/i },
-  { tag: 'JBL', test: /\bjbl\b/i },
+  { tag: 'Apple', slug: 'apple', test: /\b(apple|macbook|iphone|ipad)\b/i },
+  { tag: 'Samsung', slug: 'samsung', test: /\b(samsung|galaxy)\b/i },
+  { tag: 'OnePlus', slug: 'oneplus', test: /\bone\s?plus\b/i },
+  { tag: 'Xiaomi', slug: 'xiaomi', test: /\b(xiaomi|redmi|poco|mi\s?\d|note\s?\d)\b/i },
+  { tag: 'Realme', slug: 'realme', test: /\brealme\b/i },
+  { tag: 'Vivo', slug: 'vivo', test: /\b(vivo|iQOO)\b/i },
+  { tag: 'Nothing', slug: 'nothing', test: /\bnothing\b/i },
+  { tag: 'Motorola', slug: 'motorola', test: /\bmotorola\b/i },
+  { tag: 'Lenovo', slug: 'lenovo', test: /\b(lenovo|thinkpad|ideapad|legion)\b/i },
+  { tag: 'Dell', slug: 'dell', test: /\b(dell|xps|inspiron|alienware|lattitude)\b/i },
+  { tag: 'HP', slug: 'hp', test: /\b(hp\b|pavilion|omen|envy|elite ?book)/i },
+  { tag: 'Asus', slug: 'asus', test: /\b(asus|rog\b|zenbook|vivo ?book)\b/i },
+  { tag: 'Acer', slug: 'acer', test: /\b(acer|acerpure)\b/i },
+  { tag: 'Sony', slug: 'sony', test: /\b(sony|bravia|wh-\d)/i },
+  { tag: 'JBL', slug: 'jbl', test: /\bjbl\b/i },
+  { tag: 'Noise', slug: 'noise', test: /\bnoise\b/i },
+  { tag: 'boAt', slug: 'boat', test: /\bbo?at\b/i },
+  { tag: 'Fire-Boltt', slug: 'fire-boltt', test: /\bfire-?\s?boltt?\b/i },
   // Last: the platform words only match when no real manufacturer was named.
-  { tag: 'Google', test: /\b(pixel)\b/i }
+  { tag: 'Google', slug: 'google', test: /\b(pixel)\b/i }
+];
+
+/**
+ * Brand landing pages. Same matchers the hero uses, so a brand page and a hero tag can
+ * never disagree about which rows belong to a brand.
+ */
+export const BRANDS = SPOTLIGHT_BRANDS.map(brand => ({ key: brand.tag, slug: brand.slug, test: brand.test }));
+
+/**
+ * Product families that cut across the three store categories: a smartwatch and a TV are
+ * both "Electronics", a tablet can be filed under either a mobile or a laptop feed, and a
+ * shopper searching "earbuds deals" is not thinking about those buckets at all. Each test
+ * runs against the title only — the scraped category is too coarse to slice on.
+ */
+export const SUBCATEGORIES = [
+  {
+    slug: 'smartwatches', key: 'Smartwatches', title: 'Smartwatch Deals', h1: 'Smartwatch deals',
+    blurb: 'Fitness watches and Bluetooth-calling smartwatches from Noise, boAt, Fire-Boltt, Samsung and Apple.',
+    test: /smart ?watch|smartwatch/i
+  },
+  {
+    slug: 'earbuds', key: 'Earbuds', title: 'Earbud & TWS Deals', h1: 'Earbud and TWS deals',
+    blurb: 'Truly wireless earbuds, neckbands and headphones — the category that discounts the hardest in India.',
+    test: /earbud|\bbuds\b|\btws\b|neckband|airpods/i
+  },
+  {
+    slug: 'televisions', key: 'Televisions', title: 'Smart TV Deals', h1: 'Smart TV deals',
+    blurb: 'Smart TVs from 32-inch budget panels to 4K QLED sets, from Xiaomi, Samsung, LG, Sony and Acer.',
+    test: /\btelevision\b|smart ?tv|\btv\b/i
+  },
+  {
+    slug: 'cameras', key: 'Cameras', title: 'Camera Deals', h1: 'Camera deals',
+    blurb: 'DSLRs, mirrorless bodies, action cams and vlogging cameras, plus the lenses and kits around them.',
+    test: /\bcamera\b|dslr|mirrorless/i
+  },
+  {
+    slug: 'tablets', key: 'Tablets', title: 'Tablet Deals', h1: 'Tablet deals',
+    blurb: 'Android tablets and iPads for study, streaming and drawing, across every screen size.',
+    test: /\btablet\b|\bipad\b/i
+  },
+  {
+    slug: 'storage', key: 'Storage', title: 'Storage Deals — SSDs, Memory Cards', h1: 'Storage deals',
+    blurb: 'SSDs, microSD and SD cards, external drives and pen drives — the cheapest way to add space.',
+    test: /\bssd\b|micro ?sd|\bsd card\b|memory card|hard (disk|drive)|\bhdd\b|pendrive|flash drive/i
+  }
 ];
 
 function brandTag(title, fallback) {

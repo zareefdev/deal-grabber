@@ -5,7 +5,7 @@
  * the feed takes over.
  */
 
-import { REFRESH_MINUTES, affiliateUrl, discountLabel, escapeHtml, formatRupees } from './publish.mjs';
+import { BRANDS, REFRESH_MINUTES, SUBCATEGORIES, affiliateUrl, discountLabel, escapeHtml, formatRupees } from './publish.mjs';
 // Re-exported so callers that already import the markup helpers keep one import site;
 // the value itself is defined once, alongside the other shared rules.
 export { REFRESH_MINUTES } from './publish.mjs';
@@ -326,7 +326,23 @@ export function renderNav(current) {
 </header>`;
 }
 
+/**
+ * The slugs that actually built this run. The footer links brands and product families on
+ * every page, and a link to a page the generator decided not to cut (too few deals) is a
+ * soft 404, so the footer is fed from the build rather than from the static list.
+ */
+const LIVE_SLUGS = new Set();
+export function setLiveSlugs(slugs) {
+  LIVE_SLUGS.clear();
+  for (const slug of slugs) LIVE_SLUGS.add(slug);
+}
+
+/** A footer link, or nothing when this run did not build that page. */
+const liveLink = (slug, label) => (LIVE_SLUGS.has(slug) ? `<a href="/${slug}/">${escapeHtml(label)}</a>` : '');
+
 export function renderFooter() {
+  const brandLinks = BRANDS.map(brand => liveLink(brand.slug, brand.key)).join('');
+  const familyLinks = SUBCATEGORIES.map(sub => liveLink(sub.slug, sub.key)).join('');
   return `<footer class="wrap footer">
 <div><h2>${escapeHtml(SITE_NAME)}</h2><p>An independent deal tracker for Amazon.in and Flipkart. Not affiliated with either store.</p></div>
 <div><h2>Browse</h2><div class="footer-links">
@@ -334,7 +350,10 @@ export function renderFooter() {
 <a href="/electronics/">Electronics</a><a href="/amazon/">Amazon</a><a href="/flipkart/">Flipkart</a>
 <a href="/under-5000/">Under ₹5,000</a><a href="/under-10000/">Under ₹10,000</a>
 <a href="/under-25000/">Under ₹25,000</a><a href="/over-50000/">Above ₹50,000</a>
+<a href="/about/">About &amp; contact</a>
 </div></div>
+${brandLinks ? `<div><h2>Brands</h2><div class="footer-links">${brandLinks}</div></div>` : ''}
+${familyLinks ? `<div><h2>Products</h2><div class="footer-links">${familyLinks}</div></div>` : ''}
 </footer>`;
 }
 
