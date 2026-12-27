@@ -354,6 +354,12 @@ export function renderFooter() {
 </div></div>
 ${brandLinks ? `<div><h2>Brands</h2><div class="footer-links">${brandLinks}</div></div>` : ''}
 ${familyLinks ? `<div><h2>Products</h2><div class="footer-links">${familyLinks}</div></div>` : ''}
+<div><h2>Also from us</h2><div class="footer-links">
+<a href="https://brainpr.in/" target="_blank" rel="noopener">Brainpr Internet Technology</a>
+<a href="https://fastfiber.in/" target="_blank" rel="noopener">FastFiber Raichur</a>
+<a href="https://podnet.in/" target="_blank" rel="noopener">PodNet tools</a>
+<a href="https://zareef.top/" target="_blank" rel="noopener">Mohammed Zareef</a>
+</div></div>
 </footer>`;
 }
 
