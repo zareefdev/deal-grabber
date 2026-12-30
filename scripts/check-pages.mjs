@@ -34,9 +34,20 @@ const PUBLIC_DIR = path.join(path.resolve(path.dirname(fileURLToPath(import.meta
 function builtSlugs() {
   let entries = [];
   try { entries = fs.readdirSync(PUBLIC_DIR, { withFileTypes: true }); } catch { return ['']; }
-  return ['', ...entries
-    .filter(entry => entry.isDirectory() && fs.existsSync(path.join(PUBLIC_DIR, entry.name, 'index.html')))
-    .map(entry => `${entry.name}/`)];
+  const slugs = [''];
+  for (const entry of entries) {
+    if (!entry.isDirectory()) continue;
+    const dir = path.join(PUBLIC_DIR, entry.name);
+    if (fs.existsSync(path.join(dir, 'index.html'))) slugs.push(`${entry.name}/`);
+    // One level deeper: category × price pages (/mobiles/under-10000/) live inside a
+    // category directory, and enumerating only the top level skipped them entirely.
+    for (const child of fs.readdirSync(dir, { withFileTypes: true })) {
+      if (child.isDirectory() && fs.existsSync(path.join(dir, child.name, 'index.html'))) {
+        slugs.push(`${entry.name}/${child.name}/`);
+      }
+    }
+  }
+  return slugs;
 }
 
 const PAGES = (slugs.length ? slugs : builtSlugs())
@@ -92,6 +103,9 @@ async function startChrome() {
     '--no-first-run',
     '--no-default-browser-check',
     '--disable-gpu',
+    // Chromium refuses to start its sandbox as root, which is how a container or a
+    // dev box often runs this check. CI runs as a normal user and keeps the sandbox.
+    ...(process.getuid?.() === 0 ? ['--no-sandbox', '--disable-dev-shm-usage'] : []),
     'about:blank'
   ], { stdio: 'ignore' });
 
@@ -158,6 +172,7 @@ const PROBE = `JSON.stringify((() => {
     .map(s => { try { return JSON.parse(s.textContent); } catch { return 'INVALID'; } });
   return {
     title: document.title,
+    hasGrid: !!grid,
     canonical: (document.querySelector('link[rel=canonical]') || {}).href || null,
     h1: [...document.querySelectorAll('h1')].map(h => h.textContent.trim()),
     cards: cards.length,
@@ -238,7 +253,16 @@ try {
     // The /api/deals 503 on a static file server is expected locally.
     const real = problems.filter(p => !/api\/deals|Failed to load resource|net::ERR/i.test(p));
 
-    const checks = [
+    const checks = !data.hasGrid ? [
+      // Informational pages (about, contact) carry no deal grid by design, so only the
+      // structural contract applies: one heading, a canonical, valid schema, real nav.
+      [data.h1.length === 1, `expected exactly one h1, got ${data.h1.length}`],
+      [!!data.canonical, 'no canonical link'],
+      [data.ldValid, 'invalid JSON-LD'],
+      [data.ldTypes.length > 0, 'no JSON-LD blocks'],
+      [data.navLinks >= 5, `only ${data.navLinks} nav links`],
+      [real.length === 0, real.slice(0, 3).join(' | ')]
+    ] : [
       [data.cards > 0, `no cards rendered (${data.cards})`],
       [data.h1.length === 1, `expected exactly one h1, got ${data.h1.length}`],
       [!!data.canonical, 'no canonical link'],

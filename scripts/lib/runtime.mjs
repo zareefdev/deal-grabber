@@ -12,8 +12,8 @@
  */
 
 import {
-  AMAZON_SHARE, AMAZON_TAG, MAX_DEALS, MAX_PLAUSIBLE_PRICE_RATIO, MIN_DEAL_PRICE,
-  REFRESH_MINUTES, escapeHtml, spotlightConfig
+  AMAZON_SHARE, AMAZON_TAG, MAX_DEALS, MAX_PLAUSIBLE_PRICE, MAX_PLAUSIBLE_PRICE_RATIO, MIN_DEAL_PRICE,
+  REFRESH_MINUTES, SPOTLIGHT_BARE_BRAND, escapeHtml, spotlightConfig
 } from './publish.mjs';
 
 /** Escapes a value for safe embedding inside a <script> block. */
@@ -111,6 +111,8 @@ export const HOMEPAGE_RUNTIME = `
   // on the next build instead of silently keeping yesterday's numbers.
   const AMAZON_SHARE=${forScript(AMAZON_SHARE)}, MIN_PRICE=${forScript(String(MIN_DEAL_PRICE))}, MAX_DEALS=${forScript(String(MAX_DEALS))};
   const MAX_PLAUSIBLE_PRICE_RATIO=${forScript(String(MAX_PLAUSIBLE_PRICE_RATIO))};
+  const JUNK_TITLE=new RegExp(${forScript(SPOTLIGHT_BARE_BRAND.source)},'i');
+  const MAX_PRICE=${forScript(MAX_PLAUSIBLE_PRICE)};
   const AMAZON_TAG=${forScript(AMAZON_TAG)};
   const POLL_SECONDS=${REFRESH_MINUTES * 60};
 
@@ -164,7 +166,14 @@ export const HOMEPAGE_RUNTIME = `
     copy.discountUnverified=true;
     return copy;
   }
-  function publishable(list){return (list||[]).filter(d=>d&&!d.stale&&d.available!==false&&dealPrice(d)>=MIN_PRICE&&plausibleRatio(d)).map(sanitise)}
+  // Mirrors isJunkTitle() in publish.mjs: a bare brand word ("Apple") or a one-word
+  // title has no product to show, so the live grid drops it exactly like the baked page.
+  function isJunkTitle(title){const t=String(title||'').trim();return !t||t.split(/\\s+/).length<2||JUNK_TITLE.test(t)}
+  function publishable(list){return (list||[]).filter(d=>{
+    if(!d||d.stale||d.available===false)return false;
+    const price=dealPrice(d);
+    return price>=MIN_PRICE&&price<=(MAX_PRICE[d.category]||MAX_PRICE.Electronics)&&plausibleRatio(d)&&!isJunkTitle(d.title);
+  }).map(sanitise)}
   function shuffle(list){for(let i=list.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));const s=list[i];list[i]=list[j];list[j]=s}return list}
   function mixStores(amazon,flipkart){
     if(!amazon.length)return shuffle(flipkart.slice());

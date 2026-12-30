@@ -20,6 +20,33 @@ public/under-5000/
 public/under-10000/
 public/under-25000/
 public/over-50000/
+# Brand, product-family and about pages, same deal: built per deploy.
+public/apple/
+public/samsung/
+public/oneplus/
+public/xiaomi/
+public/realme/
+public/vivo/
+public/nothing/
+public/motorola/
+public/lenovo/
+public/dell/
+public/hp/
+public/asus/
+public/acer/
+public/sony/
+public/jbl/
+public/noise/
+public/boat/
+public/fire-boltt/
+public/google/
+public/smartwatches/
+public/earbuds/
+public/televisions/
+public/cameras/
+public/tablets/
+public/storage/
+public/about/
 
 .amazon-seed.log
 .amazon-seed.log.tmp

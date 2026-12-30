@@ -18,13 +18,13 @@ import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 
 import {
-  AMAZON_SHARE, CATEGORIES, MAX_DEALS, MIN_DEAL_PRICE, MIN_PAGE_DEALS, PRICE_BANDS, STORES,
-  affiliateUrl, dealPrice, dedupeVariants, escapeHtml, feedFromSnapshot, formatRupees,
+  AMAZON_SHARE, BRANDS, CATEGORIES, MAX_DEALS, MIN_DEAL_PRICE, MIN_PAGE_DEALS, PRICE_BANDS, STORES,
+  SUBCATEGORIES, affiliateUrl, dealPrice, dedupeVariants, escapeHtml, feedFromSnapshot, formatRupees,
   pickSpotlight, publishable, spotlightConfig
 } from './lib/publish.mjs';
 import {
   BASE_CSS, REFRESH_MINUTES, SITE_NAME, SITE_URL, TOKENS,
-  renderDealCard, renderDisclosure, renderFooter, renderHead, renderNav, renderStats
+  renderDealCard, renderDisclosure, renderFooter, renderHead, renderNav, renderStats, setLiveSlugs
 } from './lib/render.mjs';
 import { HOMEPAGE_RUNTIME } from './lib/runtime.mjs';
 
@@ -34,6 +34,29 @@ const SNAPSHOT = path.join(PUBLIC_DIR, 'deals.json');
 
 /** Cards baked into a landing page. Beyond this the HTML stops being worth the bytes. */
 const MAX_CARDS_PER_PAGE = 60;
+
+/**
+ * A brand page is a thin slice by nature — Samsung has far fewer live rows than the whole
+ * Electronics bucket — so it earns a page earlier than a category does. Below this a brand
+ * page repeats the category page with a different heading and adds nothing for a searcher.
+ */
+const MIN_BRAND_DEALS = 10;
+
+/**
+ * Category × price slices. These are the queries people actually type ("mobile under
+ * 15000", "laptop above 50000"), and a category page alone cannot rank for them because
+ * its heading carries no price.
+ */
+const CATEGORY_PRICE_SLICES = [
+  { slug: 'under-5000', label: 'under ₹5,000', test: price => price < 5000 },
+  { slug: 'under-10000', label: 'under ₹10,000', test: price => price < 10000 },
+  { slug: 'under-25000', label: 'under ₹25,000', test: price => price < 25000 },
+  { slug: 'under-50000', label: 'under ₹50,000', test: price => price < 50000 },
+  { slug: 'over-50000', label: 'above ₹50,000', test: price => price > 50000 }
+];
+
+/** The plural noun each category's headings use ("mobile phones under ₹15,000"). */
+const CATEGORY_NOUN = { Mobiles: 'mobile phones', Laptops: 'laptops', Electronics: 'electronics' };
 
 /** Homepage-only CSS: the live controls, flagship spotlight and the opt-in card. */
 const HOME_CSS = `
@@ -158,7 +181,13 @@ const HOME_CSS = `
 const OWNED_SLUGS = [
   ...CATEGORIES.map(c => c.slug),
   ...STORES.map(s => s.slug),
-  ...PRICE_BANDS.map(p => p.slug)
+  ...PRICE_BANDS.map(p => p.slug),
+  ...BRANDS.map(b => b.slug),
+  ...SUBCATEGORIES.map(s => s.slug),
+  'about',
+  // Every potential category × price slice, not just the ones that qualify this run, so a
+  // slice that thins out cannot leave yesterday's indexable page behind.
+  ...CATEGORIES.flatMap(c => CATEGORY_PRICE_SLICES.map(slice => `${c.slug}/${slice.slug}`))
 ];
 
 // FAQ entries are plain {name, answer} records. Both consumers — the visible <dl> and
@@ -244,7 +273,9 @@ function siblingLinks(currentSlug, pool) {
   const pages = [
     ...CATEGORIES.map(c => ({ href: `/${c.slug}/`, label: c.h1, test: d => d.category === c.key })),
     ...STORES.map(s => ({ href: `/${s.slug}/`, label: s.h1, test: d => d.store === s.key })),
-    ...PRICE_BANDS.map(b => ({ href: `/${b.slug}/`, label: b.h1, test: d => b.test(dealPrice(d)) }))
+    ...PRICE_BANDS.map(b => ({ href: `/${b.slug}/`, label: b.h1, test: d => b.test(dealPrice(d)) })),
+    ...SUBCATEGORIES.map(s => ({ href: `/${s.slug}/`, label: s.h1, test: d => s.test.test(d.title) })),
+    ...BRANDS.map(b => ({ href: `/${b.slug}/`, label: `${b.key} deals`, test: d => b.test.test(d.title) }))
   ];
   return pages
     .filter(page => page.href !== `/${currentSlug}/`)
@@ -323,7 +354,7 @@ function renderPage(spec, deals, snapshotDate) {
     ? `Showing the ${shown.length} deepest discounts of <strong>${ranked.length}</strong> distinct ${ranked.length === 1 ? 'product' : 'products'} in this category.`
     : `<strong>${ranked.length}</strong> distinct ${ranked.length === 1 ? 'product' : 'products'} in this category, all in stock right now.`;
 
-  const links = siblingLinks(slug, deals);
+  const links = siblingLinks(slug, deals).slice(0, 14);
   const linkChips = links.map(link =>
     `<a class="chip" href="${link.href}">${escapeHtml(link.label)} <span class="chip-n">${link.count}</span></a>`
   ).join('\n');
@@ -462,6 +493,12 @@ function buildCategoryPages(feed, snapshotDate) {
     }
     const p = priceStats(deals);
     const cheapest = deals.slice().sort((a, b) => dealPrice(a) - dealPrice(b))[0];
+    // The category × price children only earn inbound links if the parent lists them —
+    // otherwise they are orphans a crawler reaches only through the sitemap.
+    const priceLinks = CATEGORY_PRICE_SLICES
+      .filter(slice => deals.filter(deal => slice.test(dealPrice(deal))).length >= MIN_PAGE_DEALS)
+      .map(slice => `<a href="/${category.slug}/${slice.slug}/">${escapeHtml(slice.label)}</a>`);
+
     writePage(category.slug, renderPage({
       slug: category.slug,
       title: `${category.title} — ${deals.length} Live Deals Today`,
@@ -483,7 +520,9 @@ function buildCategoryPages(feed, snapshotDate) {
 <li><strong>In stock, over ₹1,000.</strong> Sub-₹1,000 accessories are filtered out to keep the signal high.</li>
 <li><strong>Both stores, one page.</strong> ${deals.filter(d => d.store === 'Amazon').length} from Amazon.in and ${deals.filter(d => d.store === 'Flipkart').length} from Flipkart, mixed so you see both.</li>
 <li><strong>Rebuilt every ${REFRESH_MINUTES} minutes.</strong> The snapshot this page is built from is dated ${escapeHtml(snapshotDate)}.</li>
-</ul>`,
+</ul>
+${priceLinks.length ? `<h3>Shop ${escapeHtml(category.key.toLowerCase())} by price</h3>
+<p>${priceLinks.join(' &middot; ')}</p>` : ''}`,
       faq: [
         { name: `Are these ${category.key.toLowerCase()} deals still available?`, answer: `They were in stock at the time this page was built on ${snapshotDate}. Stock moves quickly on deal pages, so confirm availability and the final price on the store before you buy.` },
         { ...FRESHNESS_FAQ, name: `How often are ${category.key.toLowerCase()} deals updated?` },
@@ -584,6 +623,258 @@ function buildPricePages(feed, snapshotDate) {
     console.log(`[pages] /${band.slug}/ — ${deals.length} deals (${formatRupees(p.min)}–${formatRupees(p.max)})`);
   }
   return written;
+}
+
+/**
+ * A brand slice. Same machinery as a category page — cards, stats, FAQ, schema — with a
+ * narrower matcher, because "samsung deals" is a search with a brand in it and a category
+ * page can never rank for it.
+ */
+function buildBrandPages(feed, snapshotDate) {
+  const written = [];
+  for (const brand of BRANDS) {
+    const deals = feed.filter(deal => brand.test.test(deal.title));
+    if (deals.length < MIN_BRAND_DEALS) {
+      console.log(`[pages] skipped /${brand.slug}/ — only ${deals.length} deals`);
+      continue;
+    }
+    const p = priceStats(deals);
+    const byCategory = CATEGORIES
+      .map(c => [c, deals.filter(d => d.category === c.key).length])
+      .filter(([, n]) => n > 0);
+    const catRows = byCategory
+      .map(([c, n]) => `<tr><td><a href="/${c.slug}/">${escapeHtml(c.key)}</a></td><td>${n}</td></tr>`)
+      .join('');
+    const best = deals.slice().sort((a, b) => (Number(b.discount) || 0) - (Number(a.discount) || 0))[0];
+    const amazon = deals.filter(d => d.store === 'Amazon').length;
+
+    writePage(brand.slug, renderPage({
+      slug: brand.slug,
+      title: `${brand.key} Deals — ${deals.length} Live Discounts Today`,
+      h1: `${brand.key} deals`,
+      eyebrow: `${brand.key} · ${deals.length} live deals`,
+      description: `Live ${brand.key} deals from Amazon.in and Flipkart — ${deals.length} in-stock products from ${formatRupees(p.min)}, up to ${Math.round(Number(best?.discount) || 0)}% off, refreshed every ${REFRESH_MINUTES} minutes.`,
+      lede: `${deals.length} ${brand.key} listings that are actually reduced right now, read from public Amazon.in and Flipkart deal pages and filtered to in-stock rows. The deepest discount today is ${Math.round(Number(best?.discount) || 0)}% off, and prices start at ${formatRupees(p.min)}.`,
+      crumbs: [`${brand.key} deals`],
+      breadcrumbTrail: [{ label: `${brand.key} deals`, href: `/${brand.slug}/` }],
+      stats: [
+        ['Live deals', String(deals.length)],
+        ['From', formatRupees(p.min)],
+        ['Median price', formatRupees(p.median)],
+        ['Avg. discount', `${p.avgOff}%`]
+      ],
+      extraProse: `<h3>${escapeHtml(brand.key)} deals by category</h3>
+<table><thead><tr><th>Category</th><th>Live deals</th></tr></thead><tbody>${catRows}</tbody></table>
+<h3>How this brand page is built</h3>
+<ul>
+<li><strong>Matched on the listing title.</strong> Rows are grouped by the product name the store publishes, so a ${escapeHtml(brand.key)} product sold by a third-party seller still counts as ${escapeHtml(brand.key)}.</li>
+<li><strong>Both stores.</strong> ${amazon} from Amazon.in and ${deals.length - amazon} from Flipkart. Prices and stock change without notice — the store is the source of truth.</li>
+<li><strong>Refreshed every ${REFRESH_MINUTES} minutes.</strong> Anything that sells out or expires drops off the next rebuild.</li>
+</ul>`,
+      faq: [
+        { name: `Are these the cheapest ${brand.key} prices right now?`, answer: `They were the best-priced in-stock ${brand.key} listings at the time this page was built on ${snapshotDate}. Prices move through the day, so confirm the final amount on the store before you buy.` },
+        { ...FRESHNESS_FAQ, name: `How often are ${brand.key} deals updated?` },
+        AFFILIATE_FAQ
+      ]
+    }, deals, snapshotDate));
+    written.push({ slug: brand.slug, href: `/${brand.slug}/`, priority: '0.8', count: deals.length, title: `${brand.key} deals` });
+    console.log(`[pages] /${brand.slug}/ — ${deals.length} deals (from ${formatRupees(p.min)}, avg ${p.avgOff}% off)`);
+  }
+  return written;
+}
+
+/**
+ * A product-family slice (smartwatches, earbuds, TVs…). These cut across the store
+ * categories, which is exactly how a shopper searches — nobody types "Electronics deals"
+ * when they want a smartwatch.
+ */
+function buildSubcategoryPages(feed, snapshotDate) {
+  const written = [];
+  for (const sub of SUBCATEGORIES) {
+    const deals = feed.filter(deal => sub.test.test(deal.title));
+    if (deals.length < MIN_PAGE_DEALS) {
+      console.log(`[pages] skipped /${sub.slug}/ — only ${deals.length} deals`);
+      continue;
+    }
+    const p = priceStats(deals);
+    const amazon = deals.filter(d => d.store === 'Amazon').length;
+    const within = CATEGORY_PRICE_SLICES
+      .map(slice => [slice.label, deals.filter(d => slice.test(dealPrice(d))).length])
+      .filter(([, n]) => n > 0)
+      .map(([label, n]) => `<tr><td>${escapeHtml(label)}</td><td>${n}</td></tr>`)
+      .join('');
+
+    writePage(sub.slug, renderPage({
+      slug: sub.slug,
+      title: `${sub.title} — ${deals.length} Live Deals Today`,
+      h1: sub.h1,
+      eyebrow: `${sub.key} · ${deals.length} live deals`,
+      description: `${deals.length} live ${sub.key.toLowerCase()} deals from Amazon.in and Flipkart, from ${formatRupees(p.min)}, refreshed every ${REFRESH_MINUTES} minutes.`,
+      lede: `${sub.blurb} ${deals.length} in-stock listings on this page, from ${formatRupees(p.min)}, with an average discount of ${p.avgOff}%.`,
+      crumbs: [sub.h1],
+      breadcrumbTrail: [{ label: sub.h1, href: `/${sub.slug}/` }],
+      stats: [
+        ['Live deals', String(deals.length)],
+        ['From', formatRupees(p.min)],
+        ['Median price', formatRupees(p.median)],
+        ['Avg. discount', `${p.avgOff}%`]
+      ],
+      extraProse: `<h3>${escapeHtml(sub.key)} deals by price</h3>
+<table><thead><tr><th>Price band</th><th>Live deals</th></tr></thead><tbody>${within}</tbody></table>
+<p>${amazon} listings come from Amazon.in and ${deals.length - amazon} from Flipkart. Because these products span the store's own categories, the same page pulls from the mobiles, laptops and electronics feeds alike.</p>`,
+      faq: [
+        { name: `What counts as a ${sub.key.toLowerCase()} deal here?`, answer: `Any in-stock Amazon.in or Flipkart listing whose title names a ${sub.key.toLowerCase()} product, priced above ₹1,000, and seen on a public deal page in the last ${REFRESH_MINUTES} minutes.` },
+        { ...FRESHNESS_FAQ, name: `How often are these ${sub.key.toLowerCase()} deals updated?` },
+        AFFILIATE_FAQ
+      ]
+    }, deals, snapshotDate));
+    written.push({ slug: sub.slug, href: `/${sub.slug}/`, priority: '0.8', count: deals.length, title: sub.title });
+    console.log(`[pages] /${sub.slug}/ — ${deals.length} deals (from ${formatRupees(p.min)})`);
+  }
+  return written;
+}
+
+/**
+ * Category × price pages. "Mobile under 15000" is a query with both a category and a cap
+ * in it; a category page carries no price and a price page carries no category, so neither
+ * can rank for it. These pages carry both in the title, H1 and copy.
+ */
+function buildCategoryPricePages(feed, snapshotDate) {
+  const written = [];
+  for (const category of CATEGORIES) {
+    const inCategory = feed.filter(deal => deal.category === category.key);
+    const noun = CATEGORY_NOUN[category.key] || category.key.toLowerCase();
+
+    for (const slice of CATEGORY_PRICE_SLICES) {
+      const deals = inCategory.filter(deal => slice.test(dealPrice(deal)));
+      if (deals.length < MIN_PAGE_DEALS) continue;
+      const slug = `${category.slug}/${slice.slug}`;
+      const p = priceStats(deals);
+      const amazon = deals.filter(d => d.store === 'Amazon').length;
+      const h1 = `${noun.charAt(0).toUpperCase()}${noun.slice(1)} ${slice.label}`;
+
+      writePage(slug, renderPage({
+        slug,
+        title: `${noun.charAt(0).toUpperCase()}${noun.slice(1)} ${slice.label} — ${deals.length} Live Deals`,
+        h1,
+        eyebrow: `${category.key} · ${deals.length} live deals`,
+        description: `${deals.length} live ${noun} ${slice.label} on Amazon.in and Flipkart, from ${formatRupees(p.min)}, refreshed every ${REFRESH_MINUTES} minutes.`,
+        lede: `${deals.length} in-stock ${noun} priced ${slice.label} right now, sorted by how much the price has dropped. The cheapest is ${formatRupees(p.min)} and the average saving is ${p.avgOff}%.`,
+        crumbs: [category.title, h1],
+        breadcrumbTrail: [
+          { label: category.title, href: `/${category.slug}/` },
+          { label: h1, href: `/${slug}/` }
+        ],
+        stats: [
+          ['Live deals', String(deals.length)],
+          ['Cheapest', formatRupees(p.min)],
+          ['Priciest', formatRupees(p.max)],
+          ['Avg. discount', `${p.avgOff}%`]
+        ],
+        extraProse: `<h3>Is this a real price band?</h3>
+<p>Every row here is an in-stock listing whose current price falls ${slice.label}, read from a public Amazon.in or Flipkart deal page in the last ${REFRESH_MINUTES} minutes. ${amazon} come from Amazon.in and ${deals.length - amazon} from Flipkart.</p>
+<p>Want the whole category instead? See <a href="/${category.slug}/">all ${escapeHtml(category.title.toLowerCase())}</a>${PRICE_BANDS.some(b => b.slug === slice.slug) ? `, or every deal in this price range across categories: <a href="/${slice.slug}/">${escapeHtml(slice.label)} site-wide</a>` : ''}.</p>`,
+        faq: [
+          { name: `Are all of these ${noun} really ${slice.label}?`, answer: `Yes — each card on this page was priced ${slice.label} at the time of the last build. Prices move constantly, so confirm the final amount at checkout.` },
+          { ...FRESHNESS_FAQ, name: 'How often are these deals updated?' },
+          AFFILIATE_FAQ
+        ]
+      }, deals, snapshotDate));
+      written.push({ slug, href: `/${slug}/`, priority: '0.7', count: deals.length, title: h1 });
+      console.log(`[pages] /${slug}/ — ${deals.length} deals (${formatRupees(p.min)}–${formatRupees(p.max)})`);
+    }
+  }
+  return written;
+}
+
+/**
+ * The one page that is not a deal list. Search engines and (more importantly) people use
+ * it to work out who is behind a price-comparison site, and Google's quality raters look
+ * for exactly this: who runs it, how the data is produced, how money is made, and how to
+ * complain. Kept static and short — nothing here changes between builds but the counts.
+ */
+function buildAboutPage(feed, snapshotDate) {
+  const path = '/about/';
+  const title = `About ${SITE_NAME} — how the deals are found`;
+  const description = `Who runs ${SITE_NAME}, how the Amazon.in and Flipkart deal feed is built and refreshed, how affiliate links work, and how to get in touch.`;
+  const amazon = feed.filter(d => d.store === 'Amazon').length;
+
+  const schema = {
+    '@context': 'https://schema.org',
+    '@graph': [
+      {
+        '@type': 'AboutPage',
+        '@id': `${SITE_URL}${path}#webpage`,
+        url: `${SITE_URL}${path}`,
+        name: title,
+        description,
+        isPartOf: { '@id': `${SITE_URL}/#website` },
+        inLanguage: 'en-IN'
+      },
+      {
+        '@type': 'Organization',
+        '@id': `${SITE_URL}/#org`,
+        name: SITE_NAME,
+        url: `${SITE_URL}/`,
+        email: 'menofreact2@gmail.com',
+        logo: { '@type': 'ImageObject', url: `${SITE_URL}/og-image.png`, width: 1200, height: 630 }
+      },
+      breadcrumbSchema([{ label: 'About', href: path }])
+    ]
+  };
+
+  const html = `<!doctype html>
+<html lang="en-IN">
+<head>
+${renderHead({ title, description, path })}
+<script type="application/ld+json">
+${JSON.stringify(schema)}
+</script>
+<style>
+${TOKENS}
+${BASE_CSS}
+</style>
+</head>
+<body>
+${renderNav(path)}
+<main class="wrap" id="main">
+<nav class="crumbs" aria-label="Breadcrumb"><ol><li><a href="/">Home</a></li><li aria-current="page">About</li></ol></nav>
+<section class="hero" aria-labelledby="page-title">
+<p class="eyebrow">About this site</p>
+<h1 id="page-title">How ${escapeHtml(SITE_NAME)} works</h1>
+<p class="lede">An independent tracker that puts live Amazon.in and Flipkart discounts on one page — and nothing else.</p>
+</section>
+<section class="prose">
+<h2 id="what">What this site is</h2>
+<p>${escapeHtml(SITE_NAME)} reads publicly visible deal and search listings from Amazon.in and Flipkart, keeps the rows that are in stock and above ₹1,000, and ranks them by how far the price has dropped. There is no account, no wallet and no checkout: every card links straight to the store listing, and the purchase happens there.</p>
+<p>At the most recent build the feed held <strong>${feed.length} live listings</strong> — ${amazon} from Amazon.in and ${feed.length - amazon} from Flipkart — rebuilt from a snapshot dated ${escapeHtml(snapshotDate)}.</p>
+
+<h2 id="how">How the feed is built</h2>
+<ul>
+<li><strong>Read, not scraped on demand.</strong> A scheduled job re-reads both stores roughly every ${REFRESH_MINUTES} minutes and republishes the snapshot the pages are built from.</li>
+<li><strong>Fresh only.</strong> Out-of-stock rows and anything that has dropped off the store expire out of the feed on their own.</li>
+<li><strong>Sanity-checked.</strong> Listings under ₹1,000, listings whose crossed-out price is implausible, and listings with no product name are dropped before publishing.</li>
+<li><strong>Sorted by discount.</strong> Categories, brands and price bands are cut from the same feed, so a count on a landing page always matches what the feed holds for that slice.</li>
+</ul>
+
+<h2 id="money">How the site makes money</h2>
+<p>Some outbound links are affiliate links. As an Amazon Associate, this site earns from qualifying purchases. Flipkart links carry the store's own affiliate parameters where available. Commission never changes the price you pay, and no brand can pay to appear in the feed or to move up a ranking.</p>
+
+<h2 id="privacy">Privacy</h2>
+<p>No account is needed to use this site, and there is no analytics script, no advertising pixel and no tracking cookie. The deal-alert feature is opt-in: if you allow browser notifications, the browser's push endpoint is stored in Cloudflare KV so the daily digest can be delivered, and turning notifications off removes it. Like any site on Cloudflare, standard request logs (IP, user agent, timestamp) exist for security and abuse prevention.</p>
+
+<h2 id="contact">Contact</h2>
+<p>Corrections, takedowns and press questions: <a href="mailto:menofreact2@gmail.com">menofreact2@gmail.com</a>. If a listing is wrong or expired, include the product link and it is removed at the next rebuild.</p>
+<p class="note">Prices, stock and offers change without notice. Always confirm the final amount at checkout on Amazon.in or Flipkart.</p>
+</section>
+</main>
+${renderFooter()}
+</body>
+</html>
+`;
+  writePage('about', html);
+  console.log('[pages] /about/ — who, how, privacy, contact');
+  return { slug: 'about', href: path, priority: '0.5', count: 0, title: 'About' };
 }
 
 /**
@@ -806,6 +1097,13 @@ function main() {
   // must not leave an indexable page behind from the previous one.
   cleanOwnedPages();
 
+  // Which brand and product-family pages this run will actually cut, so the footer links
+  // only pages that exist instead of pointing at a soft 404.
+  setLiveSlugs([
+    ...BRANDS.filter(brand => feed.filter(d => brand.test.test(d.title)).length >= MIN_BRAND_DEALS).map(brand => brand.slug),
+    ...SUBCATEGORIES.filter(sub => feed.filter(d => sub.test.test(d.title)).length >= MIN_PAGE_DEALS).map(sub => sub.slug)
+  ]);
+
   // The homepage first: it is the highest-value page and the only one a crawler
   // was previously getting zero cards from.
   const home = buildHomePageWithStats(feed, snapshotDate);
@@ -815,7 +1113,11 @@ function main() {
   const pages = [
     ...buildCategoryPages(feed, snapshotDate),
     ...buildStorePages(feed, snapshotDate),
-    ...buildPricePages(feed, snapshotDate)
+    ...buildPricePages(feed, snapshotDate),
+    ...buildBrandPages(feed, snapshotDate),
+    ...buildSubcategoryPages(feed, snapshotDate),
+    ...buildCategoryPricePages(feed, snapshotDate),
+    buildAboutPage(feed, snapshotDate)
   ];
 
   const urls = writeSitemap(pages, feed, snapshotDate);
